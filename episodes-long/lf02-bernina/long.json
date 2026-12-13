@@ -37,6 +37,7 @@
    ]
   ]
  },
+ "subscribe": [[3, 0], [45, 0]],
  "beats": [
   {
    "dur": 9,
@@ -794,7 +795,7 @@
   },
   {
    "chapter": "Still running",
-   "say": "More than a century after it opened, the Bernina line still runs all year round, summer and winter, over the top of the Alps and back down to Italy, with no cogs and no rack, just steel wheels, a seven percent gradient, and a little circle of stone near Brusio. Would you ride it? Tell me in the comments, and subscribe for more journeys on the world's railways.",
+   "say": "More than a century after it opened, the Bernina line still runs all year round, summer and winter, over the top of the Alps and back down to Italy, with no cogs and no rack, just steel wheels, a seven percent gradient, and a little circle of stone near Brusio. Would you ride it? Tell me in the comments, and if you enjoyed the climb, subscribe and follow World on Rails, there is always another journey waiting.",
    "shots": [
     {
      "clip": "Brusio_spiral_viaduct__2021_02_28_.webm",

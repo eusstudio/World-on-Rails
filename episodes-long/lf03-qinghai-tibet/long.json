@@ -37,6 +37,7 @@
    ]
   ]
  },
+ "subscribe": [[3, 0], [44, 0]],
  "beats": [
   {
    "dur": 9,
@@ -828,7 +829,7 @@
    ]
   },
   {
-   "say": "On the Qinghai to Tibet railway, you can have both. Would you ride it? Tell me in the comments, and subscribe for more journeys on the world's railways.",
+   "say": "On the Qinghai to Tibet railway, you can have both. Would you ride it? Tell me in the comments, and if this journey stayed with you, subscribe and follow along, we will see you on the next train.",
    "shots": [
     {
      "clip": "_109____NJ2__Y971______cf84119e.webm",

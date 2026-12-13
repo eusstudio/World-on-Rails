@@ -108,6 +108,13 @@ jobs:
               echo "::warning::opener card failed; posting the Short without it"
             fi
           fi
+      - name: Pop-up Subscribe label near the end (shows about 4 s, then fades away)
+        if: steps.pick.outputs.id != ''
+        run: |
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$VIDEO")
+          st=$(python3 -c "print(max(1.0, $d - 6.0))")
+          out=$(python3 tools/subscribe_label.py "$VIDEO" "$st" 4.2 | tail -1)
+          if [ -s "$out" ] && [ "$out" != "$VIDEO" ]; then echo "VIDEO=$out" >> "$GITHUB_ENV"; else echo "::warning::posting without the Subscribe label"; fi
       - name: Frame sheet for review (dry runs only, saved on the research branch)
         if: steps.pick.outputs.id != '' && env.PUBLISH != 'true'
         run: |

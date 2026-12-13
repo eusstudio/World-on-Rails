@@ -38,8 +38,16 @@ def probe(path):
     s = j["streams"][0]; return s["width"], s["height"], float(j["format"]["duration"])
 
 
-def overlay_png(path, credit=None, chapter=None, title=None, sub=None, tag=None):
+def overlay_png(path, credit=None, chapter=None, title=None, sub=None, tag=None, subscribe=False):
     im = Image.new("RGBA", (OW, OH), (0, 0, 0, 0)); d = ImageDraw.Draw(im); k = SCALE
+    if subscribe:    # pop-up Subscribe label (same look as the Shorts); render_shot fades it in and out
+        try:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+            import subscribe_label
+            lab = subscribe_label.label(int(OW * 0.36))
+            im.alpha_composite(lab, ((OW - lab.width) // 2, int(OH * 0.64)))
+        except Exception as e:
+            print("subscribe label skipped:", e, flush=True)
     if tag:          # small label on the opening preview, e.g. COMING UP
         f = font("Inter-Black.otf", 54); tw = d.textlength(tag, font=f)
         d.rounded_rectangle((90 * k, 80 * k, 90 * k + tw + 70 * k, 170 * k), 16 * k, fill=(255, 196, 0, 235))
@@ -67,7 +75,7 @@ def overlay_png(path, credit=None, chapter=None, title=None, sub=None, tag=None)
 
 def render_shot(ep, sh, dur, out, tmp, idx, fade_in=False, fade_out=False):
     ov = os.path.join(tmp, f"ov{idx}.png")
-    overlay_png(ov, sh.get("credit"), sh.get("_chapter"), sh.get("title"), sh.get("sub"), sh.get("_tag"))
+    overlay_png(ov, sh.get("credit"), sh.get("_chapter"), sh.get("title"), sh.get("sub"), sh.get("_tag"), sh.get("_subscribe"))
     fades = []
     if fade_in: fades.append("fade=t=in:st=0:d=0.6")
     if fade_out: fades.append(f"fade=t=out:st={dur - 0.6:.2f}:d=0.6")
@@ -106,7 +114,7 @@ def render_shot(ep, sh, dur, out, tmp, idx, fade_in=False, fade_out=False):
         inp = ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur + 0.2:.2f}", "-i", big]
     vf += ",format=yuv420p"
     fc = f"[0:v]{vf}[b];[1:v]format=rgba[o];[b][o]overlay=0:0:format=auto"
-    if sh.get("_chapter") or sh.get("title"):
+    if sh.get("_chapter") or sh.get("title") or sh.get("_subscribe"):
         fc = (f"[0:v]{vf}[b];[1:v]format=rgba,fade=t=in:st=0.4:d=0.6:alpha=1,fade=t=out:st={min(dur - 0.7, 4.5):.2f}:d=0.6:alpha=1[o];"
               f"[b][o]overlay=0:0:format=auto")
     if fades: fc += "," + ",".join(fades)
@@ -121,7 +129,11 @@ def main(ep, preview=False):
     import render_rail as R
     E = json.load(open(os.path.join(ep, "long.json"), encoding="utf-8"))
     tmp = tempfile.mkdtemp(prefix="long_")
+    off = 1 if E.get("preview") else 0
     beats = E["beats"] = with_preview(E)
+    for ref in E.get("subscribe", []):    # [[beat, shot], ...] as written: where the Subscribe label pops up
+        try: beats[ref[0] + off]["shots"][ref[1]]["_subscribe"] = True
+        except (IndexError, KeyError): print("subscribe label: no shot", ref, flush=True)
     import speech
     for b in beats:
         if b.get("say"): b["say"] = speech.say(b["say"])
