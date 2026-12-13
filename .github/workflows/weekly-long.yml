@@ -7,13 +7,17 @@ name: Long videos
 # YouTube sign-in without posting; "publish" posts the chosen episode now.
 on:
   schedule:
-    - cron: "0 11 * * 0,2"
+    # Several starts before the 7 AM Pacific slot on Tue and Sun, away from the top of the hour (GitHub's timed
+    # starts can be late or skipped). The first one to get through posts; the others see the slot taken and stop.
+    - cron: "17 10 * * 0,2"
+    - cron: "47 11 * * 0,2"
+    - cron: "17 12 * * 0,2"
   workflow_dispatch:
     inputs:
       mode:
-        description: "dry-run = render and check sign-in only; publish = post it"
+        description: "dry-run = render and check sign-in only; publish = post it now; publish-at-slot = upload now, public at the next 7 AM Pacific slot"
         type: choice
-        options: [dry-run, publish]
+        options: [dry-run, publish, publish-at-slot]
         default: dry-run
       episode:
         description: "Folder in episodes-long (empty = next in the queue)"
@@ -38,10 +42,19 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+      - name: Latest queue (a run that waited may be behind)
+        if: github.event_name == 'schedule' || inputs.mode == 'publish-at-slot'
+        run: git pull -q --ff-only origin main || true
+      - name: Is the next slot still free? (backup starts stop here)
+        id: slot
+        if: github.event_name == 'schedule' || inputs.mode == 'publish-at-slot'
+        run: python3 tools/slot_check.py long
       - name: Skip episodes that are already on the channel
+        if: steps.slot.outputs.skip != 'true'
         run: python3 tools/sync_posted.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pick the episode
         id: pick
+        if: steps.slot.outputs.skip != 'true'
         run: python3 tools/next_episode.py "${{ inputs.episode }}" | tee -a "$GITHUB_OUTPUT"
       - name: Check the YouTube sign-in
         if: steps.pick.outputs.id != ''
@@ -93,8 +106,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
-      PUBLISH: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' }}
-      SCHEDULED: ${{ github.event_name == 'schedule' }}
+      PUBLISH: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' || inputs.mode == 'publish-at-slot' }}
+      SCHEDULED: ${{ github.event_name == 'schedule' || inputs.mode == 'publish-at-slot' }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

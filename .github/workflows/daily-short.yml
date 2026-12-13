@@ -7,7 +7,13 @@ name: Daily Short
 # and checks the YouTube sign-in without posting; "publish" posts the chosen episode now.
 on:
   schedule:
-    - cron: "0 20 * * *"
+    # Several starts before the 2 PM Pacific slot, away from the top of the hour (GitHub's timed starts can
+    # be late or skipped). The first one to get through posts; the others see the slot taken and stop.
+    - cron: "53 18 * * *"
+    - cron: "17 19 * * *"
+    - cron: "41 19 * * *"
+    - cron: "7 20 * * *"
+    - cron: "33 20 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -35,10 +41,19 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+      - name: Latest queue (a run that waited may be behind)
+        if: github.event_name == 'schedule' || inputs.mode == 'publish-at-slot'
+        run: git pull -q --ff-only origin main || true
+      - name: Is the next slot still free? (backup starts stop here)
+        id: slot
+        if: github.event_name == 'schedule' || inputs.mode == 'publish-at-slot'
+        run: python3 tools/slot_check.py short
       - name: Skip episodes that are already on the channel
+        if: steps.slot.outputs.skip != 'true'
         run: python3 tools/sync_posted.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pick the episode
         id: pick
+        if: steps.slot.outputs.skip != 'true'
         run: python3 tools/next_episode.py "${{ inputs.episode }}" | tee -a "$GITHUB_OUTPUT"
       - name: Queue is empty
         if: steps.pick.outputs.empty == 'true'

@@ -28,6 +28,10 @@ jobs:
           python3 tools/sync_posted.py | tee -a "$GITHUB_STEP_SUMMARY"
           echo "Next Short: $(python3 tools/next_episode.py | head -1)" | tee -a "$GITHUB_STEP_SUMMARY"
           echo "Next long video: $(EPISODES_DIR=episodes-long python3 tools/next_episode.py | head -1)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Are the next slots free? (reads only)
+        run: |
+          python3 tools/slot_check.py short
+          python3 tools/slot_check.py long
       - name: Is the schedule switched on?
         env:
           POSTING: ${{ vars.POSTING_ENABLED }}

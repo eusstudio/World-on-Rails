@@ -58,6 +58,9 @@ def read(p, default=""):
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
 
+WHEN = None
+
+
 def publish_at(is_long, now=None):
     """ISO time YouTube should publish at, or None to publish now."""
     if os.environ.get("SCHEDULED", "").lower() != "true": return None
@@ -129,7 +132,8 @@ def upload(tok, ep, video):
         "status": {"privacyStatus": CFG.get("privacy", "public"), "selfDeclaredMadeForKids": bool(CFG.get("made_for_kids", False)),
                    "containsSyntheticMedia": bool(CFG.get("ai_disclosure", True)), "embeddable": True, "license": "youtube"},
     }
-    when = publish_at(os.path.basename(ej or "") == "long.json")
+    global WHEN
+    when = WHEN = publish_at(os.path.basename(ej or "") == "long.json")
     if when:
         taken = slot_taken(tok, when)
         if taken:
@@ -193,7 +197,7 @@ def thumbnail(tok, ep, vid):
 def record(ep, vid):
     p = "state/posted.json"
     s = json.load(open(p)) if os.path.exists(p) else {}
-    s[os.path.basename(ep.rstrip("/"))] = {"video_id": vid, "posted_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "via": "API"}
+    s[os.path.basename(ep.rstrip("/"))] = {"video_id": vid, "posted_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "via": "API", **({"publish_at": WHEN} if WHEN else {})}
     json.dump(s, open(p, "w"), indent=1)
 
 
