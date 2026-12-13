@@ -87,6 +87,25 @@ def on_channel(tok, title):
     return None
 
 
+def slot_taken(tok, when):
+    """Video id of a video already waiting to go public at this exact time (so a late timed run and a
+    by-hand run can't both post at the same slot), or None. If the check itself fails, carry on."""
+    try:
+        ch = req("GET", f"{API}/youtube/v3/channels?part=contentDetails&mine=true", tok)
+        pl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        j = req("GET", f"{API}/youtube/v3/playlistItems?part=contentDetails&maxResults=15&playlistId={pl}", tok)
+        ids = ",".join(it["contentDetails"]["videoId"] for it in j.get("items", []))
+        if not ids: return None
+        v = req("GET", f"{API}/youtube/v3/videos?part=status&id={ids}", tok)
+        want = datetime.datetime.strptime(when, "%Y-%m-%dT%H:%M:%SZ")
+        for it in v.get("items", []):
+            pa = it.get("status", {}).get("publishAt")
+            if pa and datetime.datetime.strptime(pa[:19], "%Y-%m-%dT%H:%M:%S") == want: return it["id"]
+    except BaseException as e:
+        print("::warning::could not check for a video already set for this slot:", str(e)[:200])
+    return None
+
+
 def upload(tok, ep, video):
     ej = next((os.path.join(ep, n) for n in ("episode.json", "long.json") if os.path.exists(os.path.join(ep, n))), None)
     E = json.load(open(ej, encoding="utf-8")) if ej else {}
@@ -112,6 +131,10 @@ def upload(tok, ep, video):
     }
     when = publish_at(os.path.basename(ej or "") == "long.json")
     if when:
+        taken = slot_taken(tok, when)
+        if taken:
+            print(f"::warning::https://youtu.be/{taken} is already set to go public at {when}; not uploading a second video for this slot")
+            return None
         meta["status"]["privacyStatus"] = "private"; meta["status"]["publishAt"] = when
         print("scheduled to go public at", when, "UTC")
     size = os.path.getsize(video)
@@ -191,6 +214,8 @@ if __name__ == "__main__":
             sys.exit(f"::error::video is {secs:.0f} s, over the {limit} s limit for this channel (15 minutes until it is verified); shorten the script")
         check(tok)
         vid = upload(tok, ep, video)
+        if not vid:
+            print("nothing uploaded"); sys.exit(0)
         record(ep, vid)
         thumbnail(tok, ep, vid)
         if os.environ.get("GITHUB_STEP_SUMMARY"):
