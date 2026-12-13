@@ -85,14 +85,24 @@
    "cap": "Its little B class steam engines were built between 1889 and 1925, and some of them still run today."
   },
   {
+   "img": "dhr_station.jpg",
+   "credit": "Bernard Gagnon, CC BY-SA 4.0",
    "head": "Ghum: 2,258 metres",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
    "say": "Near the top it passes Ghum, two thousand two hundred and fifty eight metres up, the highest station on the line.",
-   "cap": "Near the top it passes Ghum, 2,258 metres up, the highest station on the line.",
-   "kind": "clip",
-   "clip": "Ghum_Railway_Station__Darjeeling_01.mp4",
-   "start": 0,
-   "credit": "Indrajit Das, CC BY 3.0",
-   "cx": 0.5
+   "cap": "Near the top it passes Ghum, 2,258 metres up, the highest station on the line."
   },
   {
    "head": "World Heritage",
