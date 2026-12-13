@@ -4,7 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       words: {description: "Searches, separated by ;", required: true}
-      kind: {description: "audio = music, video = footage clips", required: false, default: audio}
+      kind: {description: "audio = music, video = footage clips, frames = contact sheet of the clips named in words (saved on the research branch)", required: false, default: audio}
+permissions:
+  contents: write
 jobs:
   find:
     runs-on: ubuntu-latest
@@ -15,3 +17,19 @@ jobs:
         run: |
           IFS=';' read -ra S <<< "$WORDS"
           python3 tools/find_music.py "${S[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+        if: inputs.kind != 'frames'
+      - name: Contact sheet of each clip (frames mode)
+        if: inputs.kind == 'frames'
+        env: { WORDS: "${{ inputs.words }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin research && git worktree add -q /tmp/rv origin/research && mkdir -p /tmp/rv/review
+          IFS=';' read -ra S <<< "$WORDS"; n=0
+          for name in "${S[@]}"; do
+            n=$((n+1)); python3 -c "import sys; sys.path.insert(0,'tools'); import fetch_media as F; F.get(sys.argv[1], '/tmp/clip.bin')" "$name"
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/clip.bin); echo "$name: ${d}s"
+            ffmpeg -v error -y -i /tmp/clip.bin -vf "fps=12/$d,scale=480:-2,tile=4x3" -frames:v 1 -q:v 3 "/tmp/rv/review/frames_$n.jpg"
+          done
+          cd /tmp/rv && git add review && git commit -q -m "Contact sheets [skip ci]" && git push -q origin HEAD:research
