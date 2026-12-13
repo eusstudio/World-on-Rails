@@ -23,8 +23,17 @@ def local(name):
     stem = re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])
     if not name.isascii(): stem = stem[:40] + "_" + __import__("hashlib").md5(name.encode()).hexdigest()[:8]
     return stem
+def plain(name): return re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0])   # name used before 13 Dec 2026
 LIST = f"{EP}/clips.txt" if os.path.exists(f"{EP}/clips.txt") else "request/clips.txt"
 lines = [l.strip() for l in open(LIST, encoding="utf-8") if l.strip() and not l.startswith("#")]
+from collections import Counter
+counts = Counter(plain(l.split("|")[1]) for l in lines)
+def alias(out, name):
+    """Episodes written before non-ASCII names got a hash look for the plain name; keep both when it is unique."""
+    o = os.path.join(os.path.dirname(out), plain(name) + os.path.splitext(out)[1])
+    if o != out and counts[plain(name)] == 1 and not os.path.exists(o) and os.path.exists(out):
+        os.link(out, o)
+        return os.path.basename(o)
 credits = {}
 for line in lines:
     kind, name, *rest = line.split("|")
@@ -53,5 +62,7 @@ for line in lines:
             print("PIL failed, trying ffmpeg", e, flush=True)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-vf", "scale='min(6000,iw)':-2", "-q:v", "2", out], check=True)
     credits[os.path.basename(out)] = {"file": name, "by": by, "lic": lic, "w": ii.get("width"), "h": ii.get("height")}
+    o = alias(out, name)
+    if o: credits[o] = credits[os.path.basename(out)]
     print("ok", kind, name, ii.get("width"), ii.get("height"), lic, flush=True)
 json.dump(credits, open(f"{EP}/credits.json", "w"), indent=1, ensure_ascii=False)

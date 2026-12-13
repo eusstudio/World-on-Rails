@@ -20,6 +20,18 @@ def safe(name):
     return stem + ".mp4"
 
 
+def plain(name):
+    """The name before non-ASCII names got a hash (episodes written before 13 Dec 2026 use it)."""
+    return re.sub(r"[^A-Za-z0-9]", "_", os.path.splitext(name)[0]) + ".mp4"
+
+
+def alias(out, old, counts):
+    """Also keep the file under its older name, when no other file in the list shares that name."""
+    o = os.path.join(os.path.dirname(out), old)
+    if o != out and counts.get(old, 0) == 1 and not os.path.exists(o) and os.path.exists(out):
+        os.link(out, o)
+
+
 def get(name, dest, width=None):
     url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name)
     if width: url += f"?width={width}"
@@ -44,20 +56,25 @@ def main(ep):
     path = os.path.join(ep, "media.txt")
     if not os.path.exists(path):
         print("no media.txt; nothing to fetch"); return
-    for line in open(path, encoding="utf-8"):
-        line = line.strip()
+    lines = [l.strip() for l in open(path, encoding="utf-8")]
+    counts = {}
+    for l in lines:
+        p = [x.strip() for x in l.split("|")]
+        if l and not l.startswith("#") and p[0] == "clip": counts[plain(p[1])] = counts.get(plain(p[1]), 0) + 1
+    for line in lines:
         if not line or line.startswith("#"): continue
         parts = [p.strip() for p in line.split("|")]
         kind = parts[0]
         if kind == "clip":
             name, start, length = parts[1], parts[2], parts[3]
             out = os.path.join(ep, "clips", safe(name))
-            if os.path.exists(out): continue
+            if os.path.exists(out): alias(out, plain(name), counts); continue
             src = os.path.join(ep, "clips", "_src.bin")
             print("clip", name); get(name, src)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", start, "-t", length, "-i", src, "-an",
                             "-vf", "scale=-2:'min(2160,ih)'", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", out], check=True)
             os.remove(src)
+            alias(out, plain(name), counts)
         elif kind == "photo":
             name, local = parts[1], parts[2]
             out = os.path.join(ep, "img", local)
