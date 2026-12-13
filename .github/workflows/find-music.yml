@@ -1,0 +1,16 @@
+name: Find music
+# Searches Wikimedia Commons for free-licence background music. Changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      words: {description: "Searches, separated by ;", required: true}
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env: { WORDS: "${{ inputs.words }}" }
+        run: |
+          IFS=';' read -ra S <<< "$WORDS"
+          python3 tools/find_music.py "${S[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
