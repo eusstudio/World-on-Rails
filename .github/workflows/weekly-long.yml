@@ -114,6 +114,16 @@ jobs:
           echo "VIDEO=$f" >> "$GITHUB_ENV"
           ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of compact "$f"
           cat ep/chapters.txt 2>/dev/null | tee -a "$GITHUB_STEP_SUMMARY" || true
+      - name: Small preview to listen to on test runs (sound as MP3, picture at 720p)
+        if: env.PUBLISH != 'true'
+        run: |
+          mkdir -p preview
+          ffmpeg -v error -y -i "$VIDEO" -vn -c:a libmp3lame -b:a 160k preview/sound.mp3
+          ffmpeg -v error -y -i "$VIDEO" -vf scale=1280:-2 -c:v libx264 -crf 28 -preset veryfast -c:a aac -b:a 128k preview/preview_720p.mp4
+          ls -la preview
+      - uses: actions/upload-artifact@v4
+        if: env.PUBLISH != 'true'
+        with: { name: '${{ needs.plan.outputs.id }}-preview', path: preview, retention-days: 3 }
       - name: Keep the 4K video for 1 day on test runs (Actions > this run > Artifacts)
         if: env.PUBLISH != 'true'
         uses: actions/upload-artifact@v4
