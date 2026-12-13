@@ -18,6 +18,12 @@ jobs:
       - run: |
           set -o pipefail
           python3 tools/publish_youtube.py --check 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: What would post next (reads the channel, changes nothing)
+        run: |
+          set -o pipefail
+          python3 tools/sync_posted.py | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "Next Short: $(python3 tools/next_episode.py | head -1)" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "Next long video: $(EPISODES_DIR=episodes-long python3 tools/next_episode.py | head -1)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Is the schedule switched on?
         env:
           POSTING: ${{ vars.POSTING_ENABLED }}
