@@ -3,7 +3,6 @@
 # photo | Commons file name | local name
 clip|UP 4014 Big Boy Hermosa Tunnel WY 4 May 2019.webm|0|44
 clip|UP 4014 Echo Canyon Utah.webm|0|46
-clip|Union Pacific 4014 at Speer, WY.webm|0|41
 clip|UP 4014 Runs-Break In Trip 2 May 2019.webm|0|29
 photo|Union Pacific Big Boy 4014 Cajon Summit October 13th, 2019.jpg|bigboy_cajon.jpg
 photo|Union Pacific Big Boy 4014 (14052151651).jpg|bigboy_2014.jpg
