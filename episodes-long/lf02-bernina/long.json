@@ -798,5 +798,23 @@
     }
    ]
   }
- ]
+ ],
+ "lexicon": {
+  "pontresina": "p ˌ ɑ n t ɹ ə z ˈ i n ə",
+  "poschiavo": "p ˌ ɑ s k i ˈ ɑ v O",
+  "valposchiavo": "v ˌ ɑ l p ɑ s k i ˈ ɑ v O",
+  "morteratsch": "m ˈ O ɹ t ə ɹ ɑ t ʃ",
+  "lago": "l ˈ ɑ ɡ O",
+  "bianco": "b i ˈ ɑ ŋ k O",
+  "di": "d ˈ i",
+  "le": "l ə",
+  "dammed": "d ˈ æ m d",
+  "palü": "p ˈ ɑ l u",
+  "grüm": "ɡ ɹ ˈ u m",
+  "montebello": "m ˌ ɑ n t ə b ˈ ɛ l O",
+  "miralago": "m ˌ ɪ ɹ ə l ˈ ɑ ɡ O",
+  "cavaglia": "k ə v ˈ ɑ l i ə",
+  "arlas": "ˈ ɑ ɹ l ə s",
+  "allegra": "ə l ˈ ɛ ɡ ɹ ə"
+ }
 }
