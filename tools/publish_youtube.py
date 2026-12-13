@@ -77,10 +77,24 @@ def publish_at(is_long, now=None):
     return min(fut).strftime("%Y-%m-%dT%H:%M:%SZ") if fut else None
 
 
+def on_channel(tok, title):
+    """Video id if a video with this exact title is already on the channel (also private or scheduled ones)."""
+    ch = req("GET", f"{API}/youtube/v3/channels?part=contentDetails&mine=true", tok)
+    pl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    j = req("GET", f"{API}/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId={pl}", tok)
+    for it in j.get("items", []):
+        if it["snippet"]["title"].strip() == title.strip(): return it["snippet"]["resourceId"]["videoId"]
+    return None
+
+
 def upload(tok, ep, video):
     ej = next((os.path.join(ep, n) for n in ("episode.json", "long.json") if os.path.exists(os.path.join(ep, n))), None)
     E = json.load(open(ej, encoding="utf-8")) if ej else {}
     title = read(os.path.join(ep, "title.txt"), E.get("title", ""))[:100]
+    dup = on_channel(tok, title)   # last look before uploading, so two runs can't post the same video
+    if dup:
+        print(f"::warning::already on the channel as https://youtu.be/{dup}; not uploading again")
+        return dup
     desc = read(os.path.join(ep, "description.txt"))
     if "{CHAPTERS}" in desc:   # filled from the render's chapter times (CHAPTERS_FILE), or dropped
         cf = os.environ.get("CHAPTERS_FILE", os.path.join(ep, "chapters.txt"))
