@@ -23,7 +23,7 @@ for ep in eps:
     if name in posted: continue
     if os.path.exists(os.path.join(ep, "long.json")):
         E = json.load(open(os.path.join(ep, "long.json"), encoding="utf-8"))
-        texts = [speech.say(b["say"]) for b in E["beats"] if b.get("say")]
+        texts = [speech.say(b["say"]) for b in E["beats"] if b.get("say")] + ([speech.say(E["preview"]["say"])] if E.get("preview") else [])
     elif os.path.exists(os.path.join(ep, "episode.json")):
         E = json.load(open(os.path.join(ep, "episode.json"), encoding="utf-8"))
         texts = [R.spoken(s["say"], E.get("spell")) for s in E["scenes"]]

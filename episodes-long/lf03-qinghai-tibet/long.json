@@ -4,6 +4,39 @@
  "speed": 0.9,
  "gap": 1.2,
  "lead": 0.0,
+ "preview": {
+  "say": "Coming up: the highest railway on Earth, track laid on ground that has stayed frozen for thousands of years, passages built for the Tibetan antelope, the highest railway tunnel in the world, and the long road to Lhasa.",
+  "shots": [
+   [
+    1,
+    1
+   ],
+   [
+    32,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    33,
+    1
+   ],
+   [
+    38,
+    1
+   ]
+  ]
+ },
  "beats": [
   {
    "dur": 9,

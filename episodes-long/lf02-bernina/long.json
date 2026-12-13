@@ -4,6 +4,39 @@
  "speed": 0.9,
  "gap": 1.2,
  "lead": 0.0,
+ "preview": {
+  "say": "Coming up: a railway that crosses the Alps with no cog at all, a lake that sends its water to two different seas, a steam snowplough more than a century old, and a stone viaduct where the train turns a full circle.",
+  "shots": [
+   [
+    16,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    23,
+    0
+   ],
+   [
+    33,
+    0
+   ],
+   [
+    34,
+    1
+   ]
+  ]
+ },
  "beats": [
   {
    "dur": 9,

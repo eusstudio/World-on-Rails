@@ -38,8 +38,12 @@ def probe(path):
     s = j["streams"][0]; return s["width"], s["height"], float(j["format"]["duration"])
 
 
-def overlay_png(path, credit=None, chapter=None, title=None, sub=None):
+def overlay_png(path, credit=None, chapter=None, title=None, sub=None, tag=None):
     im = Image.new("RGBA", (OW, OH), (0, 0, 0, 0)); d = ImageDraw.Draw(im); k = SCALE
+    if tag:          # small label on the opening preview, e.g. COMING UP
+        f = font("Inter-Black.otf", 54); tw = d.textlength(tag, font=f)
+        d.rounded_rectangle((90 * k, 80 * k, 90 * k + tw + 70 * k, 170 * k), 16 * k, fill=(255, 196, 0, 235))
+        d.text((125 * k, 125 * k), tag, font=f, fill=(20, 20, 20, 255), anchor="lm")
     if credit:
         f = font("Inter-Medium.otf", 34); t = credit
         tw = d.textlength(t, font=f)
@@ -63,7 +67,7 @@ def overlay_png(path, credit=None, chapter=None, title=None, sub=None):
 
 def render_shot(ep, sh, dur, out, tmp, idx, fade_in=False, fade_out=False):
     ov = os.path.join(tmp, f"ov{idx}.png")
-    overlay_png(ov, sh.get("credit"), sh.get("_chapter"), sh.get("title"), sh.get("sub"))
+    overlay_png(ov, sh.get("credit"), sh.get("_chapter"), sh.get("title"), sh.get("sub"), sh.get("_tag"))
     fades = []
     if fade_in: fades.append("fade=t=in:st=0:d=0.6")
     if fade_out: fades.append(f"fade=t=out:st={dur - 0.6:.2f}:d=0.6")
@@ -117,7 +121,7 @@ def main(ep, preview=False):
     import render_rail as R
     E = json.load(open(os.path.join(ep, "long.json"), encoding="utf-8"))
     tmp = tempfile.mkdtemp(prefix="long_")
-    beats = E["beats"]
+    beats = E["beats"] = with_preview(E)
     import speech
     for b in beats:
         if b.get("say"): b["say"] = speech.say(b["say"])
@@ -199,6 +203,24 @@ def main(ep, preview=False):
     elif ch: ch[0] = "0:00 " + ch[0].split(" ", 1)[1]
     open(os.path.join(ep, "chapters.txt"), "w").write("\n".join(ch) + "\n")
     print("wrote", out, flush=True)
+
+
+def with_preview(E):
+    """Put the opening preview in front of the beats: a quick montage of shots taken from later in the video,
+    with one line of narration on what is coming. long.json:
+      "preview": {"say": "Coming up: ...", "shots": [[beat, shot], [beat, shot, clip_start], ...]}
+    Beat and shot numbers count from 0 in the beats list as written."""
+    import copy
+    pv, beats = E.get("preview"), E["beats"]
+    if not pv or (beats and beats[0].get("_preview")): return beats
+    shots = []
+    for ref in pv["shots"]:
+        sh = copy.deepcopy(beats[ref[0]]["shots"][ref[1]])
+        for k in ("title", "sub", "_chapter"): sh.pop(k, None)
+        sh["w"] = 1; sh["_tag"] = pv.get("tag", "COMING UP")
+        if len(ref) > 2 and "clip" in sh: sh["start"] = ref[2]
+        shots.append(sh)
+    return [{"_preview": True, "say": pv["say"], "shots": shots, "gap": pv.get("gap", 0.8)}] + beats
 
 
 def music_bed(ep, vtr, E):
