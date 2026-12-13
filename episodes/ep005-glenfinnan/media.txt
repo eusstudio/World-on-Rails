@@ -4,3 +4,5 @@
 clip|Aerial views of the Jacobite Steam Train crossing the Glenfinnan Viaduct, Glenfinnan, Lochaber Highland, United Kingdom.webm|0|140
 photo|Arches of Glenfinnan Viaduct - geograph.org.uk - 7242841.jpg|glenfinnan_arches.jpg
 photo|Glenfinnan Viaduct - Jacobite Express.jpg|glenfinnan_jacobite.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Skye Cuillin (ISRC USUAN1100346).mp3|0

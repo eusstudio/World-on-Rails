@@ -2,3 +2,5 @@
 # clip | Commons file name | start seconds | length seconds
 # photo | Commons file name | local name
 clip|From Preda to Bergün with Rhaetian Railway, aerial video.webm|0|280
+# background music (soothing, free licence, a different track for every Short)
+music|Kevin MacLeod - Calmant.ogg|0

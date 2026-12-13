@@ -3,3 +3,5 @@
 # photo | Commons file name | local name
 clip|Landwasserviadukt, aerial video.webm|0|165
 photo|Landwasserviadukt im Bau.JPG|landwasser_build.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Kevin MacLeod - Autumn Day.ogg|0

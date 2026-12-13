@@ -6,6 +6,7 @@
 Reads episodes/<id>/media.txt:
   clip  | Commons file name | start seconds | length seconds   -> clips/<safe name>.mp4
   photo | Commons file name | local name                       -> img/<local name>
+  music | Commons file name | start seconds (optional)         -> music.<ext> (background music)
 Lines starting with # are skipped. Files already present are kept.
 """
 import os, re, subprocess, sys, time, urllib.parse, urllib.request
@@ -75,6 +76,16 @@ def main(ep):
                             "-vf", "scale=-2:'min(2160,ih)'", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", out], check=True)
             os.remove(src)
             alias(out, plain(name), counts)
+        elif kind == "music":     # background music; a failed download means narration only, never a failed run
+            name = parts[1]; ext = os.path.splitext(name)[1].lower() or ".ogg"
+            out = os.path.join(ep, "music" + ext)
+            if os.path.exists(out): continue
+            try:
+                print("music", name); get(name, out)
+                if len(parts) > 2 and parts[2]: open(os.path.join(ep, "music_start.txt"), "w").write(parts[2])
+            except BaseException as e:
+                print("::warning::music download failed, the Short will have narration only:", e)
+                if os.path.exists(out): os.remove(out)
         elif kind == "photo":
             name, local = parts[1], parts[2]
             out = os.path.join(ep, "img", local)

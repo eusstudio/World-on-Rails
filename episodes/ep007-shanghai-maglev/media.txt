@@ -6,3 +6,5 @@ clip|Walktrough Transrapid Shanghai.webm|150|40
 photo|Shanghai Maglev 2.jpg|maglev_2.jpg
 photo|The Shanghai Transrapid maglev train.jpg|maglev_transrapid.jpg
 photo|Shanghai Maglev 1.jpg|maglev_1.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Guzheng Morning (Antti Luode).mp3|0

@@ -7,3 +7,5 @@ photo|Union Pacific Big Boy 4014 Cajon Summit October 13th, 2019.jpg|bigboy_cajo
 photo|Union Pacific Big Boy 4014 in Counsman, CA.jpg|bigboy_side.jpg
 photo|Union Pacific Big Boy 4014 (14052151651).jpg|bigboy_2014.jpg
 photo|Union Pacific Big Boy 4014 and Living Legend 844 holiday double header in Colorado dllu.jpg|bigboy_steam.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Americana (ISRC USUAN1200092).mp3|0

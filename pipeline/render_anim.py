@@ -478,7 +478,7 @@ def render(ep_dir, preview=False, audio_only=False):
     total = t + 0.6; print(f"duration {total:.1f}s")
     vtr = np.zeros(int(total * SR) + SR, np.float32)
     for (s, d), a in zip(segs, voice): vtr[int(s * SR):int(s * SR) + len(a)] += a
-    mix = vtr + R.music(len(vtr) / SR) * 0.55; mix /= max(1e-6, np.abs(mix).max()) / 0.9
+    mix = vtr + music_bed(ep_dir, vtr); mix /= max(1e-6, np.abs(mix).max()) / 0.9
     wav = os.path.join(tmp, "mix.wav")
     with wave.open(wav, "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
@@ -586,6 +586,34 @@ def render(ep_dir, preview=False, audio_only=False):
     for n in range(int(total * FPS)):
         ff.stdin.write(frame(n).tobytes())
     ff.stdin.close(); ff.wait(); print("wrote", out)
+
+
+def music_bed(ep_dir, vtr):
+    """Soothing background music from the episode's music.* file (fetched from Commons by media.txt and credited
+    in description.txt), kept well under the narration. No file, or any problem with it: narration only.
+    The old synthesised chords-and-clacks track is not used any more (13 Dec 2026)."""
+    import glob
+    n = len(vtr); files = sorted(glob.glob(os.path.join(ep_dir, "music.*")))
+    if not files:
+        print("no music file: narration only", flush=True); return np.zeros(n, np.float32)
+    try:
+        st = os.path.join(ep_dir, "music_start.txt")
+        start = float(open(st).read().strip()) if os.path.exists(st) else 0.0
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{start:.2f}", "-i", files[0], "-t", f"{n / SR + 1:.2f}",
+                              "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout
+        a = np.frombuffer(raw, np.float32).copy()
+        if len(a) < SR: raise ValueError("music file too short")
+        while len(a) < n: a = np.concatenate([a, a])
+        a = a[:n]; a /= max(1e-6, np.sqrt(np.mean(a ** 2)))
+        fi, fo = min(n, SR), min(n, int(1.5 * SR))
+        a[:fi] *= np.linspace(0, 1, fi, dtype=np.float32); a[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+        voiced = np.abs(vtr) > 0.01
+        vrms = np.sqrt(np.mean(vtr[voiced] ** 2)) if voiced.any() else 0.1
+        talk = np.clip(np.convolve(voiced.astype(np.float32), np.ones(SR // 2) / (SR // 2), "same") * 4, 0, 1)
+        print(f"music {os.path.basename(files[0])} from {start:.0f}s", flush=True)
+        return (a * vrms * (0.30 - 0.18 * talk)).astype(np.float32)      # ~18 dB under the voice while it speaks
+    except Exception as e:
+        print("::warning::music skipped, narration only:", e, flush=True); return np.zeros(n, np.float32)
 
 
 if __name__ == "__main__":
