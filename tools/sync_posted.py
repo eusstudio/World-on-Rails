@@ -15,16 +15,18 @@ from publish_youtube import API, access_token, req, read
 tok = access_token()
 ch = req("GET", f"{API}/youtube/v3/channels?part=contentDetails&mine=true", tok)
 uploads = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
-on_channel, page = {}, ""
+on_channel, page, shown = {}, "", []
 for _ in range(3):
     q = urllib.parse.urlencode({"part": "snippet,status", "playlistId": uploads, "maxResults": 50, **({"pageToken": page} if page else {})})
     j = req("GET", f"{API}/youtube/v3/playlistItems?{q}", tok)
     for it in j.get("items", []):
         sn = it["snippet"]
         on_channel.setdefault(sn["title"].strip(), (sn["resourceId"]["videoId"], sn.get("publishedAt", "")))
+        shown.append(f'  {it.get("status", {}).get("privacyStatus", "?"):8} {sn["resourceId"]["videoId"]}  {sn["title"].strip()[:60]}')
     page = j.get("nextPageToken")
     if not page: break
-print(f"{len(on_channel)} videos on the channel")
+print(f"{len(on_channel)} videos on the channel (newest first):")
+print("\n".join(shown[:10]))
 
 p = "state/posted.json"
 posted = json.load(open(p)) if os.path.exists(p) else {}
