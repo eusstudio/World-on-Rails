@@ -2,10 +2,10 @@
 # clip | Commons file name | start seconds | length seconds
 # photo | Commons file name | local name
 clip|Darjeeling toy train.webm|0|24
+clip|DHR Sukna Station - 01.webm|0|11
+clip|Ghum Railway Station, Darjeeling 01.webm|0|12
 photo|The iconic Steam locomotives of The Darjeeling Himalayan Railway.jpg|dhr_steam.jpg
-photo|Toy Train by Paramanu Sarkar 01.jpg|dhr_toytrain.jpg
 photo|Darjeeling Himalayan Railway (2010) 3.jpg|dhr_road.jpg
 photo|Darjeeling Himalayan Railway,toy train (2).jpg|dhr_locos.jpg
-photo|Darjeeling railway station 02.jpg|dhr_station.jpg
 # background music (soothing, free licence, a different track for every Short)
 music|Raga Tilanga.ogg|0

@@ -35,24 +35,14 @@
    "cap": "It is the Darjeeling Himalayan Railway in India. Its track is just 2 feet wide, and it opened in 1881."
   },
   {
-   "img": "dhr_toytrain.jpg",
-   "credit": "Paramanu Sarkar, CC BY-SA 4.0",
    "head": "Climbing 2,000 metres",
-   "kind": "photo",
-   "kb": [
-    [
-     0.4,
-     0.5,
-     1.15
-    ],
-    [
-     0.6,
-     0.5,
-     1.15
-    ]
-   ],
    "say": "It climbs from about one hundred metres above the sea to more than two thousand, in less than ninety kilometres.",
-   "cap": "It climbs from about 100 metres above the sea to more than 2,000, in less than 90 kilometres."
+   "cap": "It climbs from about 100 metres above the sea to more than 2,000, in less than 90 kilometres.",
+   "kind": "clip",
+   "clip": "DHR_Sukna_Station___01.mp4",
+   "start": 0,
+   "credit": "Sumit Surai, CC BY-SA 4.0",
+   "cx": 0.5
   },
   {
    "img": "dhr_road.jpg",
@@ -95,24 +85,14 @@
    "cap": "Its little B class steam engines were built between 1889 and 1925, and some of them still run today."
   },
   {
-   "img": "dhr_station.jpg",
-   "credit": "Bernard Gagnon, CC BY-SA 4.0",
    "head": "Ghum: 2,258 metres",
-   "kind": "photo",
-   "kb": [
-    [
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     0.5,
-     0.48,
-     1.18
-    ]
-   ],
    "say": "Near the top it passes Ghum, two thousand two hundred and fifty eight metres up, the highest station on the line.",
-   "cap": "Near the top it passes Ghum, 2,258 metres up, the highest station on the line."
+   "cap": "Near the top it passes Ghum, 2,258 metres up, the highest station on the line.",
+   "kind": "clip",
+   "clip": "Ghum_Railway_Station__Darjeeling_01.mp4",
+   "start": 0,
+   "credit": "Indrajit Das, CC BY 3.0",
+   "cx": 0.5
   },
   {
    "head": "World Heritage",

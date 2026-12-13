@@ -35,24 +35,14 @@
    "cap": "Meet Big Boy, number 4014. Built in 1941, it is one of the largest steam locomotives ever made."
   },
   {
-   "img": "bigboy_side.jpg",
-   "credit": "Fan Railer, CC BY-SA 4.0",
    "head": "16 driving wheels",
-   "kind": "photo",
-   "kb": [
-    [
-     0.35,
-     0.5,
-     1.25
-    ],
-    [
-     0.65,
-     0.5,
-     1.25
-    ]
-   ],
    "say": "It has sixteen driving wheels, and with its tender it is more than forty metres long.",
-   "cap": "It has 16 driving wheels, and with its tender it is more than 40 metres long."
+   "cap": "It has 16 driving wheels, and with its tender it is more than 40 metres long.",
+   "kind": "clip",
+   "clip": "Union_Pacific_4014_at_Speer__WY.mp4",
+   "start": 10,
+   "credit": "cozephyr, CC BY 3.0",
+   "cx": 0.5
   },
   {
    "head": "Built for mountains",
@@ -85,24 +75,14 @@
    "cap": "It was retired in 1959, and spent more than 50 years on display in California. Then Union Pacific bought it back."
   },
   {
-   "img": "bigboy_steam.jpg",
-   "credit": "Daniel Lu, CC BY-SA 4.0",
    "head": "Back from the dead",
-   "kind": "photo",
-   "kb": [
-    [
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     0.5,
-     0.48,
-     1.18
-    ]
-   ],
    "say": "Rebuilt to burn oil, it steamed again in May twenty nineteen. Today it is the largest working steam locomotive in the world.",
-   "cap": "Rebuilt to burn oil, it steamed again in May 2019. Today it is the largest working steam locomotive in the world."
+   "cap": "Rebuilt to burn oil, it steamed again in May 2019. Today it is the largest working steam locomotive in the world.",
+   "kind": "clip",
+   "clip": "UP_4014_Runs_Break_In_Trip_2_May_2019.mp4",
+   "start": 4,
+   "credit": "cozephyr, CC BY 3.0",
+   "cx": 0.5
   },
   {
    "head": "Would you ride behind it?",
