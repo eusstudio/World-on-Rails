@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "dry-run = render and check sign-in only; publish = post it"
+        description: "dry-run = render and check sign-in only; publish = post it now; publish-at-slot = upload now, YouTube makes it public at the next 2 PM Pacific slot (use if the timed run did not start)"
         type: choice
-        options: [dry-run, publish]
+        options: [dry-run, publish, publish-at-slot]
         default: dry-run
       episode:
         description: "Episode folder to use (empty = next in the queue)"
@@ -28,8 +28,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
-      PUBLISH: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' }}
-      SCHEDULED: ${{ github.event_name == 'schedule' }}
+      PUBLISH: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' || inputs.mode == 'publish-at-slot' }}
+      SCHEDULED: ${{ github.event_name == 'schedule' || inputs.mode == 'publish-at-slot' }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
