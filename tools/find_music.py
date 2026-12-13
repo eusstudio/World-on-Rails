@@ -22,5 +22,6 @@ for words in sys.argv[1:]:
         ii = (p.get("videoinfo") or p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})
         lic = m.get("LicenseShortName", {}).get("value", "?"); dur = ii.get("duration") or 0
         size = f"{ii.get('width', 0)}x{ii.get('height', 0)} | " if KIND == "video" else ""
-        print(f"{float(dur):7.0f}s | {size}{lic[:22]:22} | {p['title']}")
+        import re; who = re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "?")).strip()[:40]
+        print(f"{float(dur):7.0f}s | {size}{lic[:22]:22} | {who:40} | {p['title']}")
     time.sleep(1)
