@@ -38,6 +38,8 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+      - name: Skip episodes that are already on the channel
+        run: python3 tools/sync_posted.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pick the episode
         id: pick
         run: python3 tools/next_episode.py "${{ inputs.episode }}" | tee -a "$GITHUB_OUTPUT"

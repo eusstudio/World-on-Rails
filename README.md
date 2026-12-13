@@ -56,5 +56,12 @@ clarity pass and sharpening. Photos get the same treatment.
 ## Home page and privacy policy
 
 `site/` is a free static site (home, privacy policy, terms) for the Google sign-in's branding page.
-It is live on GitHub Pages at https://eusnaur.github.io/world-on-rails/ (served from the gh-pages branch;
-the Website workflow copies site/ there whenever it changes).
+It is live on GitHub Pages at https://eusnaur.github.io/world-on-rails/, served from the gh-pages branch of
+the old repository eusnaur/world-on-rails, where posting started. It stays there because Google's branding
+page points to it. Posting moved to eusstudio/World-on-Rails on 13 Dec 2026; the Website workflow here only
+runs by hand.
+
+## No double posts
+
+Before picking an episode, both posting workflows run `tools/sync_posted.py`: any episode whose title is
+already on the channel is marked as posted in `state/posted.json`, so a video is never uploaded twice.
