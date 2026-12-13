@@ -184,9 +184,7 @@ def main(ep, preview=False):
     open(lst, "w").write("".join(f"file '{p}'\n" for p in segs))
     vtr = np.zeros(int(total * SR) + SR, np.float32)
     for b, a in zip(beats, voice): s0 = int(b["_t"] * SR); vtr[s0:s0 + len(a)] += a
-    mus = R.music(len(vtr) / SR, seed=E.get("music_seed", 11))
-    env = np.convolve((np.abs(vtr) > 0.01).astype(np.float32), np.ones(SR // 2) / (SR // 2), "same")
-    mix = vtr + mus * (0.42 - 0.22 * np.clip(env * 3, 0, 1))
+    mix = vtr + music_bed(ep, vtr, E)
     mix /= max(1e-6, np.abs(mix).max()) / 0.9
     wav = os.path.join(tmp, "mix.wav")
     with wave.open(wav, "w") as w:
@@ -201,6 +199,48 @@ def main(ep, preview=False):
     elif ch: ch[0] = "0:00 " + ch[0].split(" ", 1)[1]
     open(os.path.join(ep, "chapters.txt"), "w").write("\n".join(ch) + "\n")
     print("wrote", out, flush=True)
+
+
+def music_bed(ep, vtr, E):
+    """Background music from EP/music (fetched from Commons, credited in the description), played in order,
+    crossfaded, looped if short and faded out at the end. It sits well under the narration (about 20 dB
+    below the voice while someone speaks, about 11 dB below in the pauses). No files: no music at all.
+    The old synthesised chords-and-clacks track is not used any more (13 Dec 2026)."""
+    d = os.path.join(ep, "music")
+    files = sorted(os.path.join(d, f) for f in os.listdir(d)) if os.path.isdir(d) else []
+    n = len(vtr)
+    if not files:
+        print("no music files: narration only", flush=True); return np.zeros(n, np.float32)
+    xf = 3 * SR
+    tracks = []
+    for f in files:
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                             check=True, capture_output=True).stdout
+        a = np.frombuffer(raw, np.float32).copy()
+        nz = np.flatnonzero(np.abs(a) > 1e-3)           # trim silence at both ends
+        if len(nz): a = a[nz[0]:nz[-1] + 1]
+        rms = np.sqrt(np.mean(a ** 2)) if len(a) else 0
+        if rms > 0: tracks.append(a / rms)               # every track at the same loudness
+        print(f"music {os.path.basename(f)} {len(a) / SR:.0f}s", flush=True)
+    bed = np.zeros(0, np.float32); k = 0
+    while len(bed) < n and tracks:
+        a = tracks[k % len(tracks)]; k += 1
+        if len(bed) >= xf and len(a) > 2 * xf:
+            ramp = np.linspace(0, 1, xf, dtype=np.float32)
+            head = bed[-xf:] * (1 - ramp) + a[:xf] * ramp
+            bed = np.concatenate([bed[:-xf], head, a[xf:]])
+        else:
+            bed = np.concatenate([bed, a])
+    bed = bed[:n].astype(np.float32)
+    fo = min(6 * SR, n); bed[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+    fi = min(2 * SR, n); bed[:fi] *= np.linspace(0, 1, fi, dtype=np.float32)
+    voiced = np.abs(vtr) > 0.01
+    vrms = np.sqrt(np.mean(vtr[voiced] ** 2)) if voiced.any() else 0.1
+    talk = np.convolve(voiced.astype(np.float32), np.ones(SR) / SR, "same")      # ~1 s smoothing, no pumping
+    talk = np.clip(talk * 4, 0, 1)
+    under, gaps = float(E.get("music_under", 0.10)), float(E.get("music_gaps", 0.28))
+    gain = vrms * (gaps - (gaps - under) * talk)
+    return bed * gain
 
 
 if __name__ == "__main__":

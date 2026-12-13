@@ -48,3 +48,6 @@ photo|Lhasa Railway Station Tibet China 西藏 拉萨站 - panoramio.jpg
 photo|Lhasa Railway Station, Tibet.jpg
 photo|3,650m Lhasa Railway Station Qinghai Tibet Railway Tibet China 西藏 青藏铁路 拉萨站 - panoramio.jpg
 photo|2020 格尔木站新站房.jpg
+# background music (calm, free licence), played in this order
+music|Kevin MacLeod - Inner Light.ogg
+music|Healing (Kevin MacLeod) (ISRC USUAN1200048).oga

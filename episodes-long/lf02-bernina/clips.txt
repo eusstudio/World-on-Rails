@@ -49,3 +49,7 @@ photo|20240901.Bernina Express train.-037.jpg
 photo|20240901.Bernina Express train.-028.jpg
 photo|CH-NB Photoglob-Wehrli EAD-WEHR-11377-B.tif
 photo|2011-08-02 12-04-35 Switzerland Alp Grüm.jpg
+# background music (calm, free licence), played in this order
+music|Satie Gymnopedie No 1 performed by Michael Laucke.flac
+music|Satie Gymnopedie No 2 performed by Michael Laucke.flac
+music|Satie Gymnopedie No 3 performed by Michael Laucke.flac

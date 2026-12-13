@@ -1,5 +1,6 @@
 """Fetch the chosen Commons clips and photos at source resolution (max 2160 lines) into EP/clips and EP/img.
 request/clips.txt lines:  clip|Commons file name|start|seconds   or   photo|Commons file name
+                          or   music|Commons file name   (background music, played in list order)
 Writes EP/credits.json with author and licence for each file."""
 import json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 UA = "WorldOnRailsFootageFetch/1.1 (free-licence footage for credited videos) python-urllib/3"
@@ -35,6 +36,7 @@ def alias(out, name):
         os.link(out, o)
         return os.path.basename(o)
 credits = {}
+nmus = 0
 for line in lines:
     kind, name, *rest = line.split("|")
     time.sleep(0.5)
@@ -50,6 +52,10 @@ for line in lines:
     if kind == "clip":
         out = f"{EP}/clips/{local(name)}{os.path.splitext(name)[1].lower()}"
         if not os.path.exists(out): os.replace(raw, out)
+    elif kind == "music":
+        os.makedirs(f"{EP}/music", exist_ok=True); nmus += 1
+        out = f"{EP}/music/{nmus:02d}_{local(name)}{os.path.splitext(name)[1].lower()}"
+        if not os.path.exists(out): os.replace(raw, out)
     else:
         out = f"{EP}/img/{local(name)}.jpg"
         try:
@@ -62,7 +68,7 @@ for line in lines:
             print("PIL failed, trying ffmpeg", e, flush=True)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-vf", "scale='min(6000,iw)':-2", "-q:v", "2", out], check=True)
     credits[os.path.basename(out)] = {"file": name, "by": by, "lic": lic, "w": ii.get("width"), "h": ii.get("height")}
-    o = alias(out, name)
+    o = alias(out, name) if kind != "music" else None
     if o: credits[o] = credits[os.path.basename(out)]
     print("ok", kind, name, ii.get("width"), ii.get("height"), lic, flush=True)
 json.dump(credits, open(f"{EP}/credits.json", "w"), indent=1, ensure_ascii=False)

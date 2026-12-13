@@ -4,7 +4,6 @@
  "speed": 0.9,
  "gap": 1.2,
  "lead": 0.0,
- "music_seed": 63,
  "beats": [
   {
    "dur": 9,
