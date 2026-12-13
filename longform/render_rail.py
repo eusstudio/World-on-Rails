@@ -121,7 +121,7 @@ def tts(text, tmp, speed=1.0):
 
 # ------------------------------------------------------------------ music
 def music(dur, seed=7):
-    n = int(dur * SR); t = np.arange(n) / SR; out = np.zeros(n, np.float32)
+    n = int(round(dur * SR)); t = np.arange(n) / SR; out = np.zeros(n, np.float32)
     chords = [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 207.65, 246.94]]
     bar = 4.0
     for i in range(int(dur / bar) + 1):
