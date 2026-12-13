@@ -18,6 +18,10 @@ jobs:
       - run: |
           set -o pipefail
           python3 tools/publish_youtube.py --check 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: What the sign-in may do (scopes)
+        run: |
+          set -o pipefail
+          python3 tools/check_scopes.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
       - name: What would post next (reads the channel, changes nothing)
         run: |
           set -o pipefail
