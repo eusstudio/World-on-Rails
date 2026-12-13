@@ -11,7 +11,8 @@ def year(y):
     if 2000 <= y < 2010: return "two thousand " + ONES[b]
     return two(a) + " " + (two(b) if b >= 10 else "oh " + ONES[b])
 SPELL = {"Göschenen": "Goeschenen", "Zürich": "Zurich", "Flüelen": "Flueelen", "St. Moritz": "Saint Moritz",
-         "Graubünden": "Graubuenden", "Bergün": "Berguen", "Müller": "Mueller"}
+         "Graubünden": "Graubuenden", "Bergün": "Berguen", "Müller": "Mueller",
+         "Grüm": "Gruem", "Palü": "Palue"}
 def say(text):
     for a, b in SPELL.items(): text = text.replace(a, b)
     text = re.sub(r"\b(1[6-9]\d\d|20\d\d)\b", lambda m: year(int(m.group(1))), text)
@@ -29,3 +30,4 @@ LEX.update({"moritz": "m ə ɹ ˈ ɪ t s", "graubuenden": "ɡ ɹ W b ˈ ʊ n d �
     "schmitten": "ʃ m ˈ ɪ t ə n", "thusis": "t ˈ u z ɪ s", "tirano": "t ɪ ɹ ˈ ɑ n O", "tighter": "t ˈ I ɾ ə ɹ",
     "tightest": "t ˈ I ɾ ə s t"})
 LEX.update({"mueller": "m ˈ u l ə ɹ", "zeerleder": "t s ˈ A ɹ l A d ə ɹ", "oberalp": "ˈ O b ə ɹ ˌ æ l p"})
+LEX.update({"gruem": "ɡ ɹ ˈ u m", "palue": "p ˈ ɑ l u"})

@@ -825,5 +825,25 @@
     }
    ]
   }
- ]
+ ],
+ "lexicon": {
+  "amdo": "ˈ ɑ m d O",
+  "chumar": "t ʃ ˈ u m ɑ ɹ",
+  "cuona": "t s w ˈ O n ə",
+  "fenghuoshan": "f ə ŋ h w ˈ O ʃ ɑ n",
+  "golmud": "ɡ ˈ O l m u d",
+  "hoh": "h ˈ O",
+  "kunlun": "k ˈ u n l u n",
+  "nagqu": "n ˈ ɑ k t ʃ u",
+  "nyingchi": "n j ˈ ɪ ŋ t ʃ i",
+  "paul": "p ˈ ɑ l",
+  "sanchahe": "s ˈ ɑ n t ʃ ɑ h ə",
+  "shigatse": "ʃ ɪ ɡ ˈ ɑ t s ə",
+  "tanggula": "t ˈ ɑ ŋ ɡ u l ə",
+  "theroux": "θ ə ɹ ˈ u",
+  "tuotuo": "t w ˈ O t w O",
+  "xil": "ʃ ˈ i l",
+  "yuzhu": "j ˈ u d ʒ u",
+  "saltwater": "s ˈ ɑ l t w ˌ ɑ ɾ ə ɹ"
+ }
 }

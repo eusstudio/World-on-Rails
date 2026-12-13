@@ -16,6 +16,7 @@ import speech
 
 eps = sys.argv[1:] or sorted(glob.glob(os.path.join(ROOT, "episodes", "*")) + glob.glob(os.path.join(ROOT, "episodes-long", "*")))
 posted = json.load(open(os.path.join(ROOT, "state", "posted.json")))
+tokens = {l.rsplit(" ", 1)[0] for l in open(os.path.join(R.KOKORO_DIR, "tokens.txt"), encoding="utf-8") if l.strip()}
 bad = 0
 for ep in eps:
     name = os.path.basename(ep.rstrip("/"))
@@ -28,7 +29,10 @@ for ep in eps:
         texts = [R.spoken(s["say"], E.get("spell")) for s in E["scenes"]]
     else:
         continue
-    man = {k.lower() for k in {**speech.LEX, **E.get("lexicon", {})}}
+    lex = {**speech.LEX, **E.get("lexicon", {})}
+    man = {k.lower() for k in lex}
+    odd = sorted({p for v in lex.values() for p in v.split() if p not in tokens})
+    if odd: bad += 1; print(f"{name}: unknown sound symbols in lexicon: {odd}")
     miss = sorted({w for t in texts for w in R.oov_words(t) if w.lower() not in man and not R.guess_phones(w)})
     bad += bool(miss)
     print(f"{name}: " + (", ".join(miss) if miss else "all words OK"))

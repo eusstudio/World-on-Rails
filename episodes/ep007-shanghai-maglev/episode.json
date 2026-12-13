@@ -104,5 +104,10 @@
    "credit": "2rue, BarsMonster and Ron Meerbeek, CC BY 3.0",
    "cx": 0.32
   }
- ]
+ ],
+ "lexicon": {
+  "pudong": "p ˈ u d ʊ ŋ",
+  "thyssenkrupp": "t ˈ ɪ s ə n k ɹ ˌ ʊ p",
+  "transrapid": "t ɹ ˈ æ n z ɹ ə p ɪ d"
+ }
 }
