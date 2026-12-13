@@ -80,6 +80,15 @@
      "w": 1
     },
     {
+     "clip": "Bernina_Express_from_Tirano_to_Chur__PeakNav_3D_terrain_render.mp4",
+     "start": 0,
+     "speed": 0.8,
+     "credit": "Upabjojr, CC BY 4.0 (3D terrain render)",
+     "crop_zoom": 1.35,
+     "cy": 1.0,
+     "w": 1.2
+    },
+    {
      "photo": "Alp_Gr_m_railway_station_2022_09_27_08.jpg",
      "zoom": "out",
      "credit": "Leonhard Lenz, CC0",
@@ -169,10 +178,13 @@
      "w": 1
     },
     {
-     "photo": "Alp_Gr_m_railway_station_turn_in_snow.jpg",
-     "zoom": "in",
-     "credit": "Paradise Chronicle, CC BY-SA 4.0",
-     "w": 1
+     "clip": "Bernina_Express_from_Tirano_to_Chur__PeakNav_3D_terrain_render.mp4",
+     "start": 4,
+     "speed": 0.8,
+     "credit": "Upabjojr, CC BY 4.0 (3D terrain render)",
+     "crop_zoom": 1.35,
+     "cy": 1.0,
+     "w": 1.2
     }
    ]
   },

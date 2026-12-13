@@ -86,7 +86,8 @@ def render_shot(ep, sh, dur, out, tmp, idx, fade_in=False, fade_out=False):
         st = float(sh.get("start", 0))
         speed = float(sh.get("speed", 1.0))
         if st + dur * speed > sd: st = max(0.0, sd - dur * speed - 0.05)
-        vf = (f"setpts=PTS/{speed},fps={FPS},scale={OW}:{OH}:force_original_aspect_ratio=increase:flags=lanczos,"
+        cz = float(sh.get("crop_zoom", 1.0))   # >1 trims the edges, e.g. 1.35 with cy 1 drops labels at the top
+        vf = (f"setpts=PTS/{speed},fps={FPS},scale={int(OW * cz) // 2 * 2}:{int(OH * cz) // 2 * 2}:force_original_aspect_ratio=increase:flags=lanczos,"
               f"crop={OW}:{OH}:(iw-{OW})*{sh.get('cx', 0.5)}:(ih-{OH})*{sh.get('cy', 0.5)},"
               f"{L.clip_filter(src, st, dur * speed)}{GRADE},{sharp}")
         inp = ["-ss", f"{st:.2f}", "-t", f"{dur * speed + 0.2:.2f}", "-i", src]
