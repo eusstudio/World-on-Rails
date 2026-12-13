@@ -1,8 +1,8 @@
 name: Website
 # Copies site/ (home page, privacy policy, terms) to a gh-pages branch for GitHub Pages.
-# The live site stays at https://eusnaur.github.io/world-on-rails/ (the old repository), because the
-# Google sign-in's branding page points there. This copy only runs by hand, if the site ever moves here
-# (then update the home, privacy and terms addresses on Google's branding page too).
+# Since 13 Dec 2026 the site is served from this repository's gh-pages branch
+# (https://eusstudio.github.io/World-on-Rails/), after the old eusnaur repository was retired.
+# Run this by hand after changing site/. Google's branding page must point at the addresses above.
 on:
   workflow_dispatch:
 permissions:
