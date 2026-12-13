@@ -71,11 +71,33 @@ def guess_phones(word):
     return None
 
 
-def prepare_lexicon(texts, tmp):
+def _speech():
+    """longform/speech.py: shared place-name spellings (SPELL) and pronunciations (LEX)."""
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "longform"))
+    try:
+        import speech; return speech
+    except ImportError:
+        return None
+
+
+def spoken(text, spell=None):
+    """The narration as the voice should read it: shared spellings (Bergün -> Berguen) plus the episode's own.
+    Captions keep the original text."""
+    sp = _speech()
+    for a, b in {**(sp.SPELL if sp else {}), **(spell or {})}.items(): text = text.replace(a, b)
+    return text
+
+
+def prepare_lexicon(texts, tmp, manual=None):
+    """Words the voice can't say are skipped silently, so give every word a pronunciation: base lexicon,
+    then the shared list in longform/speech.py and the episode's own "lexicon", then guessed inflections."""
     global EXTRA_LEX
+    sp = _speech()
+    man = {k.lower(): v for k, v in {**(sp.LEX if sp else {}), **(manual or {})}.items()}
     extra, missing = {}, []
     for t in texts:
         for w in oov_words(t):
+            if w.lower() in man: continue
             ph = guess_phones(w)
             if ph: extra[w.lower().replace("\u2019", "'")] = ph
             else: missing.append(w)
@@ -83,7 +105,8 @@ def prepare_lexicon(texts, tmp):
     print("added to lexicon:", extra)
     EXTRA_LEX = os.path.join(tmp, "extra-lex.txt")
     with open(EXTRA_LEX, "w", encoding="utf-8") as f:
-        for k, v in extra.items(): f.write(f"{k} {v}\n")
+        for k, v in {**extra, **man}.items(): f.write(f"{k} {v}\n")
+    return sorted(set(missing))
 
 
 def kokoro():

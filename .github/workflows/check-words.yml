@@ -1,0 +1,29 @@
+name: Check narration words
+# Lists words in the queued episodes that the voice can't pronounce (it skips them silently).
+# Posts nothing. Run by hand, or push request/words.txt to main.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['request/words.txt']
+jobs:
+  words:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install -q pillow numpy
+      - uses: actions/cache@v4
+        with: { path: models/kokoro-multi-lang-v1_0, key: kokoro-multi-lang-v1_0 }
+      - name: Kokoro voice model (if not cached)
+        run: |
+          if [ ! -f models/kokoro-multi-lang-v1_0/lexicon-us-en.txt ]; then
+            mkdir -p models && cd models
+            curl -sSL -o k.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2
+            tar xjf k.tar.bz2 && rm k.tar.bz2
+          fi
+      - name: Words the voice would skip
+        env: { KOKORO_DIR: "${{ github.workspace }}/models/kokoro-multi-lang-v1_0" }
+        run: |
+          set -o pipefail
+          python3 tools/check_words.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"

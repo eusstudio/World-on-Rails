@@ -462,11 +462,11 @@ def render(ep_dir, preview=False, audio_only=False):
     fn = os.environ.get("EPISODE") or ("episode_anim.json" if os.path.exists(os.path.join(ep_dir, "episode_anim.json")) else "episode.json")
     E = json.load(open(os.path.join(ep_dir, fn)))
     tmp = tempfile.mkdtemp()
-    R.prepare_lexicon([s["say"] for s in E["scenes"]], tmp)
+    R.prepare_lexicon([R.spoken(s["say"], E.get("spell")) for s in E["scenes"]], tmp, E.get("lexicon"))
     segs, voice, t = [], [], 0.35
     os.makedirs(os.path.join(ep_dir, "audio"), exist_ok=True)
     for k, sc in enumerate(E["scenes"]):
-        a = R.tts(sc["say"], tmp, E.get("speed", 1.0)); d = len(a) / SR
+        a = R.tts(R.spoken(sc["say"], E.get("spell")), tmp, E.get("speed", 1.0)); d = len(a) / SR
         with wave.open(os.path.join(ep_dir, "audio", f"seg{k}.wav"), "w") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
         segs.append((t, d)); voice.append(a); t += d + 0.28
