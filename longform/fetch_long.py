@@ -1,5 +1,7 @@
 """Fetch the chosen Commons clips and photos at source resolution (max 2160 lines) into EP/clips and EP/img.
-request/clips.txt lines:  clip|Commons file name|start|seconds   or   photo|Commons file name
+request/clips.txt lines:  clip|Commons file name   (whole file)   or   photo|Commons file name
+                          or   clip|Commons file name|start|seconds   (only that window, for very long videos:
+                               the file is downloaded once, each window is cut to <local name>_<start>.mp4)
                           or   music|Commons file name   (background music, played in list order)
 Writes EP/credits.json with author and licence for each file."""
 import json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
@@ -15,6 +17,21 @@ def get(url, binary=False):
         except urllib.error.HTTPError as e:
             wait = max(int(e.headers.get("Retry-After") or 0), 5 * (k + 1))
             print("retry", e, "wait", wait, flush=True); time.sleep(wait)
+        except Exception as e:
+            print("retry", e, flush=True); time.sleep(10 * (k + 1))
+    raise RuntimeError("failed " + url)
+def fetch_to(url, dest):
+    """Stream a (possibly multi-GB) file to disk."""
+    for k in range(8):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300) as r, open(dest, "wb") as f:
+                while True:
+                    b = r.read(1 << 22)
+                    if not b: break
+                    f.write(b)
+            return
+        except urllib.error.HTTPError as e:
+            wait = max(int(e.headers.get("Retry-After") or 0), 5 * (k + 1)); print("retry", e, "wait", wait, flush=True); time.sleep(wait)
         except Exception as e:
             print("retry", e, flush=True); time.sleep(10 * (k + 1))
     raise RuntimeError("failed " + url)
@@ -48,6 +65,18 @@ for line in lines:
     by = strip(m.get("Artist", {}).get("value"))[:60]; lic = strip(m.get("LicenseShortName", {}).get("value"))
     raw = f"/tmp/raw_{local(name)}"
     src = ii.get("thumburl") if kind == "photo" and (ii.get("width") or 0) > 3840 else ii["url"]
+    if kind == "clip" and len(rest) >= 2:          # a window of a long video: download once, cut each window
+        out = f"{EP}/clips/{local(name)}_{int(float(rest[0]))}.mp4"
+        if not os.path.exists(out):
+            if not os.path.exists(raw):
+                for old in [f for f in os.listdir("/tmp") if f.startswith("raw_")]: os.remove("/tmp/" + old)   # free disk
+                t0 = time.time(); fetch_to(src, raw); print(f"downloaded {name} in {time.time() - t0:.0f}s", flush=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", rest[0], "-t", rest[1], "-i", raw, "-an",
+                            "-vf", "scale=-2:'min(2160,ih)'", "-c:v", "libx264", "-crf", "15", "-preset", "veryfast",
+                            "-pix_fmt", "yuv420p", out], check=True)
+        credits[os.path.basename(out)] = {"file": name, "by": by, "lic": lic, "w": ii.get("width"), "h": ii.get("height")}
+        print("ok window", name, rest[0], rest[1], lic, flush=True)
+        continue
     if not os.path.exists(raw): open(raw, "wb").write(get(src, binary=True)); time.sleep(3)
     if kind == "clip":
         out = f"{EP}/clips/{local(name)}{os.path.splitext(name)[1].lower()}"

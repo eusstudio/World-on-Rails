@@ -1,0 +1,54 @@
+clip|Bergensbanen NRK (part 1).webm|58|32
+clip|Bergensbanen NRK (part 1).webm|528|28
+clip|Bergensbanen NRK (part 1).webm|800|65
+clip|Bergensbanen NRK (part 1).webm|1985|85
+clip|Bergensbanen NRK (part 1).webm|2140|60
+clip|Bergensbanen NRK (part 1).webm|2903|127
+clip|Bergensbanen NRK (part 1).webm|3360|35
+clip|Bergensbanen NRK (part 1).webm|4095|20
+clip|Bergensbanen NRK (part 1).webm|4555|145
+clip|Bergensbanen NRK (part 1).webm|5895|40
+clip|Bergensbanen NRK (part 1).webm|6225|105
+clip|Bergensbanen NRK (part 1).webm|6366|46
+clip|Bergensbanen NRK (part 1).webm|6612|92
+clip|Bergensbanen NRK (part 1).webm|6738|88
+clip|Bergensbanen NRK (part 1).webm|7100|30
+clip|Bergensbanen NRK (part 1).webm|7343|14
+clip|Bergensbanen NRK (part 1).webm|8895|45
+clip|Bergensbanen NRK (part 1).webm|8958|34
+clip|Bergensbanen NRK (part 2).webm|20|35
+clip|Bergensbanen NRK (part 2).webm|150|72
+clip|Bergensbanen NRK (part 2).webm|705|355
+clip|Bergensbanen NRK (part 2).webm|1640|40
+clip|Bergensbanen NRK (part 2).webm|1781|25
+clip|Bergensbanen NRK (part 2).webm|2406|34
+clip|Bergensbanen NRK (part 2).webm|3606|39
+clip|Bergensbanen NRK (part 2).webm|5340|35
+clip|Bergensbanen NRK (part 2).webm|5470|80
+clip|Bergensbanen NRK (part 2).webm|6855|75
+clip|Bergensbanen NRK (part 2).webm|8205|85
+clip|Bergensbanen NRK (part 2).webm|8540|80
+clip|Bergensbanen NRK (part 3).webm|5105|35
+clip|Bergensbanen NRK (part 3).webm|5440|35
+photo|Bergen Station with three trainsx.jpg
+photo|Bergensbanen 1905s km302 Finse ubb-bs-fol-01096-040c (cropped).jpg
+photo|Finse og Hardangerjøkulen - Bergensbanen (5573181593).jpg
+photo|Bergensbanen 1901g km338 Gravehalstunnelen Bok20.jpg
+photo|Bergensbanen åpning 1909 (5573769520).jpg
+photo|Bergensbanen Höifjeldslokomotiv190class22 1909 no-nb foto NF W 09719 (cropped).jpg
+photo|25. Roterende Sneplog (16553602776).jpg
+photo|Bergensbanen km302 Finse 001 1908 ubb-kk-pk-0391 (cropped).jpg
+photo|250707-7164 - Steam rotary snow plough no. 4 - Finse.jpg
+photo|Myrdal Station with Flåmsbana train.jpg
+photo|Flåmsbana - Crowned the most beautiful train journey in the world (31942676101).jpg
+photo|Bergensbanen km322 Hallingsjkeid1908 no-nb foto NF W 08807 (cropped).jpg
+photo|Bergensbanen 1906 km312 Taugevand mittet264 no-nb digifoto AE2000092001 0028 (cropped).jpg
+photo|CargoNet El 19 Finse - Haugastøl.jpg
+photo|Bergensbanen Finsetunnel Finse 1997 3.jpg
+photo|Finse Rallarvegen 2018 (101656).jpg
+photo|20170315 Finse-Uvær.jpg
+photo|BergensbanenTrain.JPG
+# background music (calm, free licence), played in this order
+music|Grieg - Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (Musopen Symphony).flac
+music|Grieg's Suite for Strings, Op. 40, "From Holberg’s Time" - IV. Air - Chamber Orchestra - United States Marine Band.mp3
+music|Grieg's Suite for Strings, Op. 40, "From Holberg’s Time" - II. Sarabande - Chamber Orchestra - United States Marine Band.mp3
