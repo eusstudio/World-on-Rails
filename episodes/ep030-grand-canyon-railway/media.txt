@@ -1,0 +1,10 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Steam Locomotive Leaving Depot 10-01-2022.webm|0|27
+clip|Steam Locomotives- GCR 4960 and Santa Fe 3751 May 16, 2012 (7216564286).webm|0|60
+photo|4960 Northbound South of Willaha on Arizona's Kaibab Plateau.jpg|gc_plateau.jpg
+photo|Grand Canyon Depot - May 2018.jpg|gc_depot.jpg
+photo|GCRY 4960 100th Birthday special 2023.jpg|gc_4960.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|FAE Piano cafe - Mendelssohn's Songs Without Words, Book 5, Op 62, No. 1, Andante espressivo, MWV U 185.ogg|0

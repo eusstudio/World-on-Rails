@@ -1,0 +1,29 @@
+{
+ "flag": "US",
+ "title": "Grand Canyon Railway",
+ "headline": "SINCE 1901",
+ "claims": [
+  "Steam to the Canyon Rim!",
+  "Runs on Vegetable Oil!"
+ ],
+ "question": "Why Is It Called {the French Fry Express}?",
+ "source": {
+  "photo": "4960 Northbound South of Willaha on Arizona's Kaibab Plateau.jpg"
+ },
+ "crop": [
+  0.72,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.7,
+   0.58
+  ]
+ ]
+}
