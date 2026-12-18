@@ -528,7 +528,7 @@
   },
   {
    "chapter": "In the cab",
-   "say": "So what does three hundred kilometres an hour look like from the front? This is the view from the cab of a TGV Réseau on the LGV Nord, between Paris and Lille, crossing over a motorway and onto the Verberie viaduct.",
+   "say": "So what does three hundred kilometres an hour look like from the front? This is the view from the cab of a TGV Reseau on the LGV Nord, between Paris and Lille, crossing over a motorway and onto the Verberie viaduct.",
    "shots": [
     {
      "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
@@ -814,7 +814,12 @@
   "picardie": "p ˌ i k ɑ ɹ d ˈ i",
   "picardy": "p ˈ ɪ k ə ɹ d i",
   "thalys": "t ɑ l ˈ i s",
-  "réseau": "ɹ e z ˈ O",
+  "reseau": "ɹ e z ˈ O",
+  "atlantique": "ˌ æ t l ɑ n t ˈ i k",
+  "bischheim": "b ˈ ɪ ʃ h I m",
+  "eurostar": "j ˈ ʊ ɹ O s t ˌ ɑ ɹ",
+  "lyon": "l i ˈ ɔ n",
+  "tgvs": "t ˌ i d ʒ ˌ i v ˈ i z",
   "alstom": "ˈ æ l s t ə m",
   "grande": "ɡ ɹ ˈ ɑ n d",
   "vitesse": "v i t ˈ ɛ s",
