@@ -1,0 +1,30 @@
+{
+ "flag": "BR",
+ "title": "Rio's Mountain Train",
+ "headline": "SINCE 1884",
+ "claims": [
+  "Up to Christ the Redeemer!",
+  "Brazil's First Electric Line!"
+ ],
+ "question": "How Does It Climb {a 30% Slope}?",
+ "source": {
+  "clip": "Chegada de um trem na Estação Cosme Velho • Trem do Corcovado • Rio de Janeiro, Brasil.webm",
+  "t": 18
+ },
+ "crop": [
+  0.66,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.62,
+   0.58
+  ]
+ ]
+}

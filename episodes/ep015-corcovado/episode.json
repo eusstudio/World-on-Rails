@@ -1,0 +1,115 @@
+{
+ "tag": "MOUNTAIN RAILWAYS #4",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Up to Christ the Redeemer",
+   "say": "This little red train climbs a steep mountain in Rio de Janeiro, all the way up to Christ the Redeemer.",
+   "cap": "This little red train climbs a steep mountain in Rio de Janeiro, all the way up to Christ the Redeemer.",
+   "kind": "clip",
+   "clip": "Chegada_de_um_trem_na_Esta__o_Cosme_Velh_f11a61f9.mp4",
+   "start": 13,
+   "credit": "Geogast, CC BY 4.0",
+   "cx": 0.84
+  },
+  {
+   "head": "Since 1884",
+   "say": "It is the Corcovado Rack Railway. Emperor Pedro the Second opened it in eighteen eighty four.",
+   "cap": "It is the Corcovado Rack Railway. Emperor Pedro II opened it in 1884.",
+   "kind": "clip",
+   "clip": "Corcovado_Rack_Railway___train_driver_s__1a8364d0.mp4",
+   "start": 300,
+   "credit": "Geogast, CC BY 4.0",
+   "cx": 0.48
+  },
+  {
+   "img": "corc_rack.jpg",
+   "credit": "Dennis G. Jarvis, CC BY-SA 2.0",
+   "head": "A 30% slope",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.62,
+     1.2
+    ]
+   ],
+   "say": "The track is so steep, up to thirty percent, that a toothed rack between the rails grips the train's cog wheels.",
+   "cap": "The track is so steep, up to 30%, that a toothed rack between the rails grips the train's cog wheels."
+  },
+  {
+   "head": "Brazil's first electric line",
+   "say": "In nineteen ten it became the first electric railway in Brazil. Its newest trains were built in Switzerland.",
+   "cap": "In 1910 it became the first electric railway in Brazil. Its newest trains were built in Switzerland.",
+   "kind": "clip",
+   "clip": "Corcovado_Rack_Railway___train_driver_s__1a8364d0.mp4",
+   "start": 196,
+   "credit": "Geogast, CC BY 4.0",
+   "cx": 0.42
+  },
+  {
+   "head": "3.8 km of rainforest",
+   "say": "It climbs three point eight kilometres through the Atlantic rainforest, with a train leaving every twenty minutes.",
+   "cap": "It climbs 3.8 km through the Atlantic rainforest, with a train leaving every 20 minutes.",
+   "kind": "clip",
+   "clip": "Corcovado_Rack_Railway___train_driver_s__1a8364d0.mp4",
+   "start": 596,
+   "credit": "Geogast, CC BY 4.0",
+   "cx": 0.55
+  },
+  {
+   "head": "It carried the statue",
+   "say": "For four years, this railway carried the pieces of Christ the Redeemer up the mountain. The statue was finished in nineteen thirty one.",
+   "cap": "For four years, this railway carried the pieces of Christ the Redeemer up the mountain. The statue was finished in 1931.",
+   "kind": "clip",
+   "clip": "Corcovado_Rack_Railway___train_driver_s__1a8364d0.mp4",
+   "start": 643,
+   "credit": "Geogast, CC BY 4.0",
+   "cx": 0.58
+  },
+  {
+   "img": "corc_top.jpg",
+   "credit": "Balou46, CC BY-SA 4.0",
+   "head": "Popes and Einstein",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.15
+    ]
+   ],
+   "say": "Popes, a princess, and even Albert Einstein have ridden it to the top.",
+   "cap": "Popes, a princess, and even Albert Einstein have ridden it to the top."
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride it? Subscribe and follow, and climb with us to more of the world's most breathtaking railway views.",
+   "cap": "Would you ride it? Subscribe and follow, and climb with us to more of the world's most breathtaking railway views.",
+   "kind": "clip",
+   "clip": "Chegada_de_um_trem_na_Esta__o_Cosme_Velh_f11a61f9.mp4",
+   "start": 33,
+   "credit": "Geogast, CC BY 4.0",
+   "cx": 0.32
+  }
+ ],
+ "lexicon": {
+  "corcovado": "k ˌ ɔ ɹ k ə v ˈ ɑ d O",
+  "rio": "ɹ ˈ i O",
+  "de": "d ə",
+  "janeiro": "ʒ ə n ˈ ɛ ɹ O",
+  "pedro": "p ˈ A d ɹ O"
+ }
+}
