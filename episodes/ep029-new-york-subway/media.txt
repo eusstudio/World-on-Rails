@@ -1,0 +1,7 @@
+# Real footage fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+clip|Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm|0|300
+clip|86 Street SAS video vc.ogv|0|42
+clip|6 Train pulling through City Hall station (32281).webm|0|90
+# background music (soothing, free licence, a different track for every Short)
+music|Kimiko Ishizaka - Bach - Well-Tempered Clavier, Book 1 - 01 Prelude No. 1 in C major, BWV 846.ogg|0

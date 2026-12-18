@@ -1,0 +1,30 @@
+{
+ "flag": "US",
+ "title": "New York's Subway",
+ "headline": "472 STATIONS",
+ "claims": [
+  "Open 24 Hours a Day!",
+  "A Hidden Ghost Station!"
+ ],
+ "question": "What Lies Under {City Hall}?",
+ "source": {
+  "clip": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+  "t": 26
+ },
+ "crop": [
+  0.45,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.6,
+   0.6
+  ]
+ ]
+}

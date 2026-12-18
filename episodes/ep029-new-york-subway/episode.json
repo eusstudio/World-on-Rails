@@ -1,0 +1,89 @@
+{
+ "tag": "CITY RAILWAYS #5",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "The city that never sleeps",
+   "say": "New York never sleeps, and neither does its subway. It runs twenty four hours a day, nearly every day of the year.",
+   "cap": "New York never sleeps, and neither does its subway. It runs 24 hours a day, nearly every day of the year.",
+   "kind": "clip",
+   "clip": "Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge__The_East_River__Downtown_Manhattan__Williamsburg_Brooklyn__420_Kent__Brooklyn_Shipyard__Williamsburg_Bank__New_York_City__USA.mp4",
+   "start": 20,
+   "credit": "the Dronalist, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Since 1904",
+   "say": "It opened on October the twenty seventh, nineteen oh four.",
+   "cap": "It opened on October 27, 1904.",
+   "kind": "clip",
+   "clip": "86_Street_SAS_video_vc.mp4",
+   "start": 0,
+   "credit": "kbrinker, CC BY-SA 2.0",
+   "cx": 0.55
+  },
+  {
+   "head": "472 stations",
+   "say": "Today it has four hundred and seventy two stations, more than any other metro system in the world.",
+   "cap": "Today it has 472 stations, more than any other metro system in the world.",
+   "kind": "clip",
+   "clip": "Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge__The_East_River__Downtown_Manhattan__Williamsburg_Brooklyn__420_Kent__Brooklyn_Shipyard__Williamsburg_Bank__New_York_City__USA.mp4",
+   "start": 75,
+   "credit": "the Dronalist, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Over the river",
+   "say": "Its trains run on six hundred and sixty five miles of passenger track, under rivers and even across bridges.",
+   "cap": "Its trains run on 665 miles of passenger track, under rivers and even across bridges.",
+   "kind": "clip",
+   "clip": "Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge__The_East_River__Downtown_Manhattan__Williamsburg_Brooklyn__420_Kent__Brooklyn_Shipyard__Williamsburg_Bank__New_York_City__USA.mp4",
+   "start": 228,
+   "credit": "the Dronalist, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "A secret station",
+   "say": "Hidden under City Hall is a beautiful ghost station, with tiled arches and chandeliers. It closed in nineteen forty five.",
+   "cap": "Hidden under City Hall is a beautiful ghost station, with tiled arches and chandeliers. It closed in 1945.",
+   "kind": "clip",
+   "clip": "6_Train_pulling_through_City_Hall_station__32281_.mp4",
+   "start": 26,
+   "credit": "Rhododendrites, CC BY-SA 4.0",
+   "cx": 0.62
+  },
+  {
+   "head": "Still in use",
+   "say": "But the six train still loops through it to turn around, so riders can catch a glimpse.",
+   "cap": "But the 6 train still loops through it to turn around, so riders can catch a glimpse.",
+   "kind": "clip",
+   "clip": "6_Train_pulling_through_City_Hall_station__32281_.mp4",
+   "start": 40,
+   "credit": "Rhododendrites, CC BY-SA 4.0",
+   "cx": 0.6
+  },
+  {
+   "head": "2 billion rides",
+   "say": "In twenty twenty three, it carried more than two billion riders.",
+   "cap": "In 2023, it carried more than 2 billion riders.",
+   "kind": "clip",
+   "clip": "86_Street_SAS_video_vc.mp4",
+   "start": 21,
+   "credit": "kbrinker, CC BY-SA 2.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Would you ride it at midnight?",
+   "say": "Would you ride it at midnight? Subscribe and follow, and let's discover another great railway together every single day.",
+   "cap": "Would you ride it at midnight? Subscribe and follow, and let's discover another great railway together every single day.",
+   "kind": "clip",
+   "clip": "Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge__The_East_River__Downtown_Manhattan__Williamsburg_Brooklyn__420_Kent__Brooklyn_Shipyard__Williamsburg_Bank__New_York_City__USA.mp4",
+   "start": 282,
+   "credit": "the Dronalist, CC BY 3.0",
+   "cx": 0.55
+  }
+ ],
+ "lexicon": {}
+}
