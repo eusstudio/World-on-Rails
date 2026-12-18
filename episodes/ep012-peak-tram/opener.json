@@ -1,0 +1,30 @@
+{
+ "flag": "HK",
+ "title": "Hong Kong's Peak Tram",
+ "headline": "48% SLOPE",
+ "claims": [
+  "Since 1888!",
+  "Asia's First Funicular!"
+ ],
+ "question": "How Does It Climb {Such a Steep Hill}?",
+ "source": {
+  "clip": "Peak Tram arriving.ogv",
+  "t": 3
+ },
+ "crop": [
+  0.7,
+  0.45,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.84,
+   0.44
+  ],
+  [
+   0.62,
+   0.6
+  ]
+ ]
+}
