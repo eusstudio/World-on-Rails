@@ -1,0 +1,862 @@
+{
+ "title": "The California Zephyr: Chicago to the Pacific",
+ "out": "california_zephyr_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.5,
+ "lead": 0.0,
+ "preview": {
+  "say": "Coming up: a silver train with glass topped cars, a tunnel under the Continental Divide, the canyons of the Colorado River, the desert of Utah, and the pass where pioneers were trapped by snow.",
+  "shots": [
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    23,
+    1
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    37,
+    0
+   ],
+   [
+    12,
+    0
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 2,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1,
+     "title": "THE CALIFORNIA ZEPHYR",
+     "sub": "Chicago to the Pacific",
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "A silver, double decker train curves through the mountains, high above a river, with the passengers watching from big windows on the upper deck. It is crossing the American West on what is often called one of the most beautiful train journeys in America, and it still has hundreds of miles to go before it reaches the Pacific.",
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 12,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Amtrak_California_Zephyr_on_the_Colorado_River__28154290124_.jpg",
+     "zoom": "in",
+     "credit": "Tony Webster, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 100,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "This is the California Zephyr. It runs every day between Chicago and Emeryville, across San Francisco Bay from San Francisco, a journey of two thousand four hundred and thirty eight miles, or about three thousand nine hundred kilometres. It is Amtrak's longest daily route, it calls at thirty seven stations in seven states, Illinois, Iowa, Nebraska, Colorado, Utah, Nevada and California, and the whole trip takes around fifty two hours. If you enjoy long journeys like this one, subscribe and follow World on Rails.",
+   "shots": [
+    {
+     "photo": "See_Zephyr__Think_Amtrak___Amtrak_California_Zephyr_departing_Chicago_Union_Station_April_2025_.jpg",
+     "zoom": "in",
+     "credit": "GP FullFrame, public domain",
+     "w": 1
+    },
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 30,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 150,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 44,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Silver streamliners",
+   "say": "The first California Zephyr was christened on the nineteenth of March, nineteen forty nine, by the actress Eleanor Parker. The next day, the first eastbound train left Oakland. It was run jointly by three railroads: the Chicago, Burlington and Quincy, the Denver and Rio Grande Western, and the Western Pacific.",
+   "shots": [
+    {
+     "photo": "California_Zephyr_in_Colorado_Rockies.jpg",
+     "zoom": "in",
+     "credit": "Burlington, Rio Grande and Western Pacific railroads, public domain",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 128,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Its gleaming silver cars were built to show off the scenery. The Zephyr was among the first long distance trains to use dome cars as a regular part of the service, with glass roofs so passengers could look straight up at the mountains. Its timetable was planned so that the most spectacular country, in Colorado, Utah and Nevada, would pass by in daylight.",
+   "shots": [
+    {
+     "photo": "California_Zephyr_Silver_Thistle_dome_car_in_service_1968.jpg",
+     "zoom": "in",
+     "credit": "David Wilson, CC BY 2.0",
+     "w": 0.6,
+     "cy": 0.4
+    },
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 56,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "The_California_Zephyr__5508169394_.jpg",
+     "zoom": "pan",
+     "credit": "Jeffrey Beall, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On board were the Zephyrettes, hostesses who made the announcements, took dinner reservations, sent telegrams and gave first aid. At the western end, passengers crossed the bay to San Francisco by ferry until nineteen fifty eight. The original California Zephyr made its last trip in March nineteen seventy.",
+   "shots": [
+    {
+     "photo": "California_Zephyr_in_Colorado_Rockies.jpg",
+     "zoom": "pan",
+     "credit": "Burlington, Rio Grande and Western Pacific railroads, public domain",
+     "w": 1
+    },
+    {
+     "photo": "California_Zephyr_Dining_Car___June_2022___Sarah_Stierch_01.jpg",
+     "zoom": "in",
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 40,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "The Zephyrettes had first worked in nineteen thirty six, on the Denver Zephyr. From nineteen forty nine they served only on the California Zephyr, and the last of them stepped off with the final train.",
+   "shots": [
+    {
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 6,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 0.35,
+     "speed": 0.9
+    },
+    {
+     "photo": "The_California_Zephyr__5508169394_.jpg",
+     "zoom": "out",
+     "credit": "Jeffrey Beall, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Amtrak took over the country's intercity passenger trains in nineteen seventy one. In nineteen eighty three, its train to the Bay Area was moved onto the old Rio Grande route through the Rockies, and on the sixteenth of July that year it became the California Zephyr once again. The change had been held up by a huge mudslide at Thistle, in Utah, which buried the Rio Grande line that spring.",
+   "shots": [
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 30,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "Zephyr_eastbound_between_Newcastle___Canyon_Creek__4491655840_.jpg",
+     "zoom": "in",
+     "credit": "jimmy thomas, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Today the Zephyr is pulled by Amtrak's diesel locomotives, older Genesis units and newer Chargers like this one, the A L C forty two, hauling a train of double deck Superliner cars.",
+   "shots": [
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 60,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 72,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 58,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Across the plains",
+   "say": "Today's Zephyr leaves Chicago Union Station and heads west through the suburbs. Here it is passing Hinsdale, as the light begins to fade over Illinois.",
+   "shots": [
+    {
+     "photo": "See_Zephyr__Think_Amtrak___Amtrak_California_Zephyr_departing_Chicago_Union_Station_April_2025_.jpg",
+     "zoom": "out",
+     "credit": "GP FullFrame, public domain",
+     "w": 1
+    },
+    {
+     "clip": "California_Zephyr_at_Hinsdale__16835079961_.webm",
+     "start": 11,
+     "credit": "MKE_railscenes, CC BY 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "At Burlington, Iowa, the train crosses the Mississippi River on the Burlington Rail Bridge. From the upper deck, you look down through the steel girders at the wide river below, the border between Illinois and Iowa.",
+   "shots": [
+    {
+     "clip": "Crossing_over_the_Mississippi_on_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Crossing_over_the_Mississippi_on_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
+     "start": 16,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Then the Zephyr crosses Iowa and Nebraska, stopping at towns that grew up with the railroad. Passengers in the sleeping cars have small private rooms, while those in coach recline their seats as the plains roll by.",
+   "shots": [
+    {
+     "clip": "Crossing_over_the_Mississippi_on_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
+     "start": 32,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 0.8
+    },
+    {
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 329,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 24,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Slowly the land rises, and on the horizon a wall of mountains appears. The train pulls into Denver Union Station, the gateway to the Rockies.",
+   "shots": [
+    {
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 343,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 0.6
+    },
+    {
+     "photo": "Amtrak_California_Zephyr_at_Denver_Union_Station_August_2022.jpg",
+     "zoom": "in",
+     "credit": "4300streetcar, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 60,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Over the Rockies",
+   "say": "Leaving Denver, the line climbs into the Front Range on a winding line high above the plains, through one tunnel after another. Its goal is a hole in the Continental Divide: the Moffat Tunnel, six point two miles long, under James Peak.",
+   "shots": [
+    {
+     "photo": "East_Portal.jpg",
+     "zoom": "in",
+     "credit": "BUTTON74, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Moffat_Tunnel_2017__04_.jpg",
+     "zoom": "pan",
+     "credit": "Mackpie, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "As the train twists higher along the mountainside, passengers can look back to see the plains spread out below them, flat all the way to the horizon, until the forest closes in again.",
+   "shots": [
+    {
+     "photo": "Amtrak_California_Zephyr_climbing_Big_10_curve.jpg",
+     "zoom": "in",
+     "credit": "4300streetcar, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "photo": "The_California_Zephyr__5508169394_.jpg",
+     "zoom": "pan",
+     "credit": "Jeffrey Beall, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Before the tunnel opened to trains in February nineteen twenty eight, the railroad climbed over Rollins Pass on switchbacks, with grades of up to four percent. The tunnel, together with the later Dotsero Cutoff, made the route from Denver to the Pacific one hundred and seventy six miles shorter.",
+   "shots": [
+    {
+     "photo": "Moffat_Tunnel_2017__04_.jpg",
+     "zoom": "in",
+     "credit": "Mackpie, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "photo": "California_Zephyr___Fraser_Winter_Park.jpg",
+     "zoom": "in",
+     "credit": "Alacoolwiki, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "At its highest point, inside the tunnel, the line is more than nine thousand two hundred feet above the sea, the highest point anywhere on the Amtrak network. It comes out at the West Portal, beside the ski resort of Winter Park.",
+   "shots": [
+    {
+     "photo": "California_Zephyr___Fraser_Winter_Park.jpg",
+     "zoom": "pan",
+     "credit": "Alacoolwiki, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Fraser_River_from_the_California_Zephyr_southeast_of_Elkdale__Colorado___June_2022___Sarah_Stierch_04.webm",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "West of the divide, the train follows the Fraser River downstream through forest and meadow, and then meets the river that it will follow all the way to Utah: the Colorado.",
+   "shots": [
+    {
+     "clip": "Fraser_River_from_the_California_Zephyr_southeast_of_Elkdale__Colorado___June_2022___Sarah_Stierch_04.webm",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1,
+     "speed": 0.85
+    },
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 70,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
+     "start": 1,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "chapter": "Canyons of the Colorado",
+   "say": "The Colorado here is young and fast. It cuts through Gore Canyon, a deep and narrow gorge, and the railroad clings to the canyon wall just above the rapids.",
+   "shots": [
+    {
+     "photo": "Upper_Gore_Canyon_from_Amtrak_California_Zephyr.jpg",
+     "zoom": "in",
+     "credit": "Shankarnikhil88, CC0",
+     "w": 1
+    },
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022_Sarah_Stierch_13.webm",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Mile after mile, the line follows every bend of the river, through red and grey rock, past rapids and quiet ranches. The water flashes green and white beside the track, and for long stretches there is no sign of a road or a town, only the river, the rock and the sky.",
+   "shots": [
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022_Sarah_Stierch_13.webm",
+     "start": 2,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "photo": "Amtrak_California_Zephyr_on_the_Colorado_River__28154290124_.jpg",
+     "zoom": "pan",
+     "credit": "Tony Webster, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Further downstream comes Glenwood Canyon, twelve and a half miles long, with walls that rise up to thirteen hundred feet above the river. The line through it was built by the Denver and Rio Grande Western, and today it belongs to the Union Pacific.",
+   "shots": [
+    {
+     "photo": "Zephyr_eastbound_between_Newcastle___Canyon_Creek__4491655840_.jpg",
+     "zoom": "pan",
+     "credit": "jimmy thomas, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
+     "start": 2,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 110,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "At the western mouth of the canyon is Glenwood Springs, a town famous for its hot springs, where the Zephyr stops beside the river.",
+   "shots": [
+    {
+     "photo": "Amtrak_California_Zephyr_at_Glenwood_Springs_Aug_2022.jpg",
+     "zoom": "in",
+     "credit": "4300streetcar, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022_Sarah_Stierch_13.webm",
+     "start": 8,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022_Sarah_Stierch_13.webm",
+     "start": 4,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Into the desert",
+   "say": "Beyond Glenwood Springs, the valley opens out, the forests thin, and the mountains give way to flat topped mesas, dry hills and green farms along the river. Around Palisade, the line runs between rows of vineyards, on its way to Grand Junction.",
+   "shots": [
+    {
+     "photo": "Palisade_Rims__13931744152_.jpg",
+     "zoom": "in",
+     "credit": "jimmy thomas, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 20,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Past Grand Junction, the Colorado River enters Ruby Canyon, with walls of red rock, and somewhere in its depths the train crosses into Utah.",
+   "shots": [
+    {
+     "photo": "California_Zephyr__13048535995_.jpg",
+     "zoom": "in",
+     "credit": "jimmy thomas, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "photo": "Amtrak_California_Zephyr_on_the_Colorado_River__28154290124_.jpg",
+     "zoom": "out",
+     "credit": "Tony Webster, CC BY-SA 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In eastern Utah, the train runs for mile after mile along the foot of the Book Cliffs, long walls of layered rock that glow in the evening light, across a dry, empty land of grey hills and sage. At Green River, it crosses the river of the same name, and then it heads on towards Salt Lake City.",
+   "shots": [
+    {
+     "photo": "California_Zephyr_at_Book_Cliffs__May_2021.jpg",
+     "zoom": "pan",
+     "credit": "Carter Pape, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Amtrak_California_Zephyr_Green_River___Floy__Utah.jpg",
+     "zoom": "in",
+     "credit": "David Gubler, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 125,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Life on board",
+   "say": "While the desert slides past, life on board goes on. The Zephyr uses Superliner cars, with two decks. In the dining car, passengers who have never met often share a table and swap stories over breakfast, lunch and dinner.",
+   "shots": [
+    {
+     "photo": "California_Zephyr_Dining_Car___June_2022___Sarah_Stierch_01.jpg",
+     "zoom": "pan",
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 6,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 0.3,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Days on the Zephyr fall into an easy rhythm: breakfast as the sun comes up, long hours in the lounge watching the country change, a walk on the platform at the longer stops, and dinner as the light fades. There is no rush. The train will get there when it gets there.",
+   "shots": [
+    {
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 399,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "photo": "California_Zephyr_Dining_Car___June_2022___Sarah_Stierch_01.jpg",
+     "zoom": "in",
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In the lounge car, big windows reach up into the roof, It is the most popular place on the train when the scenery is at its best.",
+   "shots": [
+    {
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 318,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 120,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Over the Sierra",
+   "say": "After crossing the deserts of Nevada, the Zephyr reaches Reno. From here, the line starts its last great climb, into the Sierra Nevada.",
+   "shots": [
+    {
+     "clip": "California_Zephyr_arrives_at_Reno___2021_11_15___Sarah_Stierch.ogg",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Amtrak_California_Zephyr_at_Reno_NV_August_2022.jpg",
+     "zoom": "in",
+     "credit": "4300streetcar, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "This is Donner Pass, more than seven thousand feet up. In the winter of eighteen forty six, a group of pioneers known as the Donner Party was trapped here by snow, and of the eighty one people who were stranded, only forty five lived to reach California.",
+   "shots": [
+    {
+     "photo": "View_of_Donner_Lake_from_the_California_Zephyr.jpg",
+     "zoom": "in",
+     "credit": "Mx. Granger, CC0",
+     "w": 1
+    },
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 8,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Just over twenty years later, the Central Pacific Railroad drove its line across the same mountains, built by the hard labour of Chinese workers, who blasted tunnels through solid rock. The Summit Tunnel alone is one thousand six hundred and fifty nine feet long. The first passenger train crossed the summit in June eighteen sixty eight.",
+   "shots": [
+    {
+     "photo": "The_westbound__California_Zephyr__going_through_Gold_Run.jpg",
+     "zoom": "in",
+     "credit": "Sergey Yarmolyuk, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 160,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "To keep the snow off the track, the railroad built miles of wooden snowsheds. Today, trains pass under the summit through a longer tunnel, more than ten thousand feet long, which they have used since nineteen ninety three.",
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 36,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 175,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Then the long descent begins. The line drops through forests of pine, along ridges high above deep river canyons, and past old gold rush towns such as Gold Run, down into the Sacramento Valley.",
+   "shots": [
+    {
+     "photo": "The_westbound__California_Zephyr__going_through_Gold_Run.jpg",
+     "zoom": "pan",
+     "credit": "Sergey Yarmolyuk, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 125,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 186,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "To the bay",
+   "say": "After Sacramento, the Zephyr crosses the flat farmland of the valley, and then it reaches the water. It crosses the Carquinez Strait on a long bridge near Martinez, and follows the shore of the bay for the last few miles.",
+   "shots": [
+    {
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 145,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "photo": "California_Zephyr_crossing_the_Benicia_Martinez_Railroad_Drawbridge__2___May_2019.jpg",
+     "zoom": "in",
+     "credit": "Pi.1415926535, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The journey ends at Emeryville, across the bay from San Francisco, more than two days after leaving Chicago. Around four hundred thousand passengers ride the Zephyr each year, at least part of the way, and in twenty eighteen it set a record of more than four hundred and eighteen thousand.",
+   "shots": [
+    {
+     "photo": "California_Zephyr_crossing_the_Benicia_Martinez_Railroad_Drawbridge__2___May_2019.jpg",
+     "zoom": "pan",
+     "credit": "Pi.1415926535, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "California_Zephyr_arrives_at_Reno___2021_11_15___Sarah_Stierch.ogg",
+     "start": 12,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "The last stop",
+   "say": "From the lights of Chicago to the shores of the Pacific, the California Zephyr still crosses the mountains the way its builders hoped it would: slowly, and with a view. In a world that is always in a hurry, it is a reminder that the journey itself can be the best part of the trip. Would you ride it all the way? Tell me in the comments, and if you enjoyed this journey, subscribe and follow World on Rails for the next one.",
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 50,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "Amtrak_California_Zephyr_on_the_Colorado_River__28154290124_.jpg",
+     "zoom": "in",
+     "credit": "Tony Webster, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022_Sarah_Stierch_13.webm",
+     "start": 0,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_California_Zephyr_.webm",
+     "start": 71,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  }
+ ],
+ "lexicon": {
+  "carquinez": "k ɑ ɹ k ˈ i n ə s",
+  "dotsero": "d ˈ ɑ t s ə ɹ ˌ O",
+  "eleanor": "ˈ ɛ l ə n ə ɹ",
+  "emeryville": "ˈ ɛ m ə ɹ i v ˌ ɪ l",
+  "glenwood": "ɡ l ˈ ɛ n w ʊ d",
+  "grande": "ɡ ɹ ˈ æ n d",
+  "hinsdale": "h ˈ ɪ n z d A l",
+  "moffat": "m ˈ ɑ f ə t",
+  "rio": "ɹ ˈ i O",
+  "zephyrettes": "z ˌ ɛ f ə ɹ ˈ ɛ t s",
+  "snowsheds": "s n ˈ O ʃ ˌ ɛ d z"
+ },
+ "subscribe": [
+  [
+   3,
+   0
+  ],
+  [
+   45,
+   0
+  ]
+ ]
+}

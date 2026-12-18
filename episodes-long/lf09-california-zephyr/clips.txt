@@ -1,0 +1,35 @@
+clip|"California Zephyr".webm
+clip|Colorado River from the California Zephyr - June 2022 - Sarah Stierch.webm
+clip|Colorado River from the California Zephyr - June 2022 Sarah Stierch 13.webm
+clip|Fraser River from the California Zephyr southeast of Elkdale, Colorado - June 2022 - Sarah Stierch 04.webm
+clip|Crossing over the Mississippi on the California Zephyr - June 2022 - Sarah Stierch.webm
+clip|California Zephyr arrives at Reno - 2021-11-15 - Sarah Stierch.ogg
+clip|California Zephyr at Hinsdale (16835079961).webm
+clip|Interior walk through of Amtrak train California Zephyr.webm
+clip|ALC-42 301 Amtrak Goes East, 7-17-21.webm
+photo|Amtrak California Zephyr on the Colorado River (28154290124).jpg
+photo|Zephyr eastbound between Newcastle & Canyon Creek (4491655840).jpg
+photo|The California Zephyr (5508169394).jpg
+photo|California Zephyr - Fraser Winter Park.jpg
+photo|California Zephyr Dining Car - June 2022 - Sarah Stierch 01.jpg
+photo|East Portal.jpg
+photo|Palisade Rims (13931744152).jpg
+photo|Amtrak California Zephyr at Denver Union Station August 2022.jpg
+photo|Amtrak California Zephyr at Glenwood Springs Aug 2022.jpg
+photo|California Zephyr at Book Cliffs, May 2021.jpg
+photo|Amtrak California Zephyr Green River - Floy, Utah.jpg
+photo|California Zephyr crossing the Benicia-Martinez Railroad Drawbridge (2), May 2019.JPG
+photo|The westbound "California Zephyr" going through Gold Run.jpg
+photo|See Zephyr? Think Amtrak! (Amtrak California Zephyr departing Chicago Union Station April 2025).jpg
+photo|California Zephyr Silver Thistle dome car in service 1968.jpg
+photo|California Zephyr in Colorado Rockies.JPG
+photo|Moffat Tunnel 2017 (04).jpg
+photo|View of Donner Lake from the California Zephyr.jpg
+photo|Upper Gore Canyon from Amtrak California Zephyr.jpg
+photo|Amtrak California Zephyr at Reno NV August 2022.jpg
+photo|Amtrak California Zephyr climbing Big 10 curve.jpg
+photo|California Zephyr (13048535995).jpg
+# background music (calm, free licence), played in this order
+music|To A Wild Rose- Edward MacDowell (played by blackhat999).wav
+music|Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg
+music|Dvořák - Humoresque Op. 101 No. 7.ogg

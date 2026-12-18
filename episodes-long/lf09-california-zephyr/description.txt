@@ -1,0 +1,48 @@
+The California Zephyr runs every day between Chicago and Emeryville, on San Francisco Bay: 2,438 miles (3,924 km), 37 stations, seven states and about 52 hours. This is the story of the train and the journey: the silver dome-car streamliner of 1949 and its Zephyrettes, the Mississippi crossing at Burlington, Denver and the climb to the Moffat Tunnel under the Continental Divide, the Colorado River through Gore Canyon and Glenwood Canyon, the mesas and Book Cliffs of Utah, life on board the Superliner cars, Reno and Donner Pass in the Sierra Nevada, and the last miles beside the bay.
+
+Narration: AI voice (Kokoro). Footage and photos: real, from Wikimedia Commons, credited below. Licences: CC BY, CC BY-SA, CC0 and public domain. Footage and photos have been cropped, graded and sharpened; some photos are upscaled.
+
+Chapters
+{CHAPTERS}
+
+Sources
+California Zephyr (Wikipedia): https://en.wikipedia.org/wiki/California_Zephyr
+Moffat Tunnel (Wikipedia): https://en.wikipedia.org/wiki/Moffat_Tunnel
+Zephyrette (Wikipedia): https://en.wikipedia.org/wiki/Zephyrette
+Glenwood Canyon (Wikipedia): https://en.wikipedia.org/wiki/Glenwood_Canyon
+Donner Pass (Wikipedia): https://en.wikipedia.org/wiki/Donner_Pass
+Railway Age, the California Zephyr at 75: https://www.railwayage.com/?p=145163
+
+Footage and photo credits (Wikimedia Commons; full list of file names: https://github.com/eusstudio/world-on-rails/blob/main/episodes-long/lf09-california-zephyr/credits.md)
+- Sergey Yarmolyuk, CC BY-SA 4.0: 1 video clip
+- Sarah Stierch (Missvain), CC BY 4.0: 5 video clips, 1 photo
+- MKE_railscenes, CC BY 2.0: 1 video clip
+- John Edwards, CC BY 3.0: 1 video clip
+- Gary Perazzo, CC BY 3.0: 1 video clip
+- Tony Webster, CC BY-SA 2.0: 1 photo
+- jimmy thomas, CC BY-SA 2.0: 3 photos
+- Jeffrey Beall, CC BY-SA 2.0: 1 photo
+- Alacoolwiki, CC BY-SA 4.0: 1 photo
+- BUTTON74, CC BY-SA 4.0: 1 photo
+- 4300streetcar, CC BY 4.0: 4 photos
+- Carter Pape, CC BY-SA 4.0: 1 photo
+- David Gubler, CC BY-SA 3.0: 1 photo
+- Pi.1415926535, CC BY-SA 3.0: 1 photo
+- Sergey Yarmolyuk, CC BY 4.0: 1 photo
+- GP FullFrame, public domain: 1 photo
+- David Wilson, CC BY 2.0: 1 photo
+- Burlington, Rio Grande and Western Pacific railroads, public domain: 1 photo
+- Mackpie, CC BY-SA 3.0: 1 photo
+- Mx. Granger, CC0: 1 photo
+- Shankarnikhil88, CC0: 1 photo
+CC BY 2.0 licence: https://creativecommons.org/licenses/by/2.0/
+CC BY 3.0 licence: https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0 licence: https://creativecommons.org/licenses/by/4.0/
+CC BY-SA 2.0 licence: https://creativecommons.org/licenses/by-sa/2.0/
+CC BY-SA 3.0 licence: https://creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0 licence: https://creativecommons.org/licenses/by-sa/4.0/
+CC0 licence: https://creativecommons.org/publicdomain/zero/1.0/
+
+Music: "To a Wild Rose" by Edward MacDowell, played by blackhat999, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; Dvořák, Symphony No. 9 "From the New World", II. Largo (Musopen recording, public domain); Dvořák, Humoresque Op. 101 No. 7, CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ (all via Wikimedia Commons: "To A Wild Rose- Edward MacDowell (played by blackhat999).wav", "Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg", "Dvořák - Humoresque Op. 101 No. 7.ogg").
+
+#CaliforniaZephyr #Amtrak #TrainJourney #ColoradoRockies #WorldOnRails
