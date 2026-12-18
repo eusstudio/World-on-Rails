@@ -71,9 +71,9 @@
      "w": 1
     },
     {
-     "clip": "Chuo_Sbu_Line_train___Chiyodaku___2021_5_5d0fc424.webm",
-     "start": 0,
-     "credit": "Nesnad, CC BY 4.0",
+     "clip": "Treinstel_E657_K13_als__Tokiwa_53__van_S_2368161d.webm",
+     "start": 5,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
      "w": 0.8
     }
    ]
@@ -101,7 +101,7 @@
     },
     {
      "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
-     "start": 18,
+     "start": 24,
      "credit": "Araisyohei, CC BY 4.0",
      "w": 1
     },
@@ -161,7 +161,7 @@
     },
     {
      "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
-     "start": 14,
+     "start": 21,
      "credit": "Nesnad, CC BY-SA 4.0",
      "w": 1
     }
@@ -187,12 +187,6 @@
      "start": 18,
      "credit": "Nesnad, CC BY-SA 4.0",
      "w": 1
-    },
-    {
-     "clip": "Chuo_Sbu_Line_train___Chiyodaku___2021_5_5d0fc424.webm",
-     "start": 1,
-     "credit": "Nesnad, CC BY 4.0",
-     "w": 0.8
     }
    ]
   },
@@ -237,8 +231,8 @@
      "w": 1
     },
     {
-     "clip": "Treinstel_10109_van_Seibu_als_de_sneltre_ca46d97f.webm",
-     "start": 0,
+     "clip": "Treinstel_AE7_van_Keisei_als_de_sneltrei_74f3e89e.webm",
+     "start": 20,
      "credit": "Wikimedia Commons, CC BY 4.0, author in description",
      "w": 1
     },
@@ -313,8 +307,8 @@
    "gap": 0.0,
    "shots": [
     {
-     "clip": "Treinstel_10109_van_Seibu_als_de_sneltre_ca46d97f.webm",
-     "start": 2,
+     "clip": "Treinstel_E657_K13_als__Tokiwa_53__van_S_2368161d.webm",
+     "start": 28,
      "credit": "Wikimedia Commons, CC BY 4.0, author in description",
      "w": 1,
      "speed": 0.9
@@ -541,11 +535,11 @@
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
      "start": 0,
      "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 1
+     "w": 1.2
     },
     {
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
-     "start": 7,
+     "start": 8,
      "credit": "Nesnad, CC BY-SA 4.0",
      "w": 1
     },
@@ -553,7 +547,8 @@
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
      "start": 13,
      "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 1
+     "w": 0.55,
+     "speed": 0.85
     }
    ]
   },
@@ -705,13 +700,13 @@
    "shots": [
     {
      "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
-     "start": 14,
+     "start": 22,
      "credit": "Araisyohei, CC BY 4.0",
      "w": 1
     },
     {
      "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
-     "start": 27,
+     "start": 30,
      "credit": "Araisyohei, CC BY 4.0",
      "w": 1
     }
@@ -864,9 +859,9 @@
    "gap": 0.0,
    "shots": [
     {
-     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
-     "start": 18,
-     "credit": "Nesnad, CC BY-SA 4.0",
+     "clip": "Treinstel_E235_37_als_een_buitenring_tre_bd1862e8.webm",
+     "start": 40,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
      "w": 1,
      "speed": 0.9
     }

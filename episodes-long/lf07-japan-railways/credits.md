@@ -20,11 +20,6 @@ All footage and photos from Wikimedia Commons (https://commons.wikimedia.org/wik
 ## Nesnad, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
 - clip: Yamanotetrainline2009.ogv
 
-## Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
-- clip: Chuo–Sbu Line train - Chiyodaku - 2021 5 30.webm
-- clip: Shonan Monorail - near Kataseyama Station - 2021 5 21.webm
-- clip: Sagano Scenic Railway - Aug 2017.webm
-
 ## Japanese Railways & Bus, 新・関西中心・電車、バス, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
 - clip: Odakyu 70000 treinstel naar Shinjuku rijdt door station Chitose-Funabashi in Tokio, -6 oktober 2019.webm
 
@@ -33,6 +28,10 @@ All footage and photos from Wikimedia Commons (https://commons.wikimedia.org/wik
 
 ## 枯山水, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
 - clip: Enoden for Kamakura passes the level crossing, -Jan. 2012 a.ogv
+
+## Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- clip: Shonan Monorail - near Kataseyama Station - 2021 5 21.webm
+- clip: Sagano Scenic Railway - Aug 2017.webm
 
 ## リリー 鉄道・旅行 / lily Train & Travel, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
 - clip: Hankai 705 naar Tennōji-ekimae vertrekt te halte Higashi-Tengachaya in Osaka, -8 januari 2023.webm
