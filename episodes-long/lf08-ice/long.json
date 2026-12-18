@@ -20,8 +20,8 @@
     0
    ],
    [
-    20,
-    1
+    21,
+    0
    ],
    [
     25,
@@ -221,10 +221,11 @@
    "say": "On the twenty ninth of May 1991, the ICE network was officially opened at Kassel Wilhelmshoehe. A few days later, on the second of June, the same day the Hanover to Wuerzburg line opened in full, the first scheduled ICE left Hamburg Altona for Munich. From then on, the trains ran every hour.",
    "shots": [
     {
-     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
-     "start": 30,
-     "credit": "NutzerAusBerlin, CC0",
-     "w": 1
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_0.mp4",
+     "start": 26,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
     },
     {
      "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
@@ -247,7 +248,7 @@
     },
     {
      "clip": "ICE_Bahnhof_Lichterfelde_Ost.webm",
-     "start": 3,
+     "start": 5,
      "credit": "Lukas Beck, CC BY-SA 4.0",
      "w": 1,
      "speed": 0.6
@@ -303,11 +304,11 @@
    "say": "Then, on the third of June 1998, came the darkest day in the story of high speed rail. ICE eight eight four, travelling from Munich to Hamburg, was running at about two hundred kilometres an hour near the village of Eschede, when a steel tyre on one of its wheels, weakened by metal fatigue, broke apart.",
    "shots": [
     {
-     "clip": "Blick_aus_ICE_Lounge_durch_den_F_hrersta_b768347c.webm",
-     "start": 12,
-     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 326,
+     "credit": "francis vlijter, CC BY 3.0",
      "w": 1,
-     "speed": 0.8
+     "speed": 0.9
     },
     {
      "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_175.mp4",
@@ -328,11 +329,11 @@
      "speed": 0.8
     },
     {
-     "clip": "Berlin_Gesundbrunnen_stasjon_2026_03_28_ICE_1163.webm",
-     "start": 0,
-     "credit": "LarsMueller, CC0",
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 20,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
      "w": 1,
-     "speed": 0.7
+     "speed": 0.9
     }
    ]
   },
@@ -360,16 +361,16 @@
    "gap": 0.0,
    "shots": [
     {
-     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
-     "start": 15,
-     "credit": "NutzerAusBerlin, CC0",
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 34,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
      "w": 1,
      "speed": 0.8
     }
    ]
   },
   {
-   "chapter": "The ICE three",
+   "chapter": "The ICE 3",
    "say": "In two thousand, a new generation arrived, the ICE three. It has no locomotive at all. Its motors are spread out under the carriages along the whole train, so every part of it can carry passengers. It is certified for three hundred and thirty kilometres an hour, and on trial runs one reached three hundred and sixty eight. The first ICE three trains entered service in November two thousand, between Cologne and Amsterdam. Some were built to run on four different European power systems, so they could cross into the Netherlands, Belgium and France.",
    "shots": [
     {
@@ -402,14 +403,7 @@
      "start": 0,
      "credit": "Raimond Spekking, CC BY-SA 4.0",
      "w": 1,
-     "speed": 0.9
-    },
-    {
-     "clip": "Blick_aus_ICE_Lounge_durch_den_F_hrersta_b768347c.webm",
-     "start": 5,
-     "credit": "Raimond Spekking, CC BY-SA 4.0",
-     "w": 1,
-     "speed": 0.9
+     "speed": 0.5
     }
    ]
   },
@@ -418,10 +412,10 @@
    "shots": [
     {
      "clip": "Blick_aus_ICE_Lounge_durch_den_F_hrersta_b768347c.webm",
-     "start": 11,
+     "start": 12,
      "credit": "Raimond Spekking, CC BY-SA 4.0",
      "w": 1,
-     "speed": 0.9
+     "speed": 0.6
     }
    ]
   },
@@ -595,10 +589,11 @@
      "speed": 0.8
     },
     {
-     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
-     "start": 12,
-     "credit": "NutzerAusBerlin, CC0",
-     "w": 1
+     "clip": "_20260502__Trains_speed_past_Bitterfeld_station.webm",
+     "start": 70,
+     "credit": "Roy Zuo, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.7
     }
    ]
   },
@@ -709,10 +704,11 @@
    "say": "Today Germany has nearly one thousand seven hundred kilometres of high speed line, from Hanover to Berlin, Nuremberg to Erfurt and Erfurt to Leipzig, joined by many more upgraded older lines. By 2015, the ICE had carried about one and a quarter billion passengers, and in 2019 almost one hundred million rode it in a single year.",
    "shots": [
     {
-     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
-     "start": 35,
-     "credit": "NutzerAusBerlin, CC0",
-     "w": 1
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 15,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.9
     },
     {
      "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_9983948f.webm",
@@ -748,11 +744,11 @@
    "gap": 0.0,
    "shots": [
     {
-     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
-     "start": 50,
-     "credit": "NutzerAusBerlin, CC0",
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_8e21b6dd.webm",
+     "start": 15,
+     "credit": "ManuelB701, CC0",
      "w": 1,
-     "speed": 0.9
+     "speed": 0.8
     }
    ]
   },
@@ -761,10 +757,11 @@
    "say": "From a record breaking prototype to trains that cross half of Europe, the ICE has become the face of fast travel in Germany. Would you take the ICE from Berlin to Paris, or fly? Tell me in the comments, and if you enjoyed this journey, subscribe and follow World on Rails for the next one.",
    "shots": [
     {
-     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
-     "start": 40,
-     "credit": "NutzerAusBerlin, CC0",
-     "w": 1
+     "clip": "ICE_arrives_to_Duisburg_Hauptbahnhof_123322.webm",
+     "start": 8,
+     "credit": "Quahadi, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
     },
     {
      "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
