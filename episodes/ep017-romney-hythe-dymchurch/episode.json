@@ -1,0 +1,116 @@
+{
+ "tag": "RECORD BREAKERS #4",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Toy trains?",
+   "say": "These steam trains look like toys, but they carry real passengers along the coast of Kent, in England.",
+   "cap": "These steam trains look like toys, but they carry real passengers along the coast of Kent, in England.",
+   "kind": "clip",
+   "clip": "_Southern_Maid__at_New_Romney.mp4",
+   "start": 17,
+   "credit": "Andrew Bone, CC BY 2.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Just 15 inches",
+   "say": "This is the Romney, Hythe and Dymchurch Railway. Its track is just fifteen inches wide.",
+   "cap": "This is the Romney, Hythe and Dymchurch Railway. Its track is just 15 inches wide.",
+   "kind": "clip",
+   "clip": "_Black_Prince__at_New_Romney.mp4",
+   "start": 0,
+   "credit": "Andrew Bone, CC BY 2.0",
+   "cx": 0.5
+  },
+  {
+   "img": "rhdr_hythe.jpg",
+   "credit": "Marathon, CC BY-SA 2.0",
+   "head": "One third size",
+   "kind": "photo",
+   "kb": [
+    [
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.42,
+     0.5,
+     1.18
+    ]
+   ],
+   "say": "Its steam engines are built at one third of full size, and the driver sits right in the cab.",
+   "cap": "Its steam engines are built at one third of full size, and the driver sits right in the cab."
+  },
+  {
+   "head": "Opened 1927",
+   "say": "Two racing drivers, Captain Jack Howey and Count Louis Zborowski, dreamed it up. It opened in nineteen twenty seven.",
+   "cap": "Two racing drivers, Captain Jack Howey and Count Louis Zborowski, dreamed it up. It opened in 1927.",
+   "kind": "clip",
+   "clip": "_Southern_Maid__at_New_Romney.mp4",
+   "start": 0,
+   "credit": "Andrew Bone, CC BY 2.0",
+   "cx": 0.45
+  },
+  {
+   "head": "13.5 miles",
+   "say": "It runs for thirteen and a half miles, and it was billed as the smallest public railway in the world.",
+   "cap": "It runs for 13.5 miles, and it was billed as the smallest public railway in the world.",
+   "kind": "clip",
+   "clip": "_Black_Prince__at_New_Romney.mp4",
+   "start": 8,
+   "credit": "Andrew Bone, CC BY 2.0",
+   "cx": 0.45
+  },
+  {
+   "head": "A tiny armoured train",
+   "say": "In the Second World War, the army even ran a miniature armoured train on it, to patrol the coast.",
+   "cap": "In the Second World War, the army even ran a miniature armoured train on it, to patrol the coast.",
+   "kind": "clip",
+   "clip": "_Southern_Maid__at_New_Romney.mp4",
+   "start": 38,
+   "credit": "Andrew Bone, CC BY 2.0",
+   "cx": 0.4
+  },
+  {
+   "img": "rhdr_dungeness.jpg",
+   "credit": "Peter Trimming, CC BY-SA 2.0",
+   "head": "To the lighthouse",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.4,
+     0.5,
+     1.15
+    ]
+   ],
+   "say": "Today its little trains still steam all the way out to Dungeness and its lighthouse.",
+   "cap": "Today its little trains still steam all the way out to Dungeness and its lighthouse."
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you squeeze aboard? Subscribe and follow, and come along for more railway surprises from every corner of the world.",
+   "cap": "Would you squeeze aboard? Subscribe and follow, and come along for more railway surprises from every corner of the world.",
+   "kind": "clip",
+   "clip": "_Black_Prince__at_New_Romney.mp4",
+   "start": 13,
+   "credit": "Andrew Bone, CC BY 2.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {
+  "romney": "ɹ ˈ ɑ m n i",
+  "hythe": "h ˈ I ð",
+  "dymchurch": "d ˈ ɪ m ʧ ɜ ɹ ʧ",
+  "zborowski": "z b ə ɹ ˈ ɔ f s k i",
+  "howey": "h ˈ W i",
+  "dungeness": "d ˌ ʌ n ʤ ə n ˈ ɛ s"
+ }
+}

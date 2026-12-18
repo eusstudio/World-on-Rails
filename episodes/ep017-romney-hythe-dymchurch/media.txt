@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|"Southern Maid" at New Romney.webm|0|70
+clip|"Black Prince" at New Romney.webm|0|20
+photo|Busy scene at Hythe station - geograph.org.uk - 2970233.jpg|rhdr_hythe.jpg
+photo|'Hurricane' at Dungeness - geograph.org.uk - 5390999.jpg|rhdr_dungeness.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 4 in F major, Op. 15 No. 1 (Luke Faulkner).flac|0
