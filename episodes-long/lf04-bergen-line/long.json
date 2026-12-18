@@ -2,7 +2,7 @@
  "title": "The Railway Over the Roof of Norway | Bergen Line in 4K",
  "out": "bergen_line_4k.mp4",
  "speed": 0.9,
- "gap": 1.4,
+ "gap": 1.5,
  "lead": 0.0,
  "preview": {
   "say": "Coming up: a railway across the roof of Norway, a tunnel dug by hand for six years, snow sheds and giant snowploughs, the highest station on the line, and the broadcast that started slow television.",
@@ -49,7 +49,7 @@
  ],
  "beats": [
   {
-   "dur": 9,
+   "dur": 10,
    "gap": 0.0,
    "shots": [
     {
@@ -94,7 +94,7 @@
    ]
   },
   {
-   "say": "This is the Bergen Line, the highest main line railway in Northern Europe. Its summit is one thousand two hundred and thirty seven metres above the sea, hidden inside a mountain on the edge of the Hardangervidda plateau. In 2009, a whole country sat down to watch this journey, minute by minute. This is its story.",
+   "say": "This is the Bergen Line, the highest main line railway in Northern Europe. Its summit is one thousand two hundred and thirty seven metres above the sea, hidden inside a mountain on the edge of the Hardangervidda plateau. In 2009, a whole country sat down to watch this journey, minute by minute. Today we ride it from the fjords to the capital, and hear how it was built. This is its story.",
    "shots": [
     {
      "clip": "Bergensbanen_NRK__part_1__2140.mp4",
@@ -123,7 +123,7 @@
    ]
   },
   {
-   "dur": 8,
+   "dur": 10,
    "gap": 0.0,
    "shots": [
     {
@@ -317,7 +317,7 @@
    ]
   },
   {
-   "dur": 8,
+   "dur": 10,
    "gap": 0.0,
    "shots": [
     {
@@ -550,7 +550,7 @@
    ]
   },
   {
-   "dur": 8,
+   "dur": 10,
    "gap": 0.0,
    "shots": [
     {
@@ -703,7 +703,7 @@
    ]
   },
   {
-   "dur": 8,
+   "dur": 10,
    "gap": 0.0,
    "shots": [
     {
@@ -860,7 +860,7 @@
    ]
   },
   {
-   "dur": 8,
+   "dur": 10,
    "gap": 0.0,
    "shots": [
     {
@@ -926,7 +926,7 @@
   },
   {
    "chapter": "Outro",
-   "say": "In 2009, more than a million people watched this journey, and it did not need drama or a soundtrack. Just the rails, the snow, the tunnels, and the light at the end of each one. For a few hours, people simply sat and watched their country go by.",
+   "say": "Four hundred and ninety six kilometres, from the fjords, across the roof of Norway, to the capital. In 2009, more than a million people watched this journey, and it did not need drama or a soundtrack. Just the rails, the snow, the tunnels, and the light at the end of each one. For a few hours, people simply sat and watched their country go by.",
    "shots": [
     {
      "clip": "Bergensbanen_NRK__part_1__6225.mp4",
@@ -968,7 +968,7 @@
    ]
   },
   {
-   "dur": 8,
+   "dur": 10,
    "gap": 0.0,
    "shots": [
     {
