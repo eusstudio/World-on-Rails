@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Chegada de um trem na Estação Cosme Velho • Trem do Corcovado • Rio de Janeiro, Brasil.webm|0|50
+clip|Corcovado Rack Railway • train driver’s view • ascending.webm|0|670
+photo|Brazil-00926 - Train (48979408387).jpg|corc_rack.jpg
+photo|BR-rio-bahn-corcovado.jpg|corc_top.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 17 in B major, Op. 62 No. 1 (Olga Gurevich).flac|0
