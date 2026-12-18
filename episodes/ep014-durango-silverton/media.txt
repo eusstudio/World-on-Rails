@@ -3,7 +3,7 @@
 # photo | Commons file name | local name
 clip|Durango Silverton Railroad October 2018.webm|0|94
 photo|The distinctive, pale yellow and chocolate brown depot of the Durango & Silverton Narrow Gauge Railroad, perhaps America's most celebrated steam train, in Durango, Colorado LCCN2015632606.tif|dsng_depot.jpg
-photo|View of the rushing Animas River and the Durango & Silverton Narrow Gauge Railroad (D&SNG), a narrow-gauge railroad that operates 45.2 miles of track between Durango and Silverton in southwest LCCN2015632959.tif|dsng_river.jpg
+photo|A conductor aboard the Durango & Silverton Narrow Gauge Railroad (D&SNG) train as it heads north through La Plata County from Durango, Colorado LCCN2015632965.tif|dsng_conductor.jpg
 photo|Tracks of the Durango-Silverton narrow-gauge railroad in Silverton, the seat of San Juan County, Colorado, a legendary silver-rush town of the 19th Century and, at 9,313 feet above sea level, one of LCCN2015632192.tif|dsng_silverton.jpg
 # background music (soothing, free licence, a different track for every Short)
 music|Canon (2004) - Strolling Strings - United States Air Force Band.mp3|0

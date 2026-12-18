@@ -6,13 +6,13 @@
  "scenes": [
   {
    "head": "Steam in the canyon",
-   "say": "A steam train still climbs this canyon in Colorado, just as trains have for more than a hundred and forty years.",
-   "cap": "A steam train still climbs this canyon in Colorado, just as trains have for more than 140 years.",
+   "say": "A steam train still climbs this canyon in Colorado, as trains have for over a hundred and forty years.",
+   "cap": "A steam train still climbs this canyon in Colorado, as trains have for over 140 years.",
    "kind": "clip",
    "clip": "Durango_Silverton_Railroad_October_2018.mp4",
-   "start": 10.6,
+   "start": 11.6,
    "credit": "Moon Beamer, CC BY 3.0",
-   "cx": 0.42
+   "cx": 0.45
   },
   {
    "head": "Narrow gauge",
@@ -38,21 +38,11 @@
    "head": "Built for silver",
    "say": "The line opened in eighteen eighty two, to carry silver and gold ore down from the San Juan Mountains.",
    "cap": "The line opened in 1882, to carry silver and gold ore down from the San Juan Mountains.",
-   "kind": "photo",
-   "img": "dsng_river.jpg",
-   "credit": "Carol M. Highsmith, public domain",
-   "kb": [
-    [
-     0.4,
-     0.5,
-     1.1
-    ],
-    [
-     0.6,
-     0.5,
-     1.1
-    ]
-   ]
+   "kind": "clip",
+   "clip": "Durango_Silverton_Railroad_October_2018.mp4",
+   "start": 55.5,
+   "credit": "Moon Beamer, CC BY 3.0",
+   "cx": 0.6
   },
   {
    "head": "Cut into the rock",
@@ -62,7 +52,7 @@
    "clip": "Durango_Silverton_Railroad_October_2018.mp4",
    "start": 48.8,
    "credit": "Moon Beamer, CC BY 3.0",
-   "cx": 0.55
+   "cx": 0.95
   },
   {
    "head": "45 miles",
@@ -80,7 +70,7 @@
    "cap": "It has never stopped running, and its trains are still pulled by steam locomotives.",
    "kind": "clip",
    "clip": "Durango_Silverton_Railroad_October_2018.mp4",
-   "start": 37,
+   "start": 34,
    "credit": "Moon Beamer, CC BY 3.0",
    "cx": 0.5
   },
@@ -106,13 +96,23 @@
   },
   {
    "head": "Would you ride it?",
+   "kind": "photo",
+   "img": "dsng_conductor.jpg",
+   "credit": "Carol M. Highsmith, public domain",
+   "kb": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
    "say": "Would you take this ride? Subscribe and follow, and let us explore another legendary railway tomorrow.",
-   "cap": "Would you take this ride? Subscribe and follow, and let us explore another legendary railway tomorrow.",
-   "kind": "clip",
-   "clip": "Durango_Silverton_Railroad_October_2018.mp4",
-   "start": 55.5,
-   "credit": "Moon Beamer, CC BY 3.0",
-   "cx": 0.6
+   "cap": "Would you take this ride? Subscribe and follow, and let us explore another legendary railway tomorrow."
   }
  ],
  "lexicon": {
