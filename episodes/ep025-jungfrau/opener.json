@@ -1,0 +1,30 @@
+{
+ "flag": "CH",
+ "title": "The Train Inside the Eiger",
+ "headline": "3,454 M",
+ "claims": [
+  "Europe's Highest Station!",
+  "16 Years to Build!"
+ ],
+ "question": "How Did They Dig {Through the Eiger}?",
+ "source": {
+  "clip": "My trip to Jungfraujoch, Switzerland.webm",
+  "t": 210
+ },
+ "crop": [
+  0.55,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.55,
+   0.62
+  ]
+ ]
+}

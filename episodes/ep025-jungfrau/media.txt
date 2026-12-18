@@ -1,0 +1,8 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|My trip to Jungfraujoch, Switzerland.webm|0|250
+photo|Blick auf Eiger, Mönch, Jungfraujoch Bahnfahrt.jpg|jb_eiger.jpg
+photo|2007-10-03 Station Eismeer 01.jpg|jb_eismeer.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Claude Debussy - Première Arabesque - Patrizia Prati.ogg|0
