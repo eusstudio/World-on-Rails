@@ -17,7 +17,7 @@ jobs:
         run: |
           IFS=';' read -ra S <<< "$WORDS"
           python3 tools/find_music.py "${S[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
-        if: inputs.kind != 'frames'
+        if: inputs.kind != 'frames' && inputs.kind != 'thumbs'
       - name: Contact sheet of each clip (frames mode)
         if: inputs.kind == 'frames'
         env: { WORDS: "${{ inputs.words }}" }
@@ -37,4 +37,16 @@ jobs:
             ffmpeg -v error -y -ss "$ss" -t "$len" -i /tmp/clip.bin -vf "fps=24/$len,scale=480:-2,drawtext=fontfile=fonts/Inter-Bold.otf:text='%{eif\\:t+$ss\\:d}s':x=8:y=8:fontsize=28:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 3 "/tmp/rv/review/frames_${GITHUB_RUN_ID}_$n.jpg"
           done
           cd /tmp/rv && git add review && git commit -q -m "Contact sheets ${GITHUB_RUN_ID} [skip ci]"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
+      - name: Image contact sheet (thumbs mode, s2 branch only)
+        if: inputs.kind == 'thumbs'
+        env: { WORDS: "${{ inputs.words }}" }
+        run: |
+          python3 -m pip install -q pillow
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin research && git worktree add -q /tmp/rv origin/research && mkdir -p /tmp/rv/review
+          IFS=';' read -ra S <<< "$WORDS"
+          python3 tools/s2_thumbs.py "/tmp/rv/review/thumbs_${GITHUB_RUN_ID}.jpg" "${S[@]}"
+          cd /tmp/rv && git add review && git commit -q -m "Thumbs ${GITHUB_RUN_ID} [skip ci]"
           for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
