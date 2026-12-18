@@ -16,19 +16,19 @@
    "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
-   "img": "rigi_kulm.jpg",
-   "credit": "Anidaat, CC BY-SA 4.0",
+   "img": "rigi_ree.jpg",
+   "credit": "Juliët van Ree, CC BY-SA 4.0",
    "head": "Opened in 1871",
    "kind": "photo",
    "kb": [
     [
-     0.35,
-     0.55,
+     0.5,
+     0.45,
      1.0
     ],
     [
      0.5,
-     0.55,
+     0.5,
      1.15
     ]
    ],
@@ -58,15 +58,24 @@
    "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
+   "img": "rigi_kulm.jpg",
+   "credit": "Anidaat, CC BY-SA 4.0",
    "head": "Rigi Kulm",
+   "kind": "photo",
+   "kb": [
+    [
+     0.35,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.15
+    ]
+   ],
    "say": "At the top, Rigi Kulm station sits at one thousand seven hundred and fifty two metres.",
-   "cap": "At the top, Rigi Kulm station sits at 1,752 metres.",
-   "kind": "clip",
-   "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
-   "start": 39,
-   "credit": "Ddayzzz, CC BY-SA 4.0",
-   "cx": 0.55,
-   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
+   "cap": "At the top, Rigi Kulm station sits at 1,752 metres."
   },
   {
    "img": "rigi_arth.jpg",
