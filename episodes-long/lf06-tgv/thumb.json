@@ -1,0 +1,13 @@
+{
+ "style": "poster",
+ "source": {"photo": "TGV M Nouvelle Génération 1011 et TGV Duplex 226 à Marseille Saint-Charles.jpg"},
+ "crop": [0.5, 0.55, 1.1],
+ "inset_source": {"photo": "TGV 001 (Bischheim-Strasbourg).JPG"},
+ "inset_crop": [0.5, 0.5, 1.1],
+ "inset": [0.84, 0.31, 0.22],
+ "arrow_from": [0.5, 0.2],
+ "title": ["France's", "HIGH SPEED TRAIN"],
+ "hook": [["A Train That Hit", "white"], ["574.8 KM/H", "yellow"], ["On Rails!", "white"]],
+ "question": "The Train That {Saved} French Railways",
+ "cta": ["Ride in the Cab", "at 300 km/h!"]
+}
