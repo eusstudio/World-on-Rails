@@ -33,7 +33,8 @@ def walk(cat, depth):
         j = get(dict(INFO, generator="categorymembers", gcmtitle=cat, gcmtype="file", gcmlimit=200, **cont)); time.sleep(0.5)
         show(j.get("query", {}).get("pages", []), cat)
         if "continue" not in j: break
-        cont = {"gcmcontinue": j["continue"]["gcmcontinue"]}
+        cont = {k: v for k, v in j["continue"].items() if k != "continue"} if "gcmcontinue" in j["continue"] else None
+        if not cont: break
     if depth <= 0: return
     j = get(dict(action="query", list="categorymembers", cmtitle=cat, cmtype="subcat", cmlimit=500, format="json"))
     for c in j.get("query", {}).get("categorymembers", []): walk(c["title"], depth - 1)
