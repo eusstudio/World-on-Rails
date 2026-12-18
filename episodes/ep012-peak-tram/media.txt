@@ -1,0 +1,11 @@
+# Real footage fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+clip|Hong Kong Peak Tram MVI 5339.ogv|0|25
+clip|Peak Tram arriving.ogv|0|17
+clip|Peak tram departing.ogv|0|31
+clip|Hong Kong Peak Tram MVI 5352.ogv|0|31
+clip|Hong Kong Peak Tram MVI 5356.ogv|0|23
+clip|山頂纜車中環總站候車人潮.webm|0|20
+clip|山頂纜車駛過麥當勞道站.webm|0|6
+# background music (soothing, free licence, a different track for every Short)
+music|Pachelbel - Canon in D major, P. 37 (Guitar).ogg|0

@@ -1,0 +1,89 @@
+{
+ "tag": "MOUNTAIN RAILWAYS #2",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Up a wall of green?",
+   "say": "This little red tram in Hong Kong climbs a hillside so steep, it looks like a wall of green.",
+   "cap": "This little red tram in Hong Kong climbs a hillside so steep, it looks like a wall of green.",
+   "kind": "clip",
+   "clip": "Hong_Kong_Peak_Tram_MVI_5339.mp4",
+   "start": 0,
+   "credit": "Deror avi, CC BY-SA 3.0",
+   "cx": 0.53
+  },
+  {
+   "head": "Since 1888",
+   "say": "It is the Peak Tram. It opened in eighteen eighty eight, the first funicular railway in Asia.",
+   "cap": "It is the Peak Tram. It opened in 1888, the first funicular railway in Asia.",
+   "kind": "clip",
+   "clip": "Peak_Tram_arriving.mp4",
+   "start": 1,
+   "credit": "Pleclown, CC BY-SA 3.0",
+   "cx": 0.62
+  },
+  {
+   "head": "Pulled by a cable",
+   "say": "There is no engine on board. The cars hang on a steel cable, so as one goes up, the other comes down.",
+   "cap": "There is no engine on board. The cars hang on a steel cable, so as one goes up, the other comes down.",
+   "kind": "clip",
+   "clip": "Peak_tram_departing.mp4",
+   "start": 8,
+   "credit": "Pleclown, CC BY-SA 3.0",
+   "cx": 0.42
+  },
+  {
+   "head": "48% steep",
+   "say": "In places the slope is forty eight percent, so steep that the tall buildings outside seem to lean.",
+   "cap": "In places the slope is 48%, so steep that the tall buildings outside seem to lean.",
+   "kind": "clip",
+   "clip": "Hong_Kong_Peak_Tram_MVI_5352.mp4",
+   "start": 13,
+   "credit": "Deror avi, CC BY-SA 3.0",
+   "cx": 0.12
+  },
+  {
+   "head": "370 metres up",
+   "say": "In about one point four kilometres, it climbs nearly three hundred and seventy metres, to this view of the city.",
+   "cap": "In about 1.4 km, it climbs nearly 370 metres, to this view of the city.",
+   "kind": "clip",
+   "clip": "Hong_Kong_Peak_Tram_MVI_5356.mp4",
+   "start": 3,
+   "credit": "Deror avi, CC BY-SA 3.0",
+   "cx": 0.6
+  },
+  {
+   "head": "4 million a year",
+   "say": "About eight hundred people rode it on the first day. Now more than four million ride every year.",
+   "cap": "About 800 people rode it on the first day. Now more than 4 million ride every year.",
+   "kind": "clip",
+   "clip": "_____________d7e7d160.mp4",
+   "start": 0,
+   "credit": "LN9267, CC BY 3.0",
+   "cx": 0.3
+  },
+  {
+   "head": "New cars, 2022",
+   "say": "In twenty twenty two, bigger new cars arrived, with room for two hundred and ten people.",
+   "cap": "In 2022, bigger new cars arrived, with room for 210 people.",
+   "kind": "clip",
+   "clip": "____________0fed5931.mp4",
+   "start": 0,
+   "credit": "LN9267, CC BY 3.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride it to the top? Subscribe and follow, and come along tomorrow for another of the world's great railway rides.",
+   "cap": "Would you ride it to the top? Subscribe and follow, and come along tomorrow for another of the world's great railway rides.",
+   "kind": "clip",
+   "clip": "Peak_tram_departing.mp4",
+   "start": 20,
+   "credit": "Pleclown, CC BY-SA 3.0",
+   "cx": 0.45
+  }
+ ],
+ "lexicon": {}
+}
