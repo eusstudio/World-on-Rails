@@ -6,6 +6,12 @@ import json, os, subprocess, sys, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageFont
 UA = "WorldOnRailsFootageFetch/1.1 (free-licence footage for credited videos) python-urllib/3"
 def info(name):
+    import time
+    for k in range(6):
+        try: return info1(name)
+        except Exception as e: print("info retry", str(e)[:80], flush=True); time.sleep(20 * (k + 1))
+    return info1(name)
+def info1(name):
     q = dict(action="query", prop="imageinfo", iiprop="url|size", titles="File:" + name, format="json", formatversion="2")
     r = urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q), headers={"User-Agent": UA}), timeout=60)
     return json.loads(r.read())["query"]["pages"][0]["imageinfo"][0]
