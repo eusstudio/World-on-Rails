@@ -10,14 +10,20 @@ permissions:
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - env: { WORDS: "${{ inputs.words }}", KIND: "${{ inputs.kind || 'audio' }}" }
         run: |
           IFS=';' read -ra S <<< "$WORDS"
           python3 tools/find_music.py "${S[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
-        if: inputs.kind != 'frames'
+        if: inputs.kind != 'frames' && inputs.kind != 'catvideos'
+      - name: Videos under categories (catvideos mode; first word = depth)
+        if: inputs.kind == 'catvideos'
+        env: { WORDS: "${{ inputs.words }}" }
+        run: |
+          IFS=';' read -ra S <<< "$WORDS"
+          python3 tools/cat_videos.py "${S[@]}"
       - name: Contact sheet of each clip (frames mode)
         if: inputs.kind == 'frames'
         env: { WORDS: "${{ inputs.words }}" }
