@@ -1,0 +1,30 @@
+{
+ "flag": "TH",
+ "title": "Thailand's Train Market",
+ "headline": "INCHES AWAY",
+ "claims": [
+  "Train Through a Market!",
+  "Stalls Fold Back!"
+ ],
+ "question": "How Does a Train {Fit Through Here}?",
+ "source": {
+  "clip": "Maeklong Station - Folding Umbrella Market - Thailand.webm",
+  "t": 225
+ },
+ "crop": [
+  0.6,
+  0.4,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.84,
+   0.42
+  ],
+  [
+   0.58,
+   0.5
+  ]
+ ]
+}

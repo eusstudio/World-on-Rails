@@ -1,0 +1,104 @@
+{
+ "tag": "AMAZING RAILWAYS #1",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Is that a train?",
+   "say": "Shoppers, stalls, a busy street market, and a train coming straight through the middle of it.",
+   "cap": "Shoppers, stalls, a busy street market, and a train coming straight through the middle of it.",
+   "kind": "clip",
+   "clip": "Maeklong_Station___Folding_Umbrella_Market___Thailand.mp4",
+   "start": 143,
+   "credit": "Luciana Junqueira, CC BY 3.0",
+   "cx": 0.53
+  },
+  {
+   "head": "A market on the rails",
+   "say": "This is the Maeklong Railway Market in Thailand, one of the country's biggest fresh seafood markets, built right on the line.",
+   "cap": "This is the Maeklong Railway Market in Thailand, one of the country's biggest fresh seafood markets, built right on the line.",
+   "kind": "clip",
+   "clip": "Maeklong_Station___Folding_Umbrella_Market___Thailand.mp4",
+   "start": 7,
+   "credit": "Luciana Junqueira, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "The umbrella market",
+   "say": "Its Thai name, Talat Rom Hup, means the umbrella pull down market.",
+   "cap": "Its Thai name, Talat Rom Hup, means the umbrella pulldown market.",
+   "kind": "clip",
+   "clip": "Maeklong______bd5804be.mp4",
+   "start": 2,
+   "credit": "michael wong, CC BY 3.0",
+   "cx": 0.38
+  },
+  {
+   "head": "Here it comes!",
+   "say": "When a train arrives, the sellers fold back their awnings and pull their goods clear of the rails.",
+   "cap": "When a train arrives, the sellers fold back their awnings and pull their goods clear of the rails.",
+   "kind": "clip",
+   "clip": "Maeklong_Station___Folding_Umbrella_Market___Thailand.mp4",
+   "start": 152,
+   "credit": "Luciana Junqueira, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Inches away",
+   "say": "Then it rolls slowly through, just inches above the vegetables laid out beside the track.",
+   "cap": "Then it rolls slowly through, just inches above the vegetables laid out beside the track.",
+   "kind": "clip",
+   "clip": "Maeklong______bd5804be.mp4",
+   "start": 21.5,
+   "credit": "michael wong, CC BY 3.0",
+   "cx": 0.35
+  },
+  {
+   "head": "Back to business",
+   "say": "Moments later, the awnings swing back out, and the shopping carries on as if nothing happened.",
+   "cap": "Moments later, the awnings swing back out, and the shopping carries on as if nothing happened.",
+   "kind": "clip",
+   "clip": "Maeklong_Station___Folding_Umbrella_Market___Thailand.mp4",
+   "start": 184,
+   "credit": "Luciana Junqueira, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Since 1905",
+   "kind": "photo",
+   "img": "maeklong_train.jpg",
+   "credit": "Takeshi Aida, CC BY-SA 2.0",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "say": "The line opened in nineteen oh five. Its track is one metre wide, and four trains a day each way squeeze through.",
+   "cap": "The line opened in 1905. Its track is one metre wide, and four trains a day each way squeeze through."
+  },
+  {
+   "head": "Would you shop here?",
+   "say": "Would you shop here? Subscribe and follow, and keep discovering the world's most surprising railways with us.",
+   "cap": "Would you shop here? Subscribe and follow, and keep discovering the world's most surprising railways with us.",
+   "kind": "clip",
+   "clip": "Maeklong_Station___Folding_Umbrella_Market___Thailand.mp4",
+   "start": 136,
+   "credit": "Luciana Junqueira, CC BY 3.0",
+   "cx": 0.53
+  }
+ ],
+ "lexicon": {
+  "maeklong": "m ˈ A k l ɔ ŋ",
+  "talat": "t ə l ˈ ɑ t",
+  "rom": "ɹ ˈ ɔ m",
+  "hup": "h ˈ ʊ p"
+ }
+}
