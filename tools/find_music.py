@@ -37,7 +37,7 @@ for words in sys.argv[1:]:
                     ii = (p.get("videoinfo") or p.get("imageinfo") or [{}])[0]
                     if KIND != "video" or float(ii.get("duration") or 0) > 0: pages.append(p)
                 if "continue" not in jj: break
-                cont = {"gcmcontinue": jj["continue"]["gcmcontinue"]}
+                cont = dict(jj["continue"])
                 time.sleep(0.5)
         j = {"query": {"pages": pages}}
     else:
