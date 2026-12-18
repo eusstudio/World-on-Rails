@@ -845,6 +845,19 @@
    ]
   }
  ],
+ "lexicon": {
+  "carquinez": "k ɑ ɹ k ˈ i n ə s",
+  "dotsero": "d ˈ ɑ t s ə ɹ ˌ O",
+  "eleanor": "ˈ ɛ l ə n ə ɹ",
+  "emeryville": "ˈ ɛ m ə ɹ i v ˌ ɪ l",
+  "glenwood": "ɡ l ˈ ɛ n w ʊ d",
+  "grande": "ɡ ɹ ˈ æ n d",
+  "hinsdale": "h ˈ ɪ n z d A l",
+  "moffat": "m ˈ ɑ f ə t",
+  "rio": "ɹ ˈ i O",
+  "zephyrettes": "z ˌ ɛ f ə ɹ ˈ ɛ t s",
+  "snowsheds": "s n ˈ O ʃ ˌ ɛ d z"
+ },
  "subscribe": [
   [
    3,
