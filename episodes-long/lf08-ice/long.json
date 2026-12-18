@@ -69,10 +69,11 @@
      "w": 1
     },
     {
-     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
-     "start": 22,
-     "credit": "NutzerAusBerlin, CC0",
-     "w": 1
+     "clip": "Bahnhof_Limburg_S_d___Durchfahrt_ICE4_na_904dc7e9.webm",
+     "start": 7,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.6
     }
    ]
   },
@@ -304,9 +305,9 @@
    "say": "Then, on the third of June 1998, came the darkest day in the story of high speed rail. ICE eight eight four, travelling from Munich to Hamburg, was running at about two hundred kilometres an hour near the village of Eschede, when a steel tyre on one of its wheels, weakened by metal fatigue, broke apart.",
    "shots": [
     {
-     "clip": "TGVs__ICE_3_and_V250.webm",
-     "start": 326,
-     "credit": "francis vlijter, CC BY 3.0",
+     "clip": "ICEtrain_Germany_December2015.ogv",
+     "start": 16,
+     "credit": "Nesnad, CC BY-SA 4.0",
      "w": 1,
      "speed": 0.9
     },
@@ -341,11 +342,11 @@
    "say": "Within weeks, wheels of that design were replaced with solid, one piece wheels. Train windows were changed so that rescuers could break through them more easily, and switches near bridges and other obstacles were checked across the whole German network. Today at Eschede, one hundred and one wild cherry trees stand beside the tracks, one for each person who died. The memorial was opened in 2001.",
    "shots": [
     {
-     "clip": "TGVs__ICE_3_and_V250.webm",
-     "start": 322,
-     "credit": "francis vlijter, CC BY 3.0",
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_8e21b6dd.webm",
+     "start": 18,
+     "credit": "ManuelB701, CC0",
      "w": 1,
-     "speed": 0.9
+     "speed": 0.8
     },
     {
      "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_175.mp4",
