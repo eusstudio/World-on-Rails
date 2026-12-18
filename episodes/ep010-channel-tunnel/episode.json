@@ -45,7 +45,7 @@
    "cx": 0.5
   },
   {
-   "head": "3 tunnels, 75 m deep",
+   "head": "75 m below the sea",
    "say": "It is really three tunnels, and at its deepest it lies seventy five metres below sea level.",
    "cap": "It is really three tunnels, and at its deepest it lies 75 m below sea level.",
    "kind": "clip",
@@ -60,9 +60,9 @@
    "cap": "About 13,000 workers built it in just under six years. Eurostar trains have run through since 1994.",
    "kind": "clip",
    "clip": "Eurostar_at_Bruxelles_Midi_102249.mp4",
-   "start": 4,
+   "start": 5,
    "credit": "Quahadi, CC BY-SA 4.0",
-   "cx": 0.62
+   "cx": 0.42
   },
   {
    "head": "Would you ride it?",
