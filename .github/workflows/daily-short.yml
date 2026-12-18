@@ -124,7 +124,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch -q origin research && git worktree add -q /tmp/rv origin/research
           cd /tmp/rv && mkdir -p review && cp "/tmp/$id.jpg" review/ && git add review
-          git commit -q -m "Review sheet $id [skip ci]" && git push -q origin HEAD:research || echo "no review sheet saved"
+          git commit -q -m "Review sheet $id [skip ci]"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done || echo "no review sheet saved"
       - name: Keep the video for 1 day on test runs (Actions > this run > Artifacts)
         if: steps.pick.outputs.id != '' && env.PUBLISH != 'true'
         uses: actions/upload-artifact@v4
