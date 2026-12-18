@@ -1,0 +1,886 @@
+{
+ "title": "Japan by rail: beyond the bullet train",
+ "out": "japan_railways_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.4,
+ "lead": 0.0,
+ "preview": {
+  "say": "Coming up: the busiest stations on Earth, a tram under the cherry blossom, a little railway saved by rice crackers, a country line that came back after eleven years, and a minibus that turns into a train.",
+  "shots": [
+   [
+    6,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    35,
+    1
+   ],
+   [
+    21,
+    0
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
+     "start": 12,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1,
+     "title": "JAPAN BY RAIL",
+     "sub": "Beyond the bullet train",
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Every few minutes, another train glides into a station in Tokyo, the doors slide open, and a crowd steps out while another crowd steps in. Japan has more than thirty thousand kilometres of railway, and its trains carry billions of passengers every year. When people think of Japanese trains, they usually picture the bullet train. But the real story is everything else.",
+   "shots": [
+    {
+     "clip": "Treinstel_E235_37_als_een_buitenring_tre_bd1862e8.webm",
+     "start": 1,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1.2
+    },
+    {
+     "clip": "Yamanotetrainline2009.ogv",
+     "start": 0,
+     "credit": "Nesnad, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
+     "start": 11,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Chuo_Sbu_Line_train___Chiyodaku___2021_5_5d0fc424.webm",
+     "start": 0,
+     "credit": "Nesnad, CC BY 4.0",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "say": "This is a journey through the rest of the network: the city loop and the private lines, little trams in the back streets, country railcars in the mountains, a bus that turns into a train, and the freight that keeps it all moving. If you enjoy slow journeys like this, subscribe and follow World on Rails.",
+   "shots": [
+    {
+     "clip": "Treinstel_51058_van_Tobu_als_een_sneltre_378d114a.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Tokyo_Sakura_tram__Toden_Arakawa_Line__2019_04_05_502.mp4",
+     "start": 0,
+     "credit": "trolleway, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "De_Kiha_40_2046_als_stoptrein_richting_Wadayama_rijdt_over_de_Nr_3_brug_over_de_Ichi___20_april_2019_b.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
+     "start": 18,
+     "credit": "Araisyohei, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Freight_train_crossing_the_Kyu_Omono_River_Bridge_20210301.webm",
+     "start": 28,
+     "credit": "Wikimedia Commons, CC BY-SA 4.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Treinstel_AE7_van_Keisei_als_de_sneltrei_74f3e89e.webm",
+     "start": 3,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The great loop",
+   "say": "We start in the middle of Tokyo, on the Yamanote line. It is a loop thirty four and a half kilometres long, with thirty stations, and a train takes about an hour to go all the way round. The loop was completed in nineteen twenty five, and today it links most of the city's great stations.",
+   "shots": [
+    {
+     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
+     "start": 11,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Treinstel_E235_37_als_een_buitenring_tre_bd1862e8.webm",
+     "start": 10,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1.2
+    },
+    {
+     "clip": "Yamanotetrainline2009.ogv",
+     "start": 2,
+     "credit": "Nesnad, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The trains on the loop are painted with a green stripe. The newest, the E two thirty five series, first carried passengers in twenty fifteen. And in twenty twenty, the loop gained a new station, Takanawa Gateway.",
+   "shots": [
+    {
+     "clip": "Treinstel_E235_37_als_een_buitenring_tre_bd1862e8.webm",
+     "start": 26,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1.2
+    },
+    {
+     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
+     "start": 14,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Some of the stations on this loop are among the busiest on Earth. Japan has forty six of the world's fifty busiest stations, and Shinjuku, on the west side of the loop, is the busiest of all. In twenty eighteen it handled around three and a half million passengers a day, on thirty five platforms, through more than two hundred exits.",
+   "shots": [
+    {
+     "clip": "Yamanotetrainline2009.ogv",
+     "start": 0,
+     "credit": "Nesnad, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Treinstel_E235_37_als_een_buitenring_tre_bd1862e8.webm",
+     "start": 36,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
+     "start": 18,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Chuo_Sbu_Line_train___Chiyodaku___2021_5_5d0fc424.webm",
+     "start": 1,
+     "credit": "Nesnad, CC BY 4.0",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Under the streets there is a whole second network. The Ginza line, which opened its first section in nineteen twenty seven, is the oldest subway line in Asia. Its yellow trains still run fourteen kilometres across the city, between Asakusa and Shibuya.",
+   "shots": [
+    {
+     "clip": "Tokyo_Metro_Ginza_Line_Trains_2017_05_13.webm",
+     "start": 0,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Tokyo_Metro_Ginza_Line_Trains_2017_05_13.webm",
+     "start": 18,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Treinstel_E657_K13_als__Tokiwa_53__van_S_2368161d.webm",
+     "start": 2,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The private railways",
+   "say": "The loop is only the beginning. From its stations, dozens of lines run out into the suburbs, and many of them do not belong to the national railway at all. Japan's sixteen major private railways run almost two thousand nine hundred kilometres of line between them.",
+   "shots": [
+    {
+     "clip": "Treinstel_51058_van_Tobu_als_een_sneltre_378d114a.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstel_10109_van_Seibu_als_de_sneltre_ca46d97f.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstel_2165_van_Keikyu_als_de_sneltre_b20e9f4c.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Each company has its own colours and its own trains. Tobu trains like this one run north from Tokyo to towns such as Kuki, while Seibu runs north west, out to Kawagoe. Every morning, their trains pour commuters into the city.",
+   "shots": [
+    {
+     "clip": "Treinstel_51058_van_Tobu_als_een_sneltre_378d114a.webm",
+     "start": 14,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstel_10109_van_Seibu_als_de_sneltre_ca46d97f.webm",
+     "start": 8,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstel_E657_K13_als__Tokiwa_53__van_S_2368161d.webm",
+     "start": 20,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Odakyu's Romancecar is built for the view. Its newest trains, the seventy thousand series, have an observation lounge at each end, with sixteen seats looking out through the front windows. The first one entered service in twenty eighteen. They run from Shinjuku to Hakone Yumoto, the gateway to the hot springs of Hakone.",
+   "shots": [
+    {
+     "clip": "Odakyu_70000_treinstel_naar_Shinjuku_rijdt_door_station_Chitose_Funabashi_in_Tokio___6_oktober_2019.webm",
+     "start": 4,
+     "credit": "Japanese Railways & Bus, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Odakyu_70000_treinstel_naar_Shinjuku_rijdt_door_station_Chitose_Funabashi_in_Tokio___6_oktober_2019.webm",
+     "start": 11,
+     "credit": "Japanese Railways & Bus, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "say": "To the east, Keisei's Skyliner runs out to Narita Airport at up to one hundred and sixty kilometres an hour, reaching it from Nippori in about thirty six minutes. Its current trains, the AE series, have run since July twenty ten. And to the south, Keikyu's trains run through Kawasaki, towards Yokohama and the coast.",
+   "shots": [
+    {
+     "clip": "Treinstel_AE7_van_Keisei_als_de_sneltrei_74f3e89e.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1.2
+    },
+    {
+     "clip": "Treinstel_2165_van_Keikyu_als_de_sneltre_b20e9f4c.webm",
+     "start": 4,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Treinstel_10109_van_Seibu_als_de_sneltre_ca46d97f.webm",
+     "start": 2,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Where it began",
+   "say": "Japan's first railway opened in eighteen seventy two, between Tokyo and Yokohama. Like most lines in Japan, it was built to a narrow gauge of one thousand and sixty seven millimetres, and most of the network still runs on it today.",
+   "shots": [
+    {
+     "clip": "Treinstel_2165_van_Keikyu_als_de_sneltre_b20e9f4c.webm",
+     "start": 10,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "JR_West_conductrice_sluit_de_deuren_en_k_990744b1.webm",
+     "start": 13,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "For decades, the main lines were run by the state, as Japanese National Railways. By the nineteen eighties, it owed more than twenty seven trillion yen. On the first of April, nineteen eighty seven, it was broken up into seven companies: six that carry passengers, each in its own region, and one, JR Freight, that carries goods.",
+   "shots": [
+    {
+     "clip": "JR_West_conductrice_sluit_de_deuren_en_k_990744b1.webm",
+     "start": 13,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "E_loc_EF210_344_vanuit_Sumidagawa_naar_K_465b89a5.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 0.9
+    },
+    {
+     "clip": "Locs_ED76_83_en_EF81_455_met_de_containe_00fd99f4.webm",
+     "start": 8,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 0.9
+    },
+    {
+     "clip": "Kiha_40_2042_als_de_stoptrein_1843D_uit_Miyoshi_richting_Hiroshima_komt_aan_op_station_Yaga_op_spoor_2___4_maart_2021.webm",
+     "start": 20,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The bullet trains came in nineteen sixty four, on new lines built to the wider standard gauge, and they are famous for keeping time. On the Tokaido Shinkansen, the average delay in twenty eighteen was under one minute. The newest line, in Kyushu, opened in September twenty twenty two. It runs just sixty six kilometres, from Takeo Onsen to Nagasaki, with six car trains called Kamome.",
+   "shots": [
+    {
+     "clip": "________________E7__2024_6_7__cfb0ad70.webm",
+     "start": 90,
+     "credit": "@tamaina, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "________________E7__2024_6_7__cfb0ad70.webm",
+     "start": 168,
+     "credit": "@tamaina, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Nishi_Kyushu_Shinkansen_N700S_8000_set_Y3_Kamome_at_Isahaya_Station_2022_10_23.webm",
+     "start": 12,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Treinstel_23106F_als_de_exprestrein_nr__901_naar_Kashikojima_vertrekt_vanaf_spoor_1_te_station_Kintetsu_Tambabashi___vrijdag_24_september_2021.webm",
+     "start": 2,
+     "credit": "Japanese Railways, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Trams and back streets",
+   "say": "Tokyo once had a large network of street trams. Only one line survives: the Tokyo Sakura Tram, twelve kilometres long, with thirty stops, between Minowabashi and Waseda. In spring, its little cars run beneath the cherry blossom. Trams have a long history in Japan: the country's first electric streetcar ran in Kyoto in eighteen ninety five.",
+   "shots": [
+    {
+     "clip": "Tram_8801_onderweg_naar_Minowabashi_in_d_5eaf588c.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Tokyo_Sakura_tram__Toden_Arakawa_Line__2019_04_05_502.mp4",
+     "start": 0,
+     "credit": "trolleway, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Tokyo_Sakura_tram__Toden_Arakawa_Line__2019_04_05_854.mp4",
+     "start": 0,
+     "credit": "trolleway, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The line squeezes between houses, crosses busy roads, and stops at platforms barely longer than the tram. Some cars wear bright colours, and a few are painted to look like the trams of long ago.",
+   "shots": [
+    {
+     "clip": "Tokyo_Sakura_tram__Toden_Arakawa_Line__2019_04_05_150.mp4",
+     "start": 0,
+     "credit": "trolleway, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Tokyo_Sakura_tram__Toden_Arakawa_Line__2019_04_05_238.mp4",
+     "start": 0,
+     "credit": "trolleway, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Tokyo_Sakura_tram__Toden_Arakawa_Line__2019_04_05_942.mp4",
+     "start": 0,
+     "credit": "trolleway, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Osaka kept two tram lines too. The Hankai Tramway runs from Tennoji in Osaka, south to the city of Sakai, on a little over eighteen kilometres of track.",
+   "shots": [
+    {
+     "clip": "Hankai_705_naar_Tenn_ji_ekimae_vertrekt__07c6ae2a.webm",
+     "start": 10,
+     "credit": "lily Train & Travel, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Hankai_705_naar_Tenn_ji_ekimae_vertrekt__07c6ae2a.webm",
+     "start": 24,
+     "credit": "lily Train & Travel, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "South of Tokyo, the Enoshima Electric Railway, known as the Enoden, runs ten kilometres from Fujisawa to the seaside town of Kamakura. Its small trains squeeze between houses and gardens, and for about four hundred and fifty metres they run right down the middle of the street.",
+   "shots": [
+    {
+     "clip": "Treinstellen_2003_en_2002_naar_Fujisawa__b0433925.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Enoden_for_Kamakura_passes_the_level_crossing___Jan__2012_a.ogv",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstellen_2003_en_2002_naar_Fujisawa__b0433925.webm",
+     "start": 22,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Cars wait at the crossings, people step aside, and the train rolls past front doors close enough to touch. Above the same coast, the Shonan Monorail does the opposite. Since nineteen seventy, its trains have hung beneath the track, the first suspended monorail in Japan.",
+   "shots": [
+    {
+     "clip": "Enoden_for_Kamakura_passes_the_level_crossing___Jan__2012_a.ogv",
+     "start": 8,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstellen_2003_en_2002_naar_Fujisawa__b0433925.webm",
+     "start": 10,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Shonan_Monorail___near_Kataseyama_Station___2021_5_21.webm",
+     "start": 0,
+     "credit": "Nesnad, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Shonan_Monorail___near_Kataseyama_Station___2021_5_21.webm",
+     "start": 16.5,
+     "credit": "Nesnad, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Enoden_for_Kamakura_passes_the_level_crossing___Jan__2012_a.ogv",
+     "start": 20,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Lines that would not die",
+   "say": "Out in the countryside, many small lines struggle to survive. On the coast east of Tokyo, the Choshi Electric Railway runs just six point four kilometres, through ten stations. It opened in nineteen twenty three, and it has kept going by selling nure senbei, soft rice crackers soaked in soy sauce. The crackers have earned the company about twice as much as its trains.",
+   "shots": [
+    {
+     "clip": "Choshi_Electric_Railway___2021_05_23.webm",
+     "start": 0,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Choshi_Electric_Railway___2021_05_23.webm",
+     "start": 7,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Choshi_Electric_Railway___2021_05_23.webm",
+     "start": 13,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In the mountains between Fukushima and Niigata, heavy rain in July twenty eleven washed out part of the Tadami line, which runs a hundred and thirty five kilometres from Aizu Wakamatsu to Koide. That section stayed closed for more than eleven years. Then, on the first of October twenty twenty two, trains ran the whole line again.",
+   "shots": [
+    {
+     "clip": "Toeristische_trein__Tadami_sen_Mankitsu__6daa8175.webm",
+     "start": 0,
+     "credit": "Baoshin, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Toeristische_trein__Tadami_sen_Mankitsu__6daa8175.webm",
+     "start": 7,
+     "credit": "Baoshin, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "North west of Tokyo, the Hachiko line runs ninety two kilometres from Hachioji to Takasaki, and its name joins the two towns at its ends. The southern part is electric, but north of Komagawa, diesel railcars like these ran the trains until March twenty twenty six.",
+   "shots": [
+    {
+     "clip": "_____110_______2020_4_27__2__5d1db22e.webm",
+     "start": 48,
+     "credit": "@tamaina, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "_____110_______2020_4_27__2__5d1db22e.webm",
+     "start": 112,
+     "credit": "@tamaina, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "De_Kiha_40_2046_als_stoptrein_richting_Wadayama_rijdt_over_de_Nr_3_brug_over_de_Ichi___20_april_2019_b.webm",
+     "start": 3,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Into the mountains",
+   "say": "In Iwate, in the north, the Kamaishi line runs ninety kilometres from Hanamaki to the port of Kamaishi, on the Pacific coast. Hanamaki was home to the writer Kenji Miyazawa, author of Night on the Galactic Railroad, so the line is nicknamed the Galaxy Dream Line.",
+   "shots": [
+    {
+     "clip": "Kiha_100_lokale_trein_passeert_de_Miyamori_gawa_brug___14_Aug__2012_a.webm",
+     "start": 0,
+     "credit": "ttzshirasawa, CC BY 3.0",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "say": "Further west, in Hyogo, an old KiHa forty diesel rumbles across a river bridge as the cherry trees bloom. Railcars like this were built from the late nineteen seventies, and for decades they ran on country lines all over Japan.",
+   "shots": [
+    {
+     "clip": "De_Kiha_40_2046_als_stoptrein_richting_Wadayama_rijdt_over_de_Nr_3_brug_over_de_Ichi___20_april_2019_b.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Kiha_40_2042_als_de_stoptrein_1843D_uit_Miyoshi_richting_Hiroshima_komt_aan_op_station_Yaga_op_spoor_2___4_maart_2021.webm",
+     "start": 2,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In Toyama, on the Sea of Japan side, the Toyama Chiho Railway runs its own network of country lines. From the front of the train, the single track winds past houses and small stations, and a train from the other direction waits in the loop to pass.",
+   "shots": [
+    {
+     "clip": "Toyama_Chih__Railway_Tateyama_Line_2014__896c1755.webm",
+     "start": 0,
+     "credit": "Prolineserver, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Toyama_Chih__Railway_Tateyama_Line_2014__896c1755.webm",
+     "start": 22,
+     "credit": "Prolineserver, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Near Kyoto, the Sagano Scenic Railway runs seven kilometres along the gorge of the Hozu River, on an old stretch of the San in line. Its carriages are open to the air, so passengers can look straight down at the water.",
+   "shots": [
+    {
+     "clip": "Sagano_Scenic_Railway___Aug_2017.webm",
+     "start": 0,
+     "credit": "Nesnad, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Sagano_Scenic_Railway___Aug_2017.webm",
+     "start": 15.5,
+     "credit": "Nesnad, CC BY 4.0",
+     "w": 1,
+     "speed": 0.75
+    }
+   ]
+  },
+  {
+   "say": "And in Kyushu, in the far south, a local train heads inland from Oita towards the spa town of Yufuin, through rice fields and bamboo, one small station after another.",
+   "shots": [
+    {
+     "clip": "Train_Oita___Yufuin.webm",
+     "start": 0,
+     "credit": "Smiley.toerist, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Train_Oita___Yufuin.webm",
+     "start": 36,
+     "credit": "Smiley.toerist, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Toyama_Chih__Railway_Tateyama_Line_2014__896c1755.webm",
+     "start": 30,
+     "credit": "Prolineserver, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The bus that became a train",
+   "say": "On the island of Shikoku, the little Asa Seaside Railway began something new on Christmas Day, twenty twenty one: a dual mode vehicle, billed as the first in the world to carry passengers on both roads and rails.",
+   "shots": [
+    {
+     "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
+     "start": 14,
+     "credit": "Araisyohei, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
+     "start": 27,
+     "credit": "Araisyohei, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "It drives along the road like an ordinary minibus, on rubber tyres. Then, at Awa Kainan, it pulls onto the track, steel wheels are lowered onto the rails, and it carries on as a train, with just sixteen seats, along the coast to Kannoura.",
+   "shots": [
+    {
+     "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
+     "start": 40,
+     "credit": "Araisyohei, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
+     "start": 55,
+     "credit": "Araisyohei, CC BY 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
+     "start": 96,
+     "credit": "Araisyohei, CC BY 4.0",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "chapter": "Cruise trains and freight",
+   "say": "At the other end of the scale is the Train Suite Shiki shima, run by JR East since May twenty seventeen. Its ten cars carry just thirty four guests, and a trip costs from about four hundred and forty thousand yen to nearly two million. Its train, the E zero zero one, can take power from the overhead wires or make its own with diesel engines, so it can go almost anywhere. Here it glides through a suburban station after dark.",
+   "shots": [
+    {
+     "clip": "Treinstel_E001_als_de_cruisetrein__Shiki_752d3232.webm",
+     "start": 14,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstel_E001_als_de_cruisetrein__Shiki_752d3232.webm",
+     "start": 24,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "say": "Freight shares the same rails. JR Freight, formed in nineteen eighty seven, runs mostly on tracks that belong to the passenger companies, and its locomotives haul long trains of containers across the country, from Kyushu in the south to Akita in the north.",
+   "shots": [
+    {
+     "clip": "E_loc_EF210_344_vanuit_Sumidagawa_naar_K_465b89a5.webm",
+     "start": 0,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Locs_ED76_83_en_EF81_455_met_de_containe_00fd99f4.webm",
+     "start": 8,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Freight_train_crossing_the_Kyu_Omono_River_Bridge_20210301.webm",
+     "start": 27,
+     "credit": "Wikimedia Commons, CC BY-SA 4.0, author in description",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "say": "In the Kansai region, Kintetsu runs more than five hundred kilometres of line, the largest railway in Japan outside the JR group, linking Osaka, Nara, Kyoto, Nagoya and Ise. This express, with big windows and cream paint, is heading for Kashikojima, near Ise. And on the main lines, limited express trains link the cities in sun, rain and snow.",
+   "shots": [
+    {
+     "clip": "Treinstel_23106F_als_de_exprestrein_nr__901_naar_Kashikojima_vertrekt_vanaf_spoor_1_te_station_Kintetsu_Tambabashi___vrijdag_24_september_2021.webm",
+     "start": 0,
+     "credit": "Japanese Railways, CC BY 3.0",
+     "w": 1.2
+    },
+    {
+     "clip": "Treinstel_681_W08_als_de_exprestrein_Shi_ad3269b2.webm",
+     "start": 2,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In Kyushu, the deep blue Sonic expresses link Oita and Beppu with Hakata, in Fukuoka. This one is calling at Beppu, a town famous for its hot springs, on its way to Hakata.",
+   "shots": [
+    {
+     "clip": "Treinstel_883_AO_16_als_de_sneltrein_Son_9b4a3562.webm",
+     "start": 0,
+     "credit": "SkyRail Kyushu Tokyo, CC BY 3.0",
+     "w": 0.6
+    },
+    {
+     "clip": "Treinstel_883_AO_16_als_de_sneltrein_Son_9b4a3562.webm",
+     "start": 12,
+     "credit": "SkyRail Kyushu Tokyo, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Treinstel_681_W08_als_de_exprestrein_Shi_ad3269b2.webm",
+     "start": 3,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The last stop",
+   "say": "From the crowded loop around Tokyo to a minibus on the rails of Shikoku, Japan's railways are far more than the bullet train. Which of these trains would you ride first? Tell me in the comments, and if you enjoyed this journey, subscribe and follow World on Rails for the next one.",
+   "shots": [
+    {
+     "clip": "Treinstel_E235_37_als_een_buitenring_tre_bd1862e8.webm",
+     "start": 20,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Treinstellen_2003_en_2002_naar_Fujisawa__b0433925.webm",
+     "start": 12,
+     "credit": "Wikimedia Commons, CC BY 4.0, author in description",
+     "w": 1
+    },
+    {
+     "clip": "Tokyo_Sakura_tram__Toden_Arakawa_Line__2019_04_05_370.mp4",
+     "start": 0,
+     "credit": "trolleway, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "_____110_______2020_4_27__2__5d1db22e.webm",
+     "start": 120,
+     "credit": "@tamaina, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
+     "start": 18,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  }
+ ],
+ "subscribe": [
+  [
+   3,
+   0
+  ],
+  [
+   42,
+   0
+  ]
+ ]
+}
