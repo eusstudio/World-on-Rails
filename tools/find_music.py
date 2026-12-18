@@ -22,6 +22,16 @@ for words in sys.argv[1:]:
     print(f"\n## {words}")
     info = dict(prop="imageinfo|videoinfo", viprop="size|mediatype|extmetadata|dimensions", iiprop="size|extmetadata",
                 iiextmetadatafilter="LicenseShortName|Artist", format="json", formatversion=2, action="query")
+    if words.startswith("File:"):   # full licence/author details of one file
+        jj = get(dict(action="query", titles=words, prop="imageinfo", iiprop="extmetadata|size|url", format="json", formatversion=2))
+        import re
+        for p in jj.get("query", {}).get("pages", []):
+            ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})
+            print(" | title |", p.get("title"), "| missing" if p.get("missing") else "", ii.get("width"), ii.get("height"))
+            for k in ("Artist", "Credit", "LicenseShortName", "LicenseUrl", "UsageTerms", "ImageDescription", "DateTimeOriginal", "Attribution", "Copyrighted"):
+                v = re.sub(r"<[^>]+>", "", str(m.get(k, {}).get("value", ""))).strip().replace("\n", " ")
+                if v: print(f" | {k} | {v[:400]}")
+        time.sleep(1); continue
     if words.startswith("Category:"):   # files in a Commons category, plus its subcategories by name
         deep = words.endswith("**"); words = words.rstrip("*")
         cats, seen, pages = [words], set(), []
