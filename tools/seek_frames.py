@@ -22,9 +22,9 @@ for n, item in enumerate(sys.argv[2:], 1):
     tiles = []
     for i in range(k):
         t = st + ln * (i + 0.5) / k
-        out = f"/tmp/sf_{i}.jpg"
+        out = f"/tmp/sf_{i}.png"
         r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA, "-ss", f"{t:.2f}", "-i", url, "-frames:v", "1",
-                            "-vf", "scale=480:-2", "-q:v", "3", out], capture_output=True, text=True, timeout=180)
+                            "-vf", "scale=480:-2", out], capture_output=True, text=True, timeout=180)
         if r.returncode != 0 and i < 2: print("ffmpeg:", r.stderr[-600:], flush=True)
         im = Image.open(out).convert("RGB") if r.returncode == 0 and os.path.exists(out) else Image.new("RGB", (480, 270))
         dr = ImageDraw.Draw(im); dr.rectangle((0, 0, 110, 34), fill=(0, 0, 0)); dr.text((6, 3), f"{int(t)}s", font=f, fill=(255, 220, 0))
