@@ -17,7 +17,7 @@
    ],
    [
     24,
-    0
+    1
    ],
    [
     25,
@@ -532,25 +532,24 @@
    "say": "Out in the countryside, many small lines struggle to survive. On the coast east of Tokyo, the Choshi Electric Railway runs just six point four kilometres, through ten stations. It opened in nineteen twenty three, and it has kept going by selling nure senbei, soft rice crackers soaked in soy sauce. The crackers have earned the company about twice as much as its trains.",
    "shots": [
     {
+     "clip": "Kiha_40_2042_als_de_stoptrein_1843D_uit_Miyoshi_richting_Hiroshima_komt_aan_op_station_Yaga_op_spoor_2___4_maart_2021.webm",
+     "start": 30,
+     "credit": "Wikimedia Commons, CC BY 3.0, author in description",
+     "w": 0.6
+    },
+    {
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
      "start": 0,
      "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 0.95,
+     "w": 1,
      "speed": 0.72
     },
     {
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
      "start": 7,
      "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 0.75,
-     "speed": 0.75
-    },
-    {
-     "clip": "Choshi_Electric_Railway___2021_05_23.webm",
-     "start": 13,
-     "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 0.45,
-     "speed": 0.8
+     "w": 0.8,
+     "speed": 0.72
     }
    ]
   },
