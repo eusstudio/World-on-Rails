@@ -15,8 +15,24 @@ for n, item in enumerate(sys.argv[2:], 1):
     p = item.split("|"); name = p[0]
     ii = info(name)
     import time as _t; t0 = _t.time()
-    sys.path.insert(0, "tools"); import fetch_media
-    if LAST[0] != name: fetch_media.get(name, "/tmp/full.bin"); LAST[0] = name
+    if LAST[0] != name:
+        ok = False
+        for att in range(8):
+            try:
+                rq = urllib.request.Request(ii["url"], headers={"User-Agent": UA})
+                with urllib.request.urlopen(rq, timeout=600) as rr, open("/tmp/full.bin", "wb") as fo:
+                    while True:
+                        b = rr.read(1 << 22)
+                        if not b: break
+                        fo.write(b)
+                ok = True; break
+            except Exception as e:
+                wait = 30 * (att + 1)
+                try: wait = max(wait, int(e.headers.get("Retry-After") or 0))
+                except Exception: pass
+                print("retry", name, str(e)[:80], "wait", wait, flush=True); _t.sleep(wait)
+        if not ok: print(f"SKIPPED {name}", flush=True); continue
+        LAST[0] = name; _t.sleep(5)
     url = "/tmp/full.bin"
     print("downloaded in", int(_t.time() - t0), "s", flush=True)
     d = float(ii.get("duration") or 0)
