@@ -1,0 +1,102 @@
+{
+ "tag": "STEAM LEGENDS #3",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Steam to the summit",
+   "say": "This real steam train puffs all the way up the highest mountain in northern Germany.",
+   "cap": "This real steam train puffs all the way up the highest mountain in northern Germany.",
+   "kind": "clip",
+   "clip": "Hsb_brocken_pfingsten_2023.mp4",
+   "start": 13,
+   "credit": "Gestumblindi, CC BY-SA 4.0",
+   "cx": 0.62
+  },
+  {
+   "head": "Since 1898",
+   "say": "It is the Brocken Railway, in the Harz mountains. Its first section opened in eighteen ninety eight.",
+   "cap": "It is the Brocken Railway, in the Harz mountains. Its first section opened in 1898.",
+   "kind": "clip",
+   "clip": "Brockenbahn_2013_08_01.mp4",
+   "start": 199,
+   "credit": "Holger Motzkau, CC BY-SA 3.0",
+   "cx": 0.38
+  },
+  {
+   "img": "br_goetheweg.jpg",
+   "credit": "simon tunstall, CC BY 3.0",
+   "head": "Steam only",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.52,
+     1.2
+    ]
+   ],
+   "say": "Every regular train on this line is pulled by steam, up to a station at eleven hundred and twenty five metres.",
+   "cap": "Every regular train on this line is pulled by steam, up to a station at 1,125 metres."
+  },
+  {
+   "head": "A spiral to the top",
+   "say": "Near the top, the track winds around the summit in a spiral of one and a half turns.",
+   "cap": "Near the top, the track winds around the summit in a spiral of one and a half turns.",
+   "kind": "clip",
+   "clip": "Brockenbahn_2013_08_01.mp4",
+   "start": 628,
+   "credit": "Holger Motzkau, CC BY-SA 3.0",
+   "cx": 0.62
+  },
+  {
+   "head": "Closed in 1961",
+   "say": "In the Cold War the Brocken became a military zone. From nineteen sixty one, no passengers could ride to the top.",
+   "cap": "In the Cold War the Brocken became a military zone. From 1961, no passengers could ride to the top.",
+   "kind": "clip",
+   "clip": "Brockenbahn_2013_08_01.mp4",
+   "start": 396,
+   "credit": "Holger Motzkau, CC BY-SA 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Back in 1991",
+   "say": "Then in September nineteen ninety one, after the Wall came down, steam trains carried the public back to the summit.",
+   "cap": "Then in September 1991, after the Wall came down, steam trains carried the public back to the summit.",
+   "kind": "clip",
+   "clip": "Hsb_brocken_pfingsten_2023.mp4",
+   "start": 20,
+   "credit": "Gestumblindi, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "head": "140 km of narrow gauge",
+   "say": "Today it is part of the Harz narrow gauge network, about one hundred and forty kilometres long, the longest in Germany.",
+   "cap": "Today it is part of the Harz narrow gauge network, about 140 km long, the longest in Germany.",
+   "kind": "clip",
+   "clip": "Brockenbahn_2013_08_01.mp4",
+   "start": 606,
+   "credit": "Holger Motzkau, CC BY-SA 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride this steam giant? Subscribe and follow, and let's keep exploring the world's most magical railways together.",
+   "cap": "Would you ride this steam giant? Subscribe and follow, and let's keep exploring the world's most magical railways together.",
+   "kind": "clip",
+   "clip": "Selketalbahn_Abfahrt_V.mp4",
+   "start": 4,
+   "credit": "TeWeBs, CC BY-SA 4.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {
+  "brocken": "b ɹ ˈ ɑ k ə n",
+  "harz": "h ˈ ɑ ɹ t s"
+ }
+}

@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Gornergratbahn vor Bergstation.webm|0|41
+clip|Gornergrat-matterhorn-2010-05.ogv|0|49
+photo|GGB Bhe 4-8 Rotenboden - Gornergrat.jpg|gg_rotenboden.jpg
+photo|GGB 3051 Gornergrat Bahnhof 2 2021-08-21.jpg|gg_summit.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Clair de lune (Claude Debussy) Suite bergamasque.ogg|0

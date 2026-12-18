@@ -1,0 +1,30 @@
+{
+ "flag": "DE",
+ "title": "Germany's Steam Summit",
+ "headline": "1,125 M",
+ "claims": [
+  "Steam Trains Only!",
+  "Closed in the Cold War!"
+ ],
+ "question": "Why Was {This Summit} Off Limits?",
+ "source": {
+  "clip": "Hsb brocken pfingsten 2023.webm",
+  "t": 17
+ },
+ "crop": [
+  0.7,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.6,
+   0.62
+  ]
+ ]
+}

@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Hsb brocken pfingsten 2023.webm|0|37
+clip|Brockenbahn 2013-08-01.webm|0|660
+clip|Selketalbahn Abfahrt V.webm|0|40
+photo|99 236 storming the Brocken at Goetheweg. - panoramio.jpg|br_goetheweg.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Schubert's Impromptu no. 3 in G-flat major, D.899 - Chiara Bertoglio.ogg|0
