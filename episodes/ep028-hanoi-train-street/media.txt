@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Train street 20220807 120538.webm|0|73
+clip|Train street 20220807 100622.webm|0|71
+photo|Hanoi train street - NKS.jpg|hanoi_flags.jpg
+photo|Train Street, Hanoi (49321859652).jpg|hanoi_tracks.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Field-NocturneB-flatmajorH37-Stephan.ogg|0

@@ -4,7 +4,7 @@ a red and a yellow brush claim; a red arrow at the train; a torn-paper box with 
 (part in red) and a big red question mark.
 
 EP/opener.json:
-  {"flag": "JP",                                   # JP CH US GB-SCT GB DE CN IN FR TH NO HK BR (or omit)
+  {"flag": "JP",                                   # JP CH US GB-SCT GB DE CN IN FR TH NO HK BR VN RU (or omit)
    "title": "Japan's Bullet Train",
    "headline": "60 YEARS",
    "claims": ["0 Crash Deaths!", "Billions of Riders!"],        # red brush (white text), yellow brush (black text)
@@ -153,6 +153,12 @@ def flag(code, w=170, h=114):
         d.rectangle([0, 0, w, h], fill=(0, 156, 59))
         d.polygon([(w * 0.08, h / 2), (w / 2, h * 0.1), (w * 0.92, h / 2), (w / 2, h * 0.9)], fill=(255, 223, 0))
         r = h * 0.25; d.ellipse([w / 2 - r, h / 2 - r, w / 2 + r, h / 2 + r], fill=(0, 39, 118))
+    elif code == "VN":
+        d.rectangle([0, 0, w, h], fill=(218, 37, 29)); r = h * 0.3
+        pts = [(w / 2 + (r if k % 2 == 0 else r * 0.382) * math.sin(k * math.pi / 5), h / 2 - (r if k % 2 == 0 else r * 0.382) * math.cos(k * math.pi / 5)) for k in range(10)]
+        d.polygon(pts, fill=(255, 205, 0))
+    elif code == "RU":
+        for i, c in enumerate([WHITE, (0, 57, 166), (213, 43, 30)]): d.rectangle([0, i * h / 3, w, (i + 1) * h / 3], fill=c)
     else:
         return None
     f = f.convert("RGBA")
