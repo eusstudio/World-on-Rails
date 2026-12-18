@@ -6,13 +6,13 @@
  "scenes": [
   {
    "head": "The most famous steam engine?",
-   "say": "This could be the most famous steam locomotive in the world, and more than a hundred years on, it is still running.",
-   "cap": "This could be the most famous steam locomotive in the world, and more than 100 years on, it is still running.",
+   "say": "This could be the most famous steam locomotive in the world, and after a hundred years, it still runs.",
+   "cap": "This could be the most famous steam locomotive in the world, and after 100 years, it still runs.",
    "kind": "clip",
    "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
-   "start": 14,
+   "start": 17,
    "credit": "Colin Prosser, CC BY 3.0",
-   "cx": 0.55
+   "cx": 0.6
   },
   {
    "head": "Built in 1923",
@@ -32,7 +32,7 @@
    "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
    "start": 1385,
    "credit": "Colin Prosser, CC BY 3.0",
-   "cx": 0.6
+   "cx": 0.45
   },
   {
    "head": "100 mph",
@@ -52,7 +52,7 @@
    "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
    "start": 196,
    "credit": "Colin Prosser, CC BY 3.0",
-   "cx": 0.55
+   "cx": 0.35
   },
   {
    "head": "Saved for the nation",
@@ -70,9 +70,9 @@
    "cap": "After a long restoration it returned in 2016, and in 2023 it turned 100.",
    "kind": "clip",
    "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
-   "start": 1288,
+   "start": 1280,
    "credit": "Colin Prosser, CC BY 3.0",
-   "cx": 0.55
+   "cx": 0.85
   },
   {
    "head": "Would you ride behind it?",
