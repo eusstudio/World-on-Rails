@@ -27,7 +27,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch -q origin research && git worktree add -q /tmp/rv origin/research && mkdir -p /tmp/rv/review
           IFS=';' read -ra S <<< "$WORDS"
-          pip install -q pillow
+          pip install -q pillow numpy
           python3 tools/seek_frames.py "/tmp/rv/review/frames_${GITHUB_RUN_ID}" "${S[@]}"
           cd /tmp/rv && git add review && git commit -q -m "Contact sheets ${GITHUB_RUN_ID} [skip ci]"
           for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
