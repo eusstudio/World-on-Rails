@@ -1,0 +1,30 @@
+{
+ "flag": "CH",
+ "title": "The Matterhorn Train",
+ "headline": "3,089 M",
+ "claims": [
+  "Europe's Highest Open-Air Line!",
+  "Electric Since 1898!"
+ ],
+ "question": "How Does It Climb {So High}?",
+ "source": {
+  "clip": "Gornergratbahn vor Bergstation.webm",
+  "t": 23
+ },
+ "crop": [
+  0.45,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.55,
+   0.66
+  ]
+ ]
+}

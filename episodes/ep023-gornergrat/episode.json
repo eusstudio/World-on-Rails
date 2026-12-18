@@ -1,0 +1,91 @@
+{
+ "tag": "MOUNTAIN RAILWAYS #6",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Face to face with the Matterhorn",
+   "say": "This little orange train climbs straight towards the Matterhorn, one of the most famous mountains on Earth.",
+   "cap": "This little orange train climbs straight towards the Matterhorn, one of the most famous mountains on Earth.",
+   "kind": "clip",
+   "clip": "Gornergratbahn_vor_Bergstation.mp4",
+   "start": 16,
+   "credit": "Gestumblindi, CC BY-SA 4.0",
+   "cx": 0.3
+  },
+  {
+   "img": "gg_rotenboden.jpg",
+   "credit": "Kabelleger / David Gubler, CC BY-SA 3.0",
+   "head": "Since 1898",
+   "kind": "photo",
+   "kb": [[0.62, 0.55, 1.0], [0.72, 0.6, 1.2]],
+   "say": "It is the Gornergrat Railway, high above Zermatt in Switzerland. It opened in eighteen ninety eight.",
+   "cap": "It is the Gornergrat Railway, high above Zermatt in Switzerland. It opened in 1898."
+  },
+  {
+   "head": "Switzerland's first",
+   "say": "It was the first electric rack railway built in Switzerland. A toothed rack between the rails helps it climb.",
+   "cap": "It was the first electric rack railway built in Switzerland. A toothed rack between the rails helps it climb.",
+   "kind": "clip",
+   "clip": "Gornergratbahn_vor_Bergstation.mp4",
+   "start": 21,
+   "credit": "Gestumblindi, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Two wires overhead",
+   "say": "Look up: two overhead wires carry three phase power. Only four railways in the world use this system.",
+   "cap": "Look up: two overhead wires carry three-phase power. Only four railways in the world use this system.",
+   "kind": "clip",
+   "clip": "Gornergratbahn_vor_Bergstation.mp4",
+   "start": 26,
+   "credit": "Gestumblindi, CC BY-SA 4.0",
+   "cx": 0.62
+  },
+  {
+   "head": "28 minutes up",
+   "say": "The ride from Zermatt covers more than nine kilometres and takes about twenty eight minutes.",
+   "cap": "The ride from Zermatt covers more than 9 km and takes about 28 minutes.",
+   "kind": "clip",
+   "clip": "Gornergrat_matterhorn_2010_05.mp4",
+   "start": 2,
+   "credit": "Myriam Thyes, CC BY-SA 3.0",
+   "cx": 0.48
+  },
+  {
+   "img": "gg_summit.jpg",
+   "credit": "Herbert Ortner, CC BY 4.0",
+   "head": "3,089 metres",
+   "kind": "photo",
+   "kb": [[0.5, 0.55, 1.0], [0.5, 0.62, 1.15]],
+   "say": "Its top station sits at three thousand and eighty nine metres. No railway in Europe climbs higher in the open air.",
+   "cap": "Its top station sits at 3,089 metres. No railway in Europe climbs higher in the open air."
+  },
+  {
+   "head": "29 giants",
+   "say": "Up there, you are surrounded by twenty nine peaks over four thousand metres high.",
+   "cap": "Up there, you are surrounded by 29 peaks over 4,000 metres high.",
+   "kind": "clip",
+   "clip": "Gornergrat_matterhorn_2010_05.mp4",
+   "start": 24,
+   "credit": "Myriam Thyes, CC BY-SA 3.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you take this ride? Subscribe and follow, and let's chase the world's greatest mountain views together, one train at a time.",
+   "cap": "Would you take this ride? Subscribe and follow, and let's chase the world's greatest mountain views together, one train at a time.",
+   "kind": "clip",
+   "clip": "Gornergratbahn_vor_Bergstation.mp4",
+   "start": 31,
+   "credit": "Gestumblindi, CC BY-SA 4.0",
+   "cx": 0.72
+  }
+ ],
+ "lexicon": {
+  "gornergrat": "ɡ ˈ ɔ ɹ n ə ɹ ɡ ɹ ɑ t",
+  "zermatt": "z ˈ ɜ ɹ m æ t",
+  "matterhorn": "m ˈ æ t ə ɹ h ɔ ɹ n"
+ }
+}
