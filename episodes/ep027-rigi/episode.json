@@ -1,0 +1,131 @@
+{
+ "tag": "MOUNTAIN RAILWAYS #9",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Europe's first",
+   "say": "This train rides up a Swiss mountain on Europe's very first mountain railway.",
+   "cap": "This train rides up a Swiss mountain on Europe's very first mountain railway.",
+   "kind": "clip",
+   "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
+   "start": 0,
+   "credit": "Ddayzzz, CC BY-SA 4.0",
+   "cx": 0.9,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
+  },
+  {
+   "img": "rigi_ree.jpg",
+   "credit": "Juliët van Ree, CC BY-SA 4.0",
+   "head": "Opened in 1871",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.15
+    ]
+   ],
+   "say": "This is the Rigi, in central Switzerland. Its first cog line, from Vitznau, opened on the twenty first of May, eighteen seventy one.",
+   "cap": "This is the Rigi, in central Switzerland. Its first cog line, from Vitznau, opened on 21 May 1871."
+  },
+  {
+   "head": "A birthday gift",
+   "say": "It opened on the birthday of its engineer, Niklaus Riggenbach, who invented its toothed rack.",
+   "cap": "It opened on the birthday of its engineer, Niklaus Riggenbach, who invented its toothed rack.",
+   "kind": "clip",
+   "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
+   "start": 26,
+   "credit": "Ddayzzz, CC BY-SA 4.0",
+   "cx": 0.95,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
+  },
+  {
+   "head": "Up to 25%",
+   "say": "Gripping that rack, the trains climb slopes as steep as twenty five percent.",
+   "cap": "Gripping that rack, the trains climb slopes as steep as 25%.",
+   "kind": "clip",
+   "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
+   "start": 32,
+   "credit": "Ddayzzz, CC BY-SA 4.0",
+   "cx": 0.95,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
+  },
+  {
+   "img": "rigi_kulm.jpg",
+   "credit": "Anidaat, CC BY-SA 4.0",
+   "head": "Rigi Kulm",
+   "kind": "photo",
+   "kb": [
+    [
+     0.35,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.15
+    ]
+   ],
+   "say": "At the top, Rigi Kulm station sits at one thousand seven hundred and fifty two metres.",
+   "cap": "At the top, Rigi Kulm station sits at 1,752 metres."
+  },
+  {
+   "img": "rigi_arth.jpg",
+   "credit": "Bybbisch94, CC BY 4.0",
+   "head": "A second line",
+   "kind": "photo",
+   "kb": [
+    [
+     0.3,
+     0.6,
+     1.0
+    ],
+    [
+     0.22,
+     0.68,
+     1.2
+    ]
+   ],
+   "say": "A second line, from Arth on the other side of the mountain, opened in eighteen seventy five.",
+   "cap": "A second line, from Arth on the other side of the mountain, opened in 1875."
+  },
+  {
+   "head": "Two lines, one railway",
+   "say": "The Vitznau line went electric in nineteen thirty seven, and in nineteen ninety two both lines joined as Rigi Railways.",
+   "cap": "The Vitznau line went electric in 1937, and in 1992 both lines joined as Rigi Railways.",
+   "kind": "clip",
+   "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
+   "start": 17,
+   "credit": "Ddayzzz, CC BY-SA 4.0",
+   "cx": 0.75,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
+  },
+  {
+   "head": "Ride with us",
+   "say": "Fancy a seat by the window? Subscribe and follow, and we'll keep riding the world's most beautiful railways with you.",
+   "cap": "Fancy a seat by the window? Subscribe and follow, and we'll keep riding the world's most beautiful railways with you.",
+   "kind": "clip",
+   "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
+   "start": 44,
+   "credit": "Ddayzzz, CC BY-SA 4.0",
+   "cx": 0.5,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
+  }
+ ],
+ "lexicon": {
+  "rigi": "ɹ ˈ i ɡ i",
+  "vitznau": "v ˈ ɪ t s n W",
+  "kulm": "k ˈ ʊ l m",
+  "arth": "ˈ ɑ ɹ t",
+  "niklaus": "n ˈ ɪ k l W s",
+  "riggenbach": "ɹ ˈ ɪ ɡ ə n b ɑ k"
+ }
+}

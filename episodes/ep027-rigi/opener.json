@@ -1,0 +1,30 @@
+{
+ "flag": "CH",
+ "title": "Europe's First Mountain Train",
+ "headline": "SINCE 1871",
+ "claims": [
+  "Europe's First Mountain Railway!",
+  "Climbs 25% Slopes!"
+ ],
+ "question": "How Does It Climb {a 25% Slope}?",
+ "source": {
+  "clip": "View from a Rigi Railways cogwheel train between Rigi Kulm and Rigi Staffel, 2026.webm",
+  "t": 33
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.88,
+   0.66
+  ]
+ ]
+}

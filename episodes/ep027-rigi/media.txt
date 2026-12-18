@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|View from a Rigi Railways cogwheel train between Rigi Kulm and Rigi Staffel, 2026.webm|0|52
+photo|Rigi-Bahnen parallel towards Kulm.jpg|rigi_kulm.jpg
+photo|Rigi Cogwheel Train by Juliet van Ree.jpg|rigi_ree.jpg
+photo|20240906.Arth-Rigi-Bahn.-033.jpg|rigi_arth.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|7 - La fille aux cheveux de lin - Park Sisters.ogg|0
