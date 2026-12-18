@@ -8,7 +8,7 @@ clip|Bergensbanen NRK (part 1).webm|3360|35
 clip|Bergensbanen NRK (part 1).webm|4095|20
 clip|Bergensbanen NRK (part 1).webm|4555|145
 clip|Bergensbanen NRK (part 1).webm|5895|55
-clip|Bergensbanen NRK (part 1).webm|6225|112
+clip|Bergensbanen NRK (part 1).webm|6225|105
 clip|Bergensbanen NRK (part 1).webm|6612|92
 clip|Bergensbanen NRK (part 1).webm|6738|88
 clip|Bergensbanen NRK (part 1).webm|7100|30
