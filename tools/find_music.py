@@ -20,9 +20,26 @@ for words in sys.argv[1:]:
     info = dict(prop="imageinfo|videoinfo", viprop="size|mediatype|extmetadata|dimensions", iiprop="size|extmetadata",
                 iiextmetadatafilter="LicenseShortName|Artist", format="json", formatversion=2, action="query")
     if words.startswith("Category:"):   # files in a Commons category, plus its subcategories by name
-        sub = get(dict(action="query", list="categorymembers", cmtitle=words, cmtype="subcat", cmlimit=50, format="json"))
-        for c in sub.get("query", {}).get("categorymembers", []): print("   subcat |", c["title"])
-        j = get(dict(info, generator="categorymembers", gcmtitle=words, gcmtype="file", gcmlimit=50))
+        deep = words.endswith("**"); words = words.rstrip("*")
+        cats, seen, pages = [words], set(), []
+        while cats and len(seen) < 40:
+            c0 = cats.pop(0)
+            if c0 in seen: continue
+            seen.add(c0)
+            sub = get(dict(action="query", list="categorymembers", cmtitle=c0, cmtype="subcat", cmlimit=100, format="json"))
+            for c in sub.get("query", {}).get("categorymembers", []):
+                print("   subcat |", c0, ">", c["title"])
+                if deep and len(seen) < 40: cats.append(c["title"])
+            cont = {}
+            for _ in range(20):
+                jj = get(dict(info, generator="categorymembers", gcmtitle=c0, gcmtype="file", gcmlimit=50, **cont))
+                for p in jj.get("query", {}).get("pages", []):
+                    ii = (p.get("videoinfo") or p.get("imageinfo") or [{}])[0]
+                    if KIND != "video" or float(ii.get("duration") or 0) > 0: pages.append(p)
+                if "continue" not in jj: break
+                cont = {"gcmcontinue": jj["continue"]["gcmcontinue"]}
+                time.sleep(0.5)
+        j = {"query": {"pages": pages}}
     else:
         j = get(dict(info, generator="search", gsrsearch=words + " filetype:" + KIND, gsrnamespace=6, gsrlimit=25))
     for p in sorted(j.get("query", {}).get("pages", []), key=lambda p: p.get("index", 0)):
