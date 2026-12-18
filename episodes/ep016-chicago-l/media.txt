@@ -1,0 +1,7 @@
+# Real footage fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+clip|Rush hour rapid transit in Chicago.webm|0|77
+clip|Chicago Hochbahn Green Line City Metro CTA, S-Bahn Metra Mount Prospect und Güterzug BNSF EMD F40PH.webm|0|21
+clip|Leaving Chicago Downtown Train Cab-ride (USA) 4K-HD.webm|0|120
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 18 in E major, Op. 62 No. 2 (Luke Faulkner).flac|0

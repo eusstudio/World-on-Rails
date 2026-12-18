@@ -1,0 +1,30 @@
+{
+ "flag": "US",
+ "title": "Chicago's Sky Trains",
+ "headline": "SINCE 1892",
+ "claims": [
+  "Trains Above the Streets!",
+  "Some Lines Never Stop!"
+ ],
+ "question": "Why Does Chicago Run {Trains in the Sky}?",
+ "source": {
+  "clip": "Rush hour rapid transit in Chicago.webm",
+  "t": 44
+ },
+ "crop": [
+  0.55,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.58,
+   0.6
+  ]
+ ]
+}
