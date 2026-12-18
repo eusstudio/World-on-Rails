@@ -7,17 +7,18 @@ on:
       kind: {description: "audio = music, video = footage clips, frames = contact sheet of the clips named in words (saved on the research branch)", required: false, default: audio}
 permissions:
   contents: write
+  actions: read
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - env: { WORDS: "${{ inputs.words }}", KIND: "${{ inputs.kind || 'audio' }}" }
         run: |
           IFS=';' read -ra S <<< "$WORDS"
           python3 tools/find_music.py "${S[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
-        if: inputs.kind != 'frames'
+        if: inputs.kind != 'frames' && inputs.kind != 'review'
       - name: Contact sheet of each clip (frames mode)
         if: inputs.kind == 'frames'
         env: { WORDS: "${{ inputs.words }}" }
@@ -26,15 +27,26 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch -q origin research && git worktree add -q /tmp/rv origin/research && mkdir -p /tmp/rv/review
-          IFS=';' read -ra S <<< "$WORDS"; n=0
-          # Each item: Commons file name, optionally "|start|length" (seconds) for a window. 24 frames, second stamped on each.
-          for item in "${S[@]}"; do
-            n=$((n+1)); name="${item%%|*}"; ss=0; len=""
-            if [[ "$item" == *"|"* ]]; then rest="${item#*|}"; ss="${rest%%|*}"; len="${rest#*|}"; fi
-            python3 -c "import sys; sys.path.insert(0,'tools'); import fetch_media as F; F.get(sys.argv[1], '/tmp/clip.bin')" "$name"
-            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/clip.bin); echo "frames_${GITHUB_RUN_ID}_$n: $name: ${d}s $(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 /tmp/clip.bin)"
-            [ -z "$len" ] && len=$(python3 -c "print(max(1.0, $d - $ss))")
-            ffmpeg -v error -y -ss "$ss" -t "$len" -i /tmp/clip.bin -vf "fps=24/$len,scale=480:-2,drawtext=fontfile=fonts/Inter-Bold.otf:text='%{eif\\:t+$ss\\:d}s':x=8:y=8:fontsize=28:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 3 "/tmp/rv/review/frames_${GITHUB_RUN_ID}_$n.jpg"
-          done
+          IFS=';' read -ra S <<< "$WORDS"
+          pip install -q pillow numpy
+          if [ "${S[0]}" = "PHOTOS" ]; then python3 tools/photo_sheet.py "/tmp/rv/review/frames_${GITHUB_RUN_ID}_1.jpg" "${S[@]:1}"
+          else python3 tools/seek_frames.py "/tmp/rv/review/frames_${GITHUB_RUN_ID}" "${S[@]}"; fi
           cd /tmp/rv && git add review && git commit -q -m "Contact sheets ${GITHUB_RUN_ID} [skip ci]"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
+      - name: Review a dry run's preview (review mode; words = run id)
+        if: inputs.kind == 'review'
+        uses: actions/download-artifact@v4
+        with: { pattern: '*-preview', path: pv, run-id: '${{ inputs.words }}', github-token: '${{ github.token }}', merge-multiple: true }
+      - name: Frame sheets and picture/sound stats (review mode)
+        if: inputs.kind == 'review'
+        env: { RID: "${{ inputs.words }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q pillow numpy
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin research && git worktree add -q /tmp/rv origin/research && mkdir -p /tmp/rv/review
+          python3 tools/review_preview.py pv/preview_720p.mp4 "/tmp/rv/review/dry_${RID}" | tee -a "$GITHUB_STEP_SUMMARY"
+          ffmpeg -nostats -i pv/sound.mp3 -af ebur128 -f null - 2>&1 | tail -12
+          cd /tmp/rv && git add review && git commit -q -m "Dry-run review ${RID} [skip ci]"
           for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
