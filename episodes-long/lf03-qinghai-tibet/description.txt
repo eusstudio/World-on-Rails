@@ -10,7 +10,7 @@ Qinghai–Tibet railway (Wikipedia): https://en.wikipedia.org/wiki/Qinghai%E2%80
 Hoh Xil (Wikipedia): https://en.wikipedia.org/wiki/Hoh_Xil
 Tibetan antelope (Wikipedia): https://en.wikipedia.org/wiki/Tibetan_antelope
 
-Footage and photo credits (Wikimedia Commons; full list of file names: https://github.com/eusnaur/world-on-rails/blob/main/episodes-long/lf03-qinghai-tibet/credits.md)
+Footage and photo credits (Wikimedia Commons; full list of file names: https://github.com/eusstudio/World-on-Rails/blob/main/episodes-long/lf03-qinghai-tibet/credits.md)
 - Liuxingy, CC BY-SA 4.0: 13 video clips, 10 photos
 - EY-猫.exe, CC BY 4.0: 1 photo
 - Thomas Kraus, public domain: 1 photo
