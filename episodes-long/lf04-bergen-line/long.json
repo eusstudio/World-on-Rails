@@ -363,7 +363,7 @@
     },
     {
      "clip": "Bergensbanen_NRK__part_2__705.mp4",
-     "start": 260,
+     "start": 319,
      "credit": "NRK, CC BY-SA 3.0",
      "w": 1,
      "speed": 1.1,
@@ -376,7 +376,7 @@
    "shots": [
     {
      "clip": "Bergensbanen_NRK__part_1__6738.mp4",
-     "start": 57,
+     "start": 7,
      "credit": "NRK, CC BY-SA 3.0",
      "w": 1,
      "speed": 1.1,
@@ -388,14 +388,6 @@
      "credit": "NRK, CC BY-SA 3.0",
      "w": 1,
      "speed": 1.0,
-     "crop_zoom": 1.12
-    },
-    {
-     "clip": "Bergensbanen_NRK__part_1__6738.mp4",
-     "start": 7,
-     "credit": "NRK, CC BY-SA 3.0",
-     "w": 1,
-     "speed": 1.1,
      "crop_zoom": 1.12
     }
    ]

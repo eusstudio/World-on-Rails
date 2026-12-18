@@ -15,7 +15,7 @@ Hardangervidda (Wikipedia): https://en.wikipedia.org/wiki/Hardangervidda
 Slow television (Wikipedia): https://en.wikipedia.org/wiki/Slow_television
 
 Footage and photo credits (Wikimedia Commons; full list of file names: https://github.com/eusstudio/World-on-Rails/blob/main/episodes-long/lf04-bergen-line/credits.md)
-- NRK, CC BY-SA 3.0 Norway: footage from "Bergensbanen minutt for minutt" (2009), 74 clips
+- NRK, CC BY-SA 3.0 Norway: footage from "Bergensbanen minutt for minutt" (2009), 73 clips
 - Dennis Tang, CC BY-SA 2.0: 1 photo
 - Borthen / University of Bergen Library, Attribution: 1 photo
 - Andreas Bloch / National Archives of Norway, no known restrictions: 1 photo
