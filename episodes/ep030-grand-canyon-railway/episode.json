@@ -1,0 +1,109 @@
+{
+ "tag": "EPIC JOURNEYS #3",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Steam to the canyon",
+   "say": "This steam train still puffs all the way to the edge of the Grand Canyon.",
+   "cap": "This steam train still puffs all the way to the edge of the Grand Canyon.",
+   "kind": "clip",
+   "clip": "Steam_Locomotive_Leaving_Depot_10_01_2022.mp4",
+   "start": 0,
+   "credit": "Grand Canyon National Park, CC BY 2.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Since 1901",
+   "say": "The Grand Canyon Railway carried its first passengers to the canyon on September the seventeenth, nineteen oh one.",
+   "cap": "The Grand Canyon Railway carried its first passengers to the canyon on September 17, 1901.",
+   "kind": "clip",
+   "clip": "Steam_Locomotives__GCR_4960_and_Santa_Fe_3751_May_16__2012__7216564286_.mp4",
+   "start": 2,
+   "credit": "Grand Canyon NPS, public domain",
+   "cx": 0.48
+  },
+  {
+   "img": "gc_plateau.jpg",
+   "credit": "Drew Jacksich, CC BY 2.0",
+   "head": "64 miles",
+   "kind": "photo",
+   "kb": [
+    [
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     0.62,
+     0.5,
+     1.12
+    ]
+   ],
+   "say": "It runs sixty four miles from the town of Williams, Arizona, across the high Kaibab Plateau.",
+   "cap": "It runs 64 miles (103 km) from the town of Williams, Arizona, across the high Kaibab Plateau."
+  },
+  {
+   "head": "Built in 1923",
+   "say": "Its star is engine forty nine sixty, a Mikado steam locomotive built in nineteen twenty three.",
+   "cap": "Its star is engine 4960, a Mikado steam locomotive built in 1923.",
+   "kind": "clip",
+   "clip": "Steam_Locomotive_Leaving_Depot_10_01_2022.mp4",
+   "start": 9,
+   "credit": "Grand Canyon National Park, CC BY 2.0",
+   "cx": 0.4
+  },
+  {
+   "head": "The French Fry Express",
+   "say": "Today it burns recycled vegetable oil from local restaurants, so people call it the French Fry Express.",
+   "cap": "Today it burns recycled vegetable oil from local restaurants, so people call it the French Fry Express.",
+   "kind": "clip",
+   "clip": "Steam_Locomotives__GCR_4960_and_Santa_Fe_3751_May_16__2012__7216564286_.mp4",
+   "start": 21,
+   "credit": "Grand Canyon NPS, public domain",
+   "cx": 0.4
+  },
+  {
+   "img": "gc_depot.jpg",
+   "credit": "Rob Bixby, CC BY 2.0",
+   "head": "A log station",
+   "kind": "photo",
+   "kb": [
+    [
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.45,
+     0.45,
+     1.12
+    ]
+   ],
+   "say": "At the end of the line stands a log station from nineteen ten, just steps from the canyon rim.",
+   "cap": "At the end of the line stands a log station from 1910, just steps from the canyon rim."
+  },
+  {
+   "head": "Back from the dead",
+   "say": "Passenger trains stopped in nineteen sixty eight, but the railway came back to life in nineteen eighty nine.",
+   "cap": "Passenger trains stopped in 1968, but the railway came back to life in 1989.",
+   "kind": "clip",
+   "clip": "Steam_Locomotive_Leaving_Depot_10_01_2022.mp4",
+   "start": 18,
+   "credit": "Grand Canyon National Park, CC BY 2.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you take the steam train to the canyon? Subscribe and follow, and keep chasing amazing railway journeys with us.",
+   "cap": "Would you take the steam train to the canyon? Subscribe and follow, and keep chasing amazing railway journeys with us.",
+   "kind": "clip",
+   "clip": "Steam_Locomotives__GCR_4960_and_Santa_Fe_3751_May_16__2012__7216564286_.mp4",
+   "start": 44,
+   "credit": "Grand Canyon NPS, public domain",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {}
+}

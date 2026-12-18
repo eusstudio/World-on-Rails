@@ -16,7 +16,7 @@
   },
   {
    "head": "Inches away",
-   "say": "This is Hanoi's Train Street. The trains pass within inches of front doors, cafés and shops.",
+   "say": "This is Hanoi's Train Street. The trains pass within inches of front doors, cafes and shops.",
    "cap": "This is Hanoi's Train Street. The trains pass within inches of front doors, cafés and shops.",
    "kind": "clip",
    "clip": "Train_street_20220807_120538.mp4",
@@ -36,8 +36,8 @@
   },
   {
    "head": "Railway families",
-   "say": "Railway workers' families have lived in these houses since nineteen fifty six.",
-   "cap": "Railway workers' families have lived in these houses since 1956.",
+   "say": "The families of railway workers have lived in these houses since nineteen fifty six.",
+   "cap": "The families of railway workers have lived in these houses since 1956.",
    "kind": "clip",
    "clip": "Train_street_20220807_100622.mp4",
    "start": 1,
@@ -46,7 +46,7 @@
   },
   {
    "head": "Stools to the wall",
-   "say": "When a train comes, the cafés pull their stools back against the walls, and everyone steps aside.",
+   "say": "When a train comes, the cafes pull their stools back against the walls, and everyone steps aside.",
    "cap": "When a train comes, the cafés pull their stools back against the walls, and everyone steps aside.",
    "kind": "clip",
    "clip": "Train_street_20220807_120538.mp4",
