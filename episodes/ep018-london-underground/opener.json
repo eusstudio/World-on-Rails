@@ -1,0 +1,30 @@
+{
+ "flag": "GB",
+ "title": "London's Underground",
+ "headline": "SINCE 1863",
+ "claims": [
+  "World's First Metro!",
+  "1.2 Billion Trips a Year!"
+ ],
+ "question": "How Did London Put {Trains Underground}?",
+ "source": {
+  "clip": "1992 stock units 91045, 92045 et al departing from Bank station towards St Paul's, Jan 2022.webm",
+  "t": 3
+ },
+ "crop": [
+  0.35,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.4,
+   0.62
+  ]
+ ]
+}

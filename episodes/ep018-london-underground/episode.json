@@ -1,0 +1,119 @@
+{
+ "tag": "CITY RAILWAYS #3",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Under London",
+   "say": "Every day, these trains race through tunnels deep beneath the streets of London.",
+   "cap": "Every day, these trains race through tunnels deep beneath the streets of London.",
+   "kind": "clip",
+   "clip": "1992_stock_units_91045__92045_et_al_departing_from_Bank_station_towards_St_Paul_s__Jan_2022.mp4",
+   "start": 0,
+   "credit": "TheFrog001, CC0",
+   "cx": 0.35
+  },
+  {
+   "head": "The first metro",
+   "say": "This is the London Underground, the oldest underground railway in the world.",
+   "cap": "This is the London Underground, the oldest underground railway in the world.",
+   "kind": "clip",
+   "clip": "District_line_trains_at_St_James_Park.mp4",
+   "start": 1,
+   "credit": "Tom Morris, CC BY-SA 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Cut and cover",
+   "say": "Its first line was dug as a deep trench under the road, then roofed over again.",
+   "cap": "Its first line was dug as a deep trench under the road, then roofed over again.",
+   "kind": "photo",
+   "img": "lu_construct.jpg",
+   "credit": "Percy William Justyne, public domain",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.45,
+     0.55,
+     1.2
+    ]
+   ]
+  },
+  {
+   "head": "Opened 1863",
+   "say": "It opened on the tenth of January, eighteen sixty three, with steam engines pulling gas lit wooden carriages.",
+   "cap": "It opened on 10 January 1863, with steam engines pulling gas-lit wooden carriages.",
+   "kind": "photo",
+   "img": "lu_bakerst.jpg",
+   "credit": "amandabhslater, CC BY-SA 2.0",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "head": "38,000 riders",
+   "say": "On that very first day, thirty eight thousand passengers came to try it.",
+   "cap": "On that very first day, 38,000 passengers came to try it.",
+   "kind": "clip",
+   "clip": "District_line_trains_at_St_James_Park.mp4",
+   "start": 6.5,
+   "credit": "Tom Morris, CC BY-SA 3.0",
+   "cx": 0.85
+  },
+  {
+   "head": "Why 'the Tube'?",
+   "say": "Later lines ran in deep round tunnels. That is why Londoners call it the Tube.",
+   "cap": "Later lines ran in deep round tunnels. That is why Londoners call it the Tube.",
+   "kind": "clip",
+   "clip": "1992_stock_units_91045__92045_et_al_departing_from_Bank_station_towards_St_Paul_s__Jan_2022.mp4",
+   "start": 6,
+   "credit": "TheFrog001, CC0",
+   "cx": 0.4
+  },
+  {
+   "head": "272 stations",
+   "say": "Today it has eleven lines and two hundred and seventy two stations.",
+   "cap": "Today it has 11 lines and 272 stations.",
+   "kind": "clip",
+   "clip": "Walking_up_escalators_at_Euston_station_2132017.mp4",
+   "start": 1,
+   "credit": "Gwydion M Williams, CC BY 2.0",
+   "cx": 0.55
+  },
+  {
+   "head": "1.2 billion trips",
+   "say": "Riders now make more than one point two billion journeys on it every year.",
+   "cap": "Riders now make more than 1.2 billion journeys on it every year.",
+   "kind": "clip",
+   "clip": "Walking_up_escalators_at_Euston_station_2132017.mp4",
+   "start": 9,
+   "credit": "Gwydion M Williams, CC BY 2.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Mind the gap",
+   "say": "Mind the gap! Subscribe and follow, and ride along with us on the greatest railways on Earth.",
+   "cap": "Mind the gap! Subscribe and follow, and ride along with us on the greatest railways on Earth.",
+   "kind": "clip",
+   "clip": "1992_stock_units_91045__92045_et_al_departing_from_Bank_station_towards_St_Paul_s__Jan_2022.mp4",
+   "start": 15,
+   "credit": "TheFrog001, CC0",
+   "cx": 0.4
+  }
+ ],
+ "lexicon": {}
+}

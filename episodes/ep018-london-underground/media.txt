@@ -1,0 +1,10 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|1992 stock units 91045, 92045 et al departing from Bank station towards St Paul's, Jan 2022.webm|0|29
+clip|District line trains at St James Park.ogv|0|22
+clip|Walking up escalators at Euston station 2132017.webm|0|27
+photo|Constructing the Metropolitan Railway.jpg|lu_construct.jpg
+photo|Baker Street Train and Cut and Cover Tunnel - 2024-09-05.jpg|lu_bakerst.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 1 in B-flat minor, Op. 9 No. 1 (Olga Gurevich).flac|0
