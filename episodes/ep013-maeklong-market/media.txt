@@ -1,0 +1,8 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Maeklong Station - Folding Umbrella Market - Thailand.webm|70|197
+clip|Maeklong 鐵道市場.webm|0|30
+photo|Maeklong Railway Market - SRT NKF 1227 (20241012a) (54222834950).jpg|maeklong_train.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 8 in D-flat major, Op. 27 No. 2 (Frank Levy).flac|0

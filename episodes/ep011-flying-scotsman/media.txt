@@ -1,0 +1,5 @@
+# Real footage fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+clip|60103 Flying Scotsman on The Cathedrals Express at Bristol TM May 23rd 2017.webm|0|1430
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 5 in F-sharp major, Op. 15 No. 2 (Luke Faulkner).flac|0

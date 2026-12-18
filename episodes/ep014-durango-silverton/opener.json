@@ -1,0 +1,30 @@
+{
+ "flag": "US",
+ "title": "Colorado's Canyon Steam Train",
+ "headline": "SINCE 1882",
+ "claims": [
+  "Still Steam!",
+  "3 Feet Wide!"
+ ],
+ "question": "How Does It Cling to {the Canyon Wall}?",
+ "source": {
+  "clip": "Durango Silverton Railroad October 2018.webm",
+  "t": 14
+ },
+ "crop": [
+  0.45,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.8,
+   0.44
+  ],
+  [
+   0.45,
+   0.66
+  ]
+ ]
+}

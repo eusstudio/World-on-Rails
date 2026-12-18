@@ -1,0 +1,30 @@
+{
+ "flag": "GB",
+ "title": "The Flying Scotsman",
+ "headline": "100 MPH",
+ "claims": [
+  "Built in 1923!",
+  "Still Steaming!"
+ ],
+ "question": "How Is It {Still Running}?",
+ "source": {
+  "clip": "60103 Flying Scotsman on The Cathedrals Express at Bristol TM May 23rd 2017.webm",
+  "t": 22
+ },
+ "crop": [
+  0.55,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.55,
+   0.6
+  ]
+ ]
+}
