@@ -46,8 +46,8 @@
   },
   {
    "head": "102 tunnels",
-   "say": "On the way, it runs through one hundred and two working tunnels.",
-   "cap": "On the way, it runs through 102 working tunnels.",
+   "say": "On the way, it runs through one hundred and two working tunnels, and crosses more than nine hundred bridges.",
+   "cap": "On the way, it runs through 102 working tunnels, and crosses more than 900 bridges.",
    "kind": "clip",
    "clip": "Kalka_Shimla_train.mp4",
    "start": 0,
@@ -76,8 +76,8 @@
   },
   {
    "head": "Up 1,400 m",
-   "say": "It climbs from about six hundred and fifty metres at Kalka to more than two thousand metres at Shimla.",
-   "cap": "It climbs from about 656 m at Kalka to more than 2,000 m at Shimla.",
+   "say": "It climbs from about six hundred and fifty metres at Kalka to more than two thousand metres at Shimla, on slopes as steep as one in thirty three.",
+   "cap": "It climbs from about 656 m at Kalka to more than 2,000 m at Shimla, on slopes as steep as 1 in 33.",
    "kind": "clip",
    "clip": "Kalka_Shimla_Toy_Train.mp4",
    "start": 9,
