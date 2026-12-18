@@ -16,9 +16,6 @@ All from Wikimedia Commons (https://commons.wikimedia.org/wiki/File:NAME).
 ## National Archives of Norway, no known restrictions
 - Finse og Hardangerjøkulen - Bergensbanen (5573181593).jpg
 
-## Sigvard Heber (1924), CC0
-- Bergensbanen 1901g km338 Gravehalstunnelen Bok20.jpg
-
 ## Andreas Bloch / National Archives of Norway, no known restrictions
 - Bergensbanen åpning 1909 (5573769520).jpg
 
