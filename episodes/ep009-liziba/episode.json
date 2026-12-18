@@ -1,0 +1,82 @@
+{
+ "tag": "CITY RAILWAYS #1",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Straight into the flats?",
+   "say": "This train in Chongqing, China, heads straight for a block of flats, and then it goes right inside.",
+   "cap": "This train in Chongqing, China, heads straight for a block of flats, and then it goes right inside.",
+   "kind": "clip",
+   "clip": "INSANE__Subway_Train_Goes_THROUGH_an_Apartment_Building___LiZiba_Station__Chongqing_.mp4",
+   "start": 42,
+   "credit": "Terry's WanderLens, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "A station on floor 6",
+   "say": "Inside is Liziba station, on the sixth to eighth floors of a nineteen storey building, with homes above and below.",
+   "cap": "Inside is Liziba station, on the 6th to 8th floors of a 19-storey building, with homes above and below.",
+   "kind": "clip",
+   "clip": "INSANE__Subway_Train_Goes_THROUGH_an_Apartment_Building___LiZiba_Station__Chongqing_.mp4",
+   "start": 546,
+   "credit": "Terry's WanderLens, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "A monorail",
+   "say": "It is on Line two, a monorail that runs along a single concrete beam. Liziba station opened in two thousand and five.",
+   "cap": "It is on Line 2, a monorail that runs along a single concrete beam. Liziba station opened in 2005.",
+   "kind": "clip",
+   "clip": "INSANE__Subway_Train_Goes_THROUGH_an_Apartment_Building___LiZiba_Station__Chongqing_.mp4",
+   "start": 0,
+   "credit": "Terry's WanderLens, CC BY 3.0",
+   "cx": 0.33
+  },
+  {
+   "head": "Built as one",
+   "say": "It was not squeezed in later. The building and the station were designed and built together, as one structure.",
+   "cap": "It was not squeezed in later. The building and the station were designed and built together, as one structure.",
+   "kind": "clip",
+   "clip": "INSANE__Subway_Train_Goes_THROUGH_an_Apartment_Building___LiZiba_Station__Chongqing_.mp4",
+   "start": 18,
+   "credit": "Terry's WanderLens, CC BY 3.0",
+   "cx": 0.3
+  },
+  {
+   "head": "Quiet neighbours",
+   "say": "Special equipment keeps the noise down, so the trains do not disturb the people who live there.",
+   "cap": "Special equipment keeps the noise down, so the trains do not disturb the people who live there.",
+   "kind": "clip",
+   "clip": "INSANE__Subway_Train_Goes_THROUGH_an_Apartment_Building___LiZiba_Station__Chongqing_.mp4",
+   "start": 48,
+   "credit": "Terry's WanderLens, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "A city of hills",
+   "say": "Chongqing is so steep that its railways go over, under, and even through it. Now crowds come just to watch.",
+   "cap": "Chongqing is so steep that its railways go over, under, and even through it. Now crowds come just to watch.",
+   "kind": "clip",
+   "clip": "INSANE__Subway_Train_Goes_THROUGH_an_Apartment_Building___LiZiba_Station__Chongqing_.mp4",
+   "start": 29,
+   "credit": "Terry's WanderLens, CC BY 3.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Would you live here?",
+   "say": "Would you live here? Subscribe and follow, and every day we will bring you another railway wonder from around the world.",
+   "cap": "Would you live here? Subscribe and follow, and every day we will bring you another railway wonder from around the world.",
+   "kind": "clip",
+   "clip": "INSANE__Subway_Train_Goes_THROUGH_an_Apartment_Building___LiZiba_Station__Chongqing_.mp4",
+   "start": 21,
+   "credit": "Terry's WanderLens, CC BY 3.0",
+   "cx": 0.6
+  }
+ ],
+ "lexicon": {
+  "liziba": "l ˈ i z i b ˌ ɑ",
+  "chongqing": "ʧ ˈ ʊ ŋ ʧ ˌ ɪ ŋ"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "flag": "CN",
+ "title": "China's Building Train",
+ "headline": "FLOOR 6",
+ "claims": [
+  "Through a Tower Block!",
+  "Homes Above & Below!"
+ ],
+ "question": "How Does a Train {Live in a Building}?",
+ "source": {
+  "clip": "INSANE- Subway Train Goes THROUGH an Apartment Building! (LiZiba Station, Chongqing).webm",
+  "t": 48
+ },
+ "crop": [
+  0.45,
+  0.45,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.8,
+   0.44
+  ],
+  [
+   0.4,
+   0.58
+  ]
+ ]
+}
