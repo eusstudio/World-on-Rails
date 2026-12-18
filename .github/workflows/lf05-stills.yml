@@ -1,0 +1,42 @@
+name: lf05 review stills (branch only)
+# Temporary, lives only on branch lf05-draft: contact sheets of the lf05 dry-run preview, saved on the research branch.
+on:
+  push:
+    branches: [lf05-draft]
+    paths: ['.github/workflows/lf05-stills.yml']
+permissions: {contents: write, actions: read}
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/download-artifact@v4
+        with: {name: lf05-chengdu-kunming-preview, run-id: 50254003095, github-token: '${{ github.token }}', path: pv}
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Sheets and brightness
+        run: |
+          ls -la pv; mkdir -p out
+          f=pv/preview_720p.mp4
+          # 4 sheets: one frame every 8 s, 24 per sheet, time stamped
+          for k in 0 1 2 3; do ss=$((k*192))
+            ffmpeg -v error -y -ss $ss -t 192 -i $f -vf "fps=1/8,scale=480:-2,drawtext=fontfile=fonts/Inter-Bold.otf:text='%{eif\:t+$ss\:d}s':x=8:y=8:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 3 out/lf05_sheet_$k.jpg
+          done
+          for t in 5 40 95 150 255 290 330 400 470 520 575 640 700; do
+            ffmpeg -v error -y -ss $t -i $f -frames:v 1 -q:v 2 out/lf05_still_$t.jpg; done
+          ffmpeg -v error -i $f -vf "fps=1,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=out/yavg.txt" -f null -
+          python3 - <<'PY'
+          import re
+          v=[float(x) for x in re.findall(r"YAVG=([\d.]+)", open("out/yavg.txt").read())]
+          print("frames", len(v), "mean YAVG", round(sum(v)/len(v),1), "min", min(v), "max", max(v))
+          print("dark seconds (YAVG<45):", [i for i,x in enumerate(v) if x<45])
+          PY
+          ffmpeg -v error -i pv/sound.mp3 -af ebur128=framelog=quiet -f null - 2>&1 | tail -12 || true
+          ffmpeg -i pv/sound.mp3 -t 20 -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume" || true
+      - name: Save on research
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin research && git worktree add -q /tmp/rv origin/research && mkdir -p /tmp/rv/review
+          cp out/*.jpg /tmp/rv/review/ && cd /tmp/rv && git add review && git commit -qm "lf05 review stills [skip ci]"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
