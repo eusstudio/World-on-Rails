@@ -5,7 +5,7 @@
  "gap": 1.5,
  "lead": 0.0,
  "preview": {
-  "say": "Coming up: a silver train with glass topped cars, a tunnel under the Continental Divide, canyons where rafters wave at the passengers, the desert of Utah, and the pass where pioneers were trapped by snow.",
+  "say": "Coming up: a silver train with glass topped cars, a tunnel under the Continental Divide, the canyons of the Colorado River, the desert of Utah, and the pass where pioneers were trapped by snow.",
   "shots": [
    [
     1,
@@ -13,7 +13,7 @@
    ],
    [
     5,
-    0
+    1
    ],
    [
     23,
@@ -125,9 +125,9 @@
      "w": 1
     },
     {
-     "photo": "California_Zephyr_Silver_Thistle_dome_car_in_service_1968.jpg",
-     "zoom": "out",
-     "credit": "David Wilson, CC BY 2.0",
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 128,
+     "credit": "Gary Perazzo, CC BY 3.0",
      "w": 1
     }
    ]
@@ -139,7 +139,7 @@
      "photo": "California_Zephyr_Silver_Thistle_dome_car_in_service_1968.jpg",
      "zoom": "in",
      "credit": "David Wilson, CC BY 2.0",
-     "w": 1,
+     "w": 0.6,
      "cy": 0.4
     },
     {
@@ -172,10 +172,11 @@
      "w": 1
     },
     {
-     "clip": "View_from_California_Zephyr_Train.webm",
-     "start": 0,
-     "credit": "Mitch Altman, CC BY-SA 2.0",
-     "w": 1
+     "clip": "ALC_42_301_Amtrak_Goes_East__7_17_21.webm",
+     "start": 40,
+     "credit": "Gary Perazzo, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
     }
    ]
   },
@@ -183,15 +184,16 @@
    "say": "The Zephyrettes had first worked in nineteen thirty six, on the Denver Zephyr. From nineteen forty nine they served only on the California Zephyr, and the last of them stepped off with the final train.",
    "shots": [
     {
-     "photo": "California_Zephyr_Silver_Thistle_dome_car_in_service_1968.jpg",
-     "zoom": "pan",
-     "credit": "David Wilson, CC BY 2.0",
-     "w": 1
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 6,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 0.35,
+     "speed": 0.9
     },
     {
-     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 5,
-     "credit": "John Edwards, CC BY 3.0",
+     "photo": "The_California_Zephyr__5508169394_.jpg",
+     "zoom": "out",
+     "credit": "Jeffrey Beall, CC BY-SA 2.0",
      "w": 1
     }
    ]
@@ -290,9 +292,9 @@
     },
     {
      "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 330,
+     "start": 329,
      "credit": "John Edwards, CC BY 3.0",
-     "w": 1
+     "w": 0.8
     }
    ]
   },
@@ -301,9 +303,9 @@
    "gap": 0.0,
    "shots": [
     {
-     "clip": "Crossing_over_the_Mississippi_on_the_California_Zephyr___June_2022___Sarah_Stierch.webm",
-     "start": 22,
-     "credit": "Sarah Stierch, CC BY 4.0",
+     "clip": "_California_Zephyr_.webm",
+     "start": 24,
+     "credit": "Sergey Yarmolyuk, CC BY-SA 4.0",
      "w": 1,
      "speed": 0.9
     }
@@ -314,9 +316,9 @@
    "shots": [
     {
      "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 400,
+     "start": 343,
      "credit": "John Edwards, CC BY 3.0",
-     "w": 1
+     "w": 0.6
     },
     {
      "photo": "Amtrak_California_Zephyr_at_Denver_Union_Station_August_2022.jpg",
@@ -515,11 +517,10 @@
      "w": 1
     },
     {
-     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 405,
-     "credit": "John Edwards, CC BY 3.0",
-     "w": 1,
-     "speed": 0.9
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022_Sarah_Stierch_13.webm",
+     "start": 8,
+     "credit": "Sarah Stierch, CC BY 4.0",
+     "w": 0.7
     }
    ]
   },
@@ -528,9 +529,9 @@
    "gap": 0.0,
    "shots": [
     {
-     "clip": "View_from_California_Zephyr_Train.webm",
-     "start": 2,
-     "credit": "Mitch Altman, CC BY-SA 2.0",
+     "clip": "Colorado_River_from_the_California_Zephyr___June_2022_Sarah_Stierch_13.webm",
+     "start": 4,
+     "credit": "Sarah Stierch, CC BY 4.0",
      "w": 1,
      "speed": 0.9
     }
@@ -585,12 +586,6 @@
      "zoom": "in",
      "credit": "David Gubler, CC BY-SA 3.0",
      "w": 1
-    },
-    {
-     "clip": "View_from_California_Zephyr_Train.webm",
-     "start": 4,
-     "credit": "Mitch Altman, CC BY-SA 2.0",
-     "w": 1
     }
    ]
   },
@@ -612,16 +607,17 @@
    "say": "While the desert slides past, life on board goes on. The Zephyr uses Superliner cars, with two decks. In the dining car, passengers who have never met often share a table and swap stories over breakfast, lunch and dinner.",
    "shots": [
     {
-     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 0,
-     "credit": "John Edwards, CC BY 3.0",
-     "w": 1
-    },
-    {
      "photo": "California_Zephyr_Dining_Car___June_2022___Sarah_Stierch_01.jpg",
      "zoom": "pan",
      "credit": "Sarah Stierch, CC BY 4.0",
      "w": 1
+    },
+    {
+     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
+     "start": 6,
+     "credit": "John Edwards, CC BY 3.0",
+     "w": 0.3,
+     "speed": 0.9
     }
    ]
   },
@@ -630,7 +626,7 @@
    "shots": [
     {
      "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 402,
+     "start": 399,
      "credit": "John Edwards, CC BY 3.0",
      "w": 1,
      "speed": 0.9
@@ -648,15 +644,10 @@
    "shots": [
     {
      "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 320,
+     "start": 318,
      "credit": "John Edwards, CC BY 3.0",
-     "w": 1
-    },
-    {
-     "clip": "Interior_walk_through_of_Amtrak_train_California_Zephyr.webm",
-     "start": 340,
-     "credit": "John Edwards, CC BY 3.0",
-     "w": 1
+     "w": 1,
+     "speed": 0.9
     }
    ]
   },

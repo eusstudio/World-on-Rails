@@ -15,7 +15,6 @@ Railway Age, the California Zephyr at 75: https://www.railwayage.com/?p=145163
 
 Footage and photo credits (Wikimedia Commons; full list of file names: https://github.com/eusstudio/world-on-rails/blob/main/episodes-long/lf09-california-zephyr/credits.md)
 - Sergey Yarmolyuk, CC BY-SA 4.0: 1 video clip
-- Mitch Altman, CC BY-SA 2.0: 1 video clip
 - Sarah Stierch (Missvain), CC BY 4.0: 5 video clips, 1 photo
 - MKE_railscenes, CC BY 2.0: 1 video clip
 - John Edwards, CC BY 3.0: 1 video clip

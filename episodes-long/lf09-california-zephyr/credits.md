@@ -5,9 +5,6 @@ All footage and photos from Wikimedia Commons (https://commons.wikimedia.org/wik
 ## Sergey Yarmolyuk, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 - clip: "California Zephyr".webm
 
-## Mitch Altman, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
-- clip: View from California Zephyr Train.webm
-
 ## Sarah Stierch (Missvain), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - clip: Colorado River from the California Zephyr - June 2022 - Sarah Stierch.webm
 - clip: Colorado River from the California Zephyr - June 2022 Sarah Stierch 13.webm
