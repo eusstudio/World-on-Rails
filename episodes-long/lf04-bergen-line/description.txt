@@ -1,0 +1,35 @@
+The Bergen Line (Bergensbanen) runs about 500 km from Bergen to Oslo and is the highest main line railway in Northern Europe, reaching 1,237 metres inside the Finse Tunnel on the edge of the Hardangervidda plateau. Ride it from the fjords to the capital and hear its story: the 1894 vote in parliament, the navvies who dug the 5,311-metre Gravhals tunnel by hand, the opening in 1909, the snow sheds and rotary snowploughs, Myrdal and the steep Flåm Line, Finse at 1,222 metres, and the 2009 NRK broadcast of the whole trip, minute by minute, that started slow TV.
+
+Narration: AI voice (Kokoro). Footage and photos: real, from Wikimedia Commons, credited below. The cab-view footage is from NRK's 2009 broadcast. Licences: CC BY-SA, CC BY, CC0 and public domain. Footage and photos have been cropped, graded and sharpened; some footage and photos are upscaled.
+
+Chapters
+{CHAPTERS}
+
+Sources
+Bergen Line (Wikipedia): https://en.wikipedia.org/wiki/Bergen_Line
+Finse Station (Wikipedia): https://en.wikipedia.org/wiki/Finse_Station
+Finse Tunnel (Wikipedia): https://en.wikipedia.org/wiki/Finse_Tunnel
+Finse (Wikipedia): https://en.wikipedia.org/wiki/Finse
+Flåm Line (Wikipedia): https://en.wikipedia.org/wiki/Fl%C3%A5m_Line
+Hardangervidda (Wikipedia): https://en.wikipedia.org/wiki/Hardangervidda
+Slow television (Wikipedia): https://en.wikipedia.org/wiki/Slow_television
+
+Footage and photo credits (Wikimedia Commons; full list of file names: https://github.com/eusstudio/World-on-Rails/blob/main/episodes-long/lf04-bergen-line/credits.md)
+- NRK, CC BY-SA 3.0 Norway: footage from "Bergensbanen minutt for minutt" (2009), 73 clips
+- Dennis Tang, CC BY-SA 2.0: 1 photo
+- Borthen / University of Bergen Library, Attribution: 1 photo
+- Andreas Bloch / National Archives of Norway, no known restrictions: 1 photo
+- Anders Beer Wilse, CC0: 2 photos
+- National Library of Norway, no known restrictions: 1 photo
+- Knud Knudsen / University of Bergen Library, Attribution: 1 photo
+- Bahnfreund21, CC0: 1 photo
+- Giorgio Giorgetti, CC BY 2.0: 1 photo
+- Jorge Láscar, CC BY 2.0: 1 photo
+- Unknown photographer / National Library of Norway, CC0: 1 photo
+- Kabelleger / David Gubler, CC BY-SA 4.0: 1 photo
+- P. E. Dressel, CC BY-SA 4.0: 1 photo
+- Tore Sætre, CC BY-SA 4.0: 1 photo
+- Kolbkorr, CC BY-SA 4.0: 1 photo
+- Maxiiie, CC BY-SA 3.0: 1 photo
+
+Music: Edvard Grieg, "Morning Mood" from Peer Gynt Suite No. 1 (Musopen Symphony), and "Air" and "Sarabande" from the Holberg Suite (United States Marine Band), all public domain (via Wikimedia Commons).

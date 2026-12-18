@@ -1,0 +1,51 @@
+{
+ "style": "poster",
+ "source": {
+  "photo": "CargoNet El 19 Finse - Haugastøl.jpg"
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.1
+ ],
+ "inset_source": {
+  "photo": "25. Roterende Sneplog (16553602776).jpg"
+ },
+ "inset_crop": [
+  0.5,
+  0.5,
+  1.1
+ ],
+ "inset": [
+  0.84,
+  0.31,
+  0.22
+ ],
+ "arrow_from": [
+  0.5,
+  0.2
+ ],
+ "title": [
+  "Norway's",
+  "MOUNTAIN RAILWAY"
+ ],
+ "hook": [
+  [
+   "A Train Over the Snow",
+   "white"
+  ],
+  [
+   "AT 1,237 M",
+   "yellow"
+  ],
+  [
+   "Above the Sea!",
+   "white"
+  ]
+ ],
+ "question": "The Train Ride That Started {Slow TV}",
+ "cta": [
+  "Ride It From Bergen",
+  "to Oslo!"
+ ]
+}

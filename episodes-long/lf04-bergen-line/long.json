@@ -1,0 +1,1001 @@
+{
+ "title": "The Railway Over the Roof of Norway | Bergen Line in 4K",
+ "out": "bergen_line_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.5,
+ "lead": 0.0,
+ "preview": {
+  "say": "Coming up: a railway across the roof of Norway, a tunnel dug by hand for six years, snow sheds and giant snowploughs, the highest station on the line, and the broadcast that started slow television.",
+  "shots": [
+   [
+    2,
+    1
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    18,
+    2
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    31,
+    0
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    39,
+    0
+   ]
+  ]
+ },
+ "subscribe": [
+  [
+   3,
+   0
+  ],
+  [
+   41,
+   0
+  ]
+ ],
+ "beats": [
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__1985.mp4",
+     "start": 15,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12,
+     "title": "THE BERGEN LINE",
+     "sub": "Bergen to Oslo, over the roof of Norway"
+    }
+   ]
+  },
+  {
+   "say": "A train is pulling out of Bergen, on the west coast of Norway. Ahead lie fjords and rivers, steep mountains, and a high, snowy plateau. And almost five hundred kilometres away, at the end of the line, lies the capital, Oslo.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__58.mp4",
+     "start": 2,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__1985.mp4",
+     "start": 25,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__1985.mp4",
+     "start": 60,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "This is the Bergen Line, the highest main line railway in Northern Europe. Its summit is one thousand two hundred and thirty seven metres above the sea, hidden inside a mountain on the edge of the Hardangervidda plateau. In 2009, a whole country sat down to watch this journey, minute by minute. Today we ride it from the fjords to the capital, and hear how it was built. This is its story.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__2140.mp4",
+     "start": 10,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__8895.mp4",
+     "start": 23,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 15,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__2903.mp4",
+     "start": 32,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Minute by minute",
+   "say": "On the twenty seventh of November, 2009, Norway's public broadcaster, N R K, tried something new. To mark one hundred years of the Bergen Line, it showed the entire trip from Bergen to Oslo, about seven hours of it, without cutting a single minute. A camera at the front of the train looked straight down the line, just as you see it now.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__4555.mp4",
+     "start": 45,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__800.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__800.mp4",
+     "start": 35,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Four cameras filmed the journey, and between the tunnels the programme added interviews and history. About one point two million Norwegians watched at least part of it, around one in five people in the country. The pictures you are watching now come from that broadcast.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__1985.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__2903.mp4",
+     "start": 3,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__2903.mp4",
+     "start": 12,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "It was the start of what Norwegians call slow television. Two years later, N R K followed a coastal ship, the Hurtigruten, for one hundred and thirty four hours without a break. But it all began here, on a train.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__2903.mp4",
+     "start": 52,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__3360.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__2903.mp4",
+     "start": 97,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__2903.mp4",
+     "start": 75,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "The Voss Line",
+   "say": "The first stretch out of Bergen is the oldest. A narrow gauge railway from Bergen to Voss opened in 1883, threading along fjords and lakes beneath steep cliffs. In 1904 it was rebuilt to standard gauge, ready to become part of something much bigger.",
+   "shots": [
+    {
+     "photo": "Bergen_Station_with_three_trainsx.jpg",
+     "zoom": "pan",
+     "credit": "Dennis Tang, CC BY-SA 2.0",
+     "w": 1
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__1985.mp4",
+     "start": 73,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__2140.mp4",
+     "start": 40,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Just outside Bergen, the train dives into the Ulriken tunnel, seven point six kilometres through the mountain to Arna. It opened in 1964, and in 2020 a second tunnel opened beside it, giving this busy stretch a second track.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__528.mp4",
+     "start": 2,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__800.mp4",
+     "start": 52,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Voss lies in a wide green valley between the fjords and the mountains. Beyond it, the railway leaves the farms behind and starts to climb towards the high country.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__4095.mp4",
+     "start": 2,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__4555.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__4555.mp4",
+     "start": 85,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__4555.mp4",
+     "start": 115,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Building it",
+   "say": "A railway over the mountains was a bold idea. For much of the year the high plateau is buried in snow, and many people doubted that a line up there could ever be kept open. On the first of March 1894, after five days of debate, the Norwegian parliament voted sixty to fifty three to build it anyway.",
+   "shots": [
+    {
+     "photo": "Bergensbanen_1905s_km302_Finse_ubb_bs_fol_01096_040c__cropped_.jpg",
+     "zoom": "pan",
+     "credit": "Borthen / University of Bergen Library, Attribution",
+     "w": 1
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 225,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Work on the mountain section began in 1901. Roads had to be built first, just to reach the sites. At the peak, up to eighteen hundred navvies worked on the line, twelve hours a day, for the best navvy wages in Norway, about two kroner and fifty five a day.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__5895.mp4",
+     "start": 25,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 319,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "The hardest job was the Gravhals tunnel, five thousand three hundred and eleven metres long. It took six years to dig, by hand, through solid rock, and when it was finished it was the longest tunnel north of the Alps.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__6738.mp4",
+     "start": 7,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__6738.mp4",
+     "start": 72,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "In 1907, the two teams building from the east and from the west met at Ustaoset, high on the plateau. Two years later, on the twenty seventh of November 1909, the Bergen Line was officially opened at Voss. King Haakon the Seventh called it the Norwegian engineering masterpiece of his generation. The first passenger trains on the mountain section had already been running from Voss up to Myrdal since July 1907.",
+   "shots": [
+    {
+     "photo": "Bergensbanen__pning_1909__5573769520__d0718672.jpg",
+     "zoom": "in",
+     "credit": "Andreas Bloch / National Archives of Norway, no known restrictions",
+     "w": 0.6,
+     "cy": 0.78
+    },
+    {
+     "photo": "Bergensbanen_H_ifjeldslokomotiv190class2_3f5bbb59.jpg",
+     "zoom": "pan",
+     "credit": "Anders Beer Wilse, CC0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__6225.mp4",
+     "start": 60,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Into the snow",
+   "say": "Back on the journey, the train climbs out of the valleys and the trees begin to thin. Snow appears on the peaks, and then right beside the track.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__5895.mp4",
+     "start": 10,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__6225.mp4",
+     "start": 10,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__6225.mp4",
+     "start": 75,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Snow was always the great enemy up here. In the early years, even powerful rotary snowploughs struggled to clear the drifts. The railway fought back with tunnels, snow fences and tens of kilometres of snow sheds, long wooden roofs built over the track on its most exposed stretches.",
+   "shots": [
+    {
+     "photo": "25__Roterende_Sneplog__16553602776_.jpg",
+     "zoom": "in",
+     "credit": "National Library of Norway, no known restrictions",
+     "w": 1
+    },
+    {
+     "photo": "Bergensbanen_km302_Finse_001_1908_ubb_kk_pk_0391__cropped_.jpg",
+     "zoom": "pan",
+     "credit": "Knud Knudsen / University of Bergen Library, Attribution",
+     "w": 1
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__6612.mp4",
+     "start": 8,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Above the tree line, the weather can turn in minutes, from clear sky to a howling blizzard. Big snowploughs were kept at Finse, ready to clear the line. One of the old steam rotary ploughs, with its giant cutting wheel, can still be seen there today.",
+   "shots": [
+    {
+     "photo": "250707_7164___Steam_rotary_snow_plough_no__4___Finse.jpg",
+     "zoom": "in",
+     "credit": "Bahnfreund21, CC0",
+     "w": 1
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__6612.mp4",
+     "start": 38,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Myrdal",
+   "say": "Out of the Gravhals tunnel, the train arrives at Myrdal, a station tucked inside snow sheds, eight hundred and sixty seven metres above the sea, high above a deep valley.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__7100.mp4",
+     "start": 2,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__7343.mp4",
+     "start": 1,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Myrdal is the top of a famous branch line. The Flaam Line drops more than eight hundred and sixty metres in about twenty kilometres, down to the village of Flaam beside the fjord. On the steepest parts, the track climbs more than five metres for every hundred. It is one of the steepest standard gauge railways in Europe, and today its little trains carry visitors from the high mountains down to the sea.",
+   "shots": [
+    {
+     "photo": "Myrdal_Station_with_Fl_msbana_train_1ed99ac0.jpg",
+     "zoom": "in",
+     "credit": "Giorgio Giorgetti, CC BY 2.0",
+     "w": 1
+    },
+    {
+     "photo": "Fl_msbana___Crowned_the_most_beautiful_t_cb4fb0d6.jpg",
+     "zoom": "pan",
+     "credit": "Jorge Láscar, CC BY 2.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__6612.mp4",
+     "start": 68,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "The roof of Norway",
+   "say": "Beyond Myrdal, the railway climbs onto the bare mountain. The old line here ran past Hallingskeid to its highest point, beside the lake of Taugevatn, one thousand three hundred and one metres up. Between Hallingskeid and Finse, more than half of the line ran under snow sheds or through tunnels. Hallingskeid, one thousand one hundred and ten metres up, is still a stop for hikers and climbers. In June 2011, a fire in its snow shed closed the whole line for a week.",
+   "shots": [
+    {
+     "photo": "Bergensbanen_km322_Hallingsjkeid1908_no_nb_foto_NF_W_08807__cropped_.jpg",
+     "zoom": "in",
+     "credit": "Anders Beer Wilse, CC0",
+     "w": 1
+    },
+    {
+     "photo": "Bergensbanen_1906_km312_Taugevand_mittet264_no_nb_digifoto_AE2000092001_0028__cropped_.jpg",
+     "zoom": "pan",
+     "credit": "Unknown photographer / National Library of Norway, CC0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "This is Hardangervidda, the largest plateau of its kind in Europe, about six and a half thousand square kilometres of lakes, rock and snow. Its wild reindeer herds are among the largest in the world.",
+   "shots": [
+    {
+     "photo": "CargoNet_El_19_Finse___Haugast_l_3ab0ba49.jpg",
+     "zoom": "pan",
+     "credit": "Kabelleger / David Gubler, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 70,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 35,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 135,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Finse Tunnel",
+   "say": "In the nineteen nineties, the most exposed part of the old line was replaced by the Finse tunnel, ten point three kilometres long. Inside it, at one thousand two hundred and thirty seven metres, is the highest point of the whole Norwegian railway network. The new tunnel and line cost about seven hundred and fifty million kroner. For a few minutes the train runs in darkness, and then, at last, daylight.",
+   "shots": [
+    {
+     "photo": "Bergensbanen_Finsetunnel_Finse_1997_3.jpg",
+     "zoom": "in",
+     "credit": "P. E. Dressel, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_1__8895.mp4",
+     "start": 13,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    }
+   ]
+  },
+  {
+   "say": "This is Finse, one thousand two hundred and twenty two metres above the sea, the highest station on the line. The station opened in 1908, a year before the railway across the mountains was finished.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__8958.mp4",
+     "start": 4,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    },
+    {
+     "photo": "Finse_Rallarvegen_2018__101656_.jpg",
+     "zoom": "pan",
+     "credit": "Tore Sætre, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Finse",
+   "say": "There is no public road to Finse. The railway is the only motorised way in or out all year round. Just above the village lies the Hardanger glacier, and this frozen landscape stood in for the ice planet Hoth in the Star Wars film, The Empire Strikes Back.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__20.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    },
+    {
+     "photo": "20170315_Finse_Uv_r_b3ab46d1.jpg",
+     "zoom": "in",
+     "credit": "Kolbkorr, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In summer, the old road built by the navvies, the Rallarvegen, is open to cyclists and walkers, as it has been since 1974. It runs across the mountains and down past Myrdal to Flaam. Back at Finse, a small museum tells the story of the navvies who built the line.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__150.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__150.mp4",
+     "start": 55,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 55,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Across the plateau",
+   "say": "East of Finse, the train races across open mountain, past frozen lakes and snow fences, far above the tree line. This section was rebuilt in the nineteen nineties, and trains here can now run more than twice as fast as on the old line. Long lines of snow fences stand across the slopes, catching the drifting snow before it reaches the rails.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 95,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 175,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 295,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Here at Ustaoset, beside a long mountain lake, the two construction teams finally met in 1907.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__1781.mp4",
+     "start": 1,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__1640.mp4",
+     "start": 10,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Then the line begins its long descent. It passes Haugastol and then the mountain village of Geilo, seven hundred and ninety four metres up, and the first trees return.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__2406.mp4",
+     "start": 4,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__3606.mp4",
+     "start": 9,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Hallingdal",
+   "say": "From here, the railway follows the long valley of Hallingdal, through farms, forests and small towns, gently down towards the lowlands, past towns like Aal and Gol. By Gol, the railway has dropped to about two hundred metres above the sea. The snow is left behind, and the birch and pine forests close in around the track.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__5340.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__5470.mp4",
+     "start": 10,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__6855.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "The whole line runs on electricity. It was electrified in stages, and the last section was finished in December 1964. Today, up to five express trains a day cross the mountains, a night train runs six nights a week, and the freight company CargoNet runs up to four freight trains a day from Oslo, across the mountains to Bergen.",
+   "shots": [
+    {
+     "photo": "BergensbanenTrain.jpg",
+     "zoom": "pan",
+     "credit": "Maxiiie, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__6855.mp4",
+     "start": 45,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__5470.mp4",
+     "start": 50,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__6855.mp4",
+     "start": 23,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__8205.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "To Oslo",
+   "say": "Below the mountains, the line runs past long lakes and through autumn forest. Along the whole route there are one hundred and eighty two tunnels, about seventy three kilometres of them in all. Ten of those tunnels are more than two kilometres long.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__8540.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__8205.mp4",
+     "start": 55,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__8540.mp4",
+     "start": 50,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Near the end, the train crosses the river at Drammen and turns towards the capital. Strictly speaking, the Bergen Line ends at Honefoss, three hundred and seventy one kilometres from Bergen, and the last stretch to Oslo follows older lines. Today, the fastest trains make the whole trip from Bergen to Oslo in about six and a half hours.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_3__5105.mp4",
+     "start": 5,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.05
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_3__5440.mp4",
+     "start": 18,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "chapter": "Outro",
+   "say": "Four hundred and ninety six kilometres, from the fjords, across the roof of Norway, to the capital. In 2009, more than a million people watched this journey, and it did not need drama or a soundtrack. Just the rails, the snow, the tunnels, and the light at the end of each one. For a few hours, people simply sat and watched their country go by.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_1__6225.mp4",
+     "start": 40,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 195,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "say": "Would you watch all seven hours? Tell me in the comments. And if you enjoyed the ride, subscribe and follow along. We will see you on the next train.",
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 305,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    },
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 335,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 345,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.0,
+     "crop_zoom": 1.12
+    }
+   ]
+  }
+ ],
+ "lexicon": {
+  "bergensbanen": "b ˈ ɛ ɹ ɡ ə n s b ˌ ɑ n ə n",
+  "finse": "f ˈ ɪ n s ə",
+  "myrdal": "m ˈ ɪ ɹ d ɑ l",
+  "hardangervidda": "h ˈ ɑ ɹ d ɑ ŋ ə ɹ v ˌ ɪ d ə",
+  "hardanger": "h ˈ ɑ ɹ d ɑ ŋ ə ɹ",
+  "ustaoset": "ˈ u s t ɑ ˌ O s ə t",
+  "geilo": "j ˈ A l O",
+  "hallingdal": "h ˈ ɑ l ɪ ŋ d ɑ l",
+  "gravhals": "ɡ ɹ ˈ ɑ v h ɑ l s",
+  "hallingskeid": "h ˈ ɑ l ɪ ŋ ʃ A d",
+  "taugevatn": "t ˈ W ɡ ə v ɑ t ə n",
+  "rallarvegen": "ɹ ˈ ɑ l ɑ ɹ v ˌ A ɡ ə n",
+  "haakon": "h ˈ O k ə n",
+  "hurtigruten": "h ˈ ʊ ɹ t ɪ ɡ ɹ ˌ u t ə n",
+  "drammen": "d ɹ ˈ ɑ m ə n",
+  "flaam": "f l ˈ ɑ m",
+  "voss": "v ˈ ɑ s",
+  "hoth": "h ˈ ɑ θ",
+  "ulriken": "ˈ ʊ l ɹ ɪ k ə n",
+  "aal": "ˈ ɔ l",
+  "gol": "ɡ ˈ O l",
+  "honefoss": "h ˈ ɜ n ə f ɑ s",
+  "haugastol": "h ˈ W ɡ ɑ s t ɔ l",
+  "arna": "ˈ ɑ ɹ n ə",
+  "kroner": "k ɹ ˈ O n ə ɹ",
+  "cargonet": "k ˈ ɑ ɹ ɡ O n ɛ t"
+ }
+}
