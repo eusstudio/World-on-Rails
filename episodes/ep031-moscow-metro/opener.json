@@ -1,0 +1,30 @@
+{
+ "flag": "RU",
+ "title": "Moscow's Metro",
+ "headline": "SINCE 1935",
+ "claims": [
+  "Stations Like Palaces!",
+  "Trains Every 90 Seconds!"
+ ],
+ "question": "Why Is It Called {a Palace Underground}?",
+ "source": {
+  "clip": "20181225 Yauza metro train at Trubnaya metro station.webm",
+  "t": 2
+ },
+ "crop": [
+  0.55,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.62,
+   0.6
+  ]
+ ]
+}

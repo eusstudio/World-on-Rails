@@ -1,0 +1,10 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|20181225 Yauza metro train at Trubnaya metro station.webm|0|18
+clip|Moscow Metro 2023-05 retro train BKL.webm|0|149
+clip|Michurinsky Prospect - stations of BCL and SL.webm|60|80
+clip|Prospect Vernadskogo - stations of SkL and BCL.webm|360|30
+photo|Komsomolskaya (Koltsevaya Line) (19343319814).jpg|komsomolskaya.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 01 Aria.mp3|0

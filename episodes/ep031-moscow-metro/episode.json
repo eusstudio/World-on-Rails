@@ -1,0 +1,102 @@
+{
+ "tag": "CITY RAILWAYS #6",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Palaces underground",
+   "say": "Millions of people ride the Moscow Metro every day, and some of its stations look like palaces.",
+   "cap": "Millions of people ride the Moscow Metro every day, and some of its stations look like palaces.",
+   "kind": "clip",
+   "clip": "20181225_Yauza_metro_train_at_Trubnaya_metro_station.mp4",
+   "start": 0,
+   "credit": "Sergey A., CC BY 4.0",
+   "cx": 0.55
+  },
+  {
+   "head": "Since 1935",
+   "say": "It opened on the fifteenth of May, nineteen thirty five, with one line just eleven kilometres long and thirteen stations.",
+   "cap": "It opened on 15 May 1935, with one line just 11 km long and 13 stations.",
+   "kind": "clip",
+   "clip": "Moscow_Metro_2023_05_retro_train_BKL.mp4",
+   "start": 0,
+   "credit": "Artyom Svetlov, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "img": "komsomolskaya.jpg",
+   "credit": "Jorge Láscar, CC BY 2.0",
+   "head": "Chandeliers and mosaics",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.15
+    ]
+   ],
+   "say": "Stations like Komsomolskaya were built as underground palaces for the people, with chandeliers and mosaics.",
+   "cap": "Stations like Komsomolskaya were built as underground palaces for the people, with chandeliers and mosaics."
+  },
+  {
+   "head": "73 metres down",
+   "say": "Some lie very deep. Park Pobedy station is seventy three metres underground.",
+   "cap": "Some lie very deep. Park Pobedy station is 73 metres underground.",
+   "kind": "clip",
+   "clip": "Michurinsky_Prospect___stations_of_BCL_and_SL.mp4",
+   "start": 55,
+   "credit": "trolleway, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Every 90 seconds",
+   "say": "At rush hour, trains often arrive every ninety seconds, or even faster.",
+   "cap": "At rush hour, trains often arrive every 90 seconds, or even faster.",
+   "kind": "clip",
+   "clip": "Michurinsky_Prospect___stations_of_BCL_and_SL.mp4",
+   "start": 17,
+   "credit": "trolleway, CC BY 3.0",
+   "cx": 0.6
+  },
+  {
+   "head": "The longest line",
+   "say": "Its Big Circle Line is about seventy kilometres long, the longest metro line in the world.",
+   "cap": "Its Big Circle Line is about 70 km long, the longest metro line in the world.",
+   "kind": "clip",
+   "clip": "Prospect_Vernadskogo___stations_of_SkL_and_BCL.mp4",
+   "start": 10,
+   "credit": "trolleway, CC BY 3.0",
+   "cx": 0.4
+  },
+  {
+   "head": "300+ stations",
+   "say": "Today it has more than three hundred stations, and in twenty eighteen it carried about two and a half billion passengers.",
+   "cap": "Today it has more than 300 stations, and in 2018 it carried about 2.5 billion passengers.",
+   "kind": "clip",
+   "clip": "Moscow_Metro_2023_05_retro_train_BKL.mp4",
+   "start": 111,
+   "credit": "Artyom Svetlov, CC BY-SA 4.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Which station would you visit first? Subscribe and follow, and come explore the world's great railways with us.",
+   "cap": "Which station would you visit first? Subscribe and follow, and come explore the world's great railways with us.",
+   "kind": "clip",
+   "clip": "Moscow_Metro_2023_05_retro_train_BKL.mp4",
+   "start": 128,
+   "credit": "Artyom Svetlov, CC BY-SA 4.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {
+  "komsomolskaya": "k ə m s ə m ˈ O l s k ə j ə",
+  "pobedy": "p ə b ˈ ɛ d i"
+ }
+}
