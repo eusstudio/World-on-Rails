@@ -58,11 +58,21 @@
    "head": "The French Fry Express",
    "say": "Today it burns recycled vegetable oil from local restaurants, so people call it the French Fry Express.",
    "cap": "Today it burns recycled vegetable oil from local restaurants, so people call it the French Fry Express.",
-   "kind": "clip",
-   "clip": "Steam_Locomotives__GCR_4960_and_Santa_Fe_3751_May_16__2012__7216564286_.mp4",
-   "start": 21,
-   "credit": "Grand Canyon NPS, public domain",
-   "cx": 0.4
+   "kind": "photo",
+   "credit": "Someone who likes train writing, CC BY-SA 4.0",
+   "img": "gc_4960.jpg",
+   "kb": [
+    [
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     0.6,
+     0.5,
+     1.15
+    ]
+   ]
   },
   {
    "img": "gc_depot.jpg",
