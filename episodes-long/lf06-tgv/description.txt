@@ -1,0 +1,36 @@
+The TGV, France's train à grande vitesse, has run on its own high speed lines for more than forty years. Hear its story: the gas turbine prototype TGV 001 and its 318 km/h record in 1972, the switch to electricity after the oil crisis, the LGV Sud-Est from Paris to Lyon with no tunnels at all, the articulated design and cab signalling that keep it safe, the LGV Nord and Eurostar under the Channel, the V150 world record of 574.8 km/h in 2007, a cab ride at 299 km/h, and the new TGV M.
+
+Narration: AI voice (Kokoro). Footage and photos: real, from Wikimedia Commons, credited below. Licences: CC BY-SA, CC BY, CC0 and public domain. Footage and photos have been cropped, graded and sharpened; some footage and photos are upscaled. No footage of TGV 001 or the V150 run is shown; footage of other TGVs runs under those parts of the story.
+
+Chapters
+{CHAPTERS}
+
+Sources
+TGV (Wikipedia): https://en.wikipedia.org/wiki/TGV
+TGV 001 (Wikipedia): https://en.wikipedia.org/wiki/TGV_001
+LGV Sud-Est (Wikipedia): https://en.wikipedia.org/wiki/LGV_Sud-Est
+TGV La Poste (Wikipedia): https://en.wikipedia.org/wiki/TGV_La_Poste
+Transmission Voie-Machine (Wikipedia): https://en.wikipedia.org/wiki/Transmission_Voie-Machine
+LGV Nord (Wikipedia): https://en.wikipedia.org/wiki/LGV_Nord
+Channel Tunnel (Wikipedia): https://en.wikipedia.org/wiki/Channel_Tunnel
+V150 (Wikipedia): https://en.wikipedia.org/wiki/V150_(train)
+TGV M (Wikipedia): https://en.wikipedia.org/wiki/TGV_M
+High-speed rail in Europe (Wikipedia): https://en.wikipedia.org/wiki/High-speed_rail_in_Europe
+Intercity Express (Wikipedia): https://en.wikipedia.org/wiki/Intercity_Express
+The Guardian archive, 1981 opening of the Paris to Lyon TGV: https://uk.news.yahoo.com/france-high-speed-tgv-train-113532792.html
+
+Footage and photo credits (Wikimedia Commons; full list of file names: https://github.com/eusstudio/World-on-Rails/blob/main/episodes-long/lf06-tgv/credits.md)
+- ditjebali azzabi, CC BY 3.0: footage "France TGV high speed trains"
+- francis vlijter, CC BY 3.0: footage "TGVs, ICE 3 and V250"
+- NB80, CC BY-SA 3.0: cab-view footage "LGV Nord – Viaduc de Verberie"
+- Daniel Case, CC BY-SA 4.0: footage at Haute-Picardie station
+- Florian Cuny, CC BY-SA 4.0: footage of TGV M set 1021 at Nancy
+- Jérémy-Günther-Heinz Jähnick, public domain: footage at Montigny-en-Ostrevent
+- Florian Pépellin, CC BY-SA 3.0: 1 photo
+- Nicolas Target, CC BY-SA 3.0: 1 photo
+- Florian Fèvre, CC BY-SA 4.0: 1 photo
+- Didier Duforest, CC BY-SA 4.0: 1 photo
+- Trainsandstations, CC BY 4.0: 1 photo
+- CuboTriangolare, CC BY-SA 4.0: 1 photo
+
+Music: Ludwig van Beethoven, Piano Sonata No. 8 "Pathétique", II. Adagio cantabile (Musopen, CC0) and Piano Sonata No. 14 "Moonlight", I. Adagio sostenuto (Paul Pitman for Musopen, public domain); Wolfgang Amadeus Mozart, Piano Concerto No. 23, K. 488, II. Adagio (MYAC Symphony Orchestra with Amir Siraj, Midwest Young Artists Conservatory, CC BY 3.0) (via Wikimedia Commons).

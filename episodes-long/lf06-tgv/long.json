@@ -1,0 +1,825 @@
+{
+ "title": "France's TGV: the train that saved French railways",
+ "out": "tgv_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.5,
+ "lead": 0.0,
+ "preview": {
+  "say": "Coming up: a prototype powered by helicopter engines, a railway with no tunnels that climbs straight over the hills, a train built to run under the sea, a world record of five hundred and seventy four kilometres an hour, and a ride in the cab at three hundred.",
+  "shots": [
+   [
+    4,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    13,
+    0
+   ]
+  ]
+ },
+ "subscribe": [
+  [
+   3,
+   0
+  ],
+  [
+   43,
+   0
+  ]
+ ],
+ "beats": [
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 154,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6,
+     "title": "FRANCE'S TGV",
+     "sub": "The train that saved French railways"
+    }
+   ]
+  },
+  {
+   "say": "A white train comes racing out of the French countryside at close to three hundred kilometres an hour. A few seconds later it is gone, and the fields are quiet again. This is the TGV, the train à grande vitesse, which simply means high speed train.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 58,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 202,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "For more than forty years it has carried France from Paris to the Alps, the Mediterranean, the Atlantic coast and the English Channel. It once ran faster than any train on conventional rails had ever run. It changed how a whole country travels, and one head of the French railways called it the train that saved them. This is its story, from a prototype powered by helicopter engines to the newest trains of today.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 0,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 600,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 289,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 84,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "A gas turbine prototype",
+   "say": "In the late nineteen sixties, the French national railway, SNCF, began a research programme into trains that could run far faster than anything on its network. The first prototype was ordered in 1969 and finished in 1972. It was called TGV zero zero one, and it was not electric at all. Each of its two power cars carried gas turbines, the same kind of engine used in the Super Frelon helicopter.",
+   "shots": [
+    {
+     "photo": "TGV_001__Bischheim_Strasbourg_.jpg",
+     "zoom": "in",
+     "credit": "Florian Pépellin, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 175,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On the eighth of December 1972, TGV zero zero one reached three hundred and eighteen kilometres an hour, a world record for a gas turbine train that still stands. Over six years of testing it made more than five thousand runs and covered about half a million kilometres. It passed three hundred kilometres an hour one hundred and seventy five times. One of its power cars is still preserved today, beside the railway at Bischheim, near Strasbourg.",
+   "shots": [
+    {
+     "photo": "TGV_001_Bischheim.jpg",
+     "zoom": "pan",
+     "credit": "Nicolas Target, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 120,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "Montigny_en_Ostrevant___Train_traversant_la_gare__C_.ogv",
+     "start": 7,
+     "credit": "Jérémy-Günther-Heinz Jähnick, public domain",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Then, in 1973, the oil crisis struck. Fuel prices soared, and a fast train that burned fuel no longer made sense. The project switched to electricity, and the production TGV was redesigned to draw its power from overhead wires.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 24,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 33,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 205,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "chapter": "Paris to Lyon",
+   "say": "The first new line was built between Paris and Lyon, one of the busiest routes in France. The LGV Sud Est was four hundred and nine kilometres long, and it had no tunnels at all. Instead of boring through the hills, it climbed straight over them, on gradients as steep as three and a half percent. A light, powerful train at speed could simply sweep up and over the top.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 75,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 610,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 103,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Before it opened, on the twenty sixth of February 1981, TGV set number sixteen reached three hundred and eighty kilometres an hour on the new line, a world record. That September, the first passengers boarded. The new trains, known as the TGV Sud Est, cut the journey from Paris to Lyon to two hours and forty minutes, and once the whole line was finished in 1983, to about two hours. The line was designed for three hundred kilometres an hour, and in 2019 it carried about fifty two million passengers.",
+   "shots": [
+    {
+     "photo": "141_R_et_TGV_Montereau_mai_1987.jpg",
+     "zoom": "pan",
+     "credit": "Didier Duforest, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 299,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.5
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 12,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "It was a success from the start. In its first ten months, about ten million people rode the new trains. Some TGVs even carried the post. Painted in the yellow of La Poste, the French postal service, they carried mail until their last run in June 2015.",
+   "shots": [
+    {
+     "photo": "TGV_Sud_Est_Postal___Bifurcation_de_Crisenoy.jpg",
+     "zoom": "in",
+     "credit": "Florian Fèvre, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 86,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 20,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 145,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "chapter": "How it works",
+   "say": "Part of the secret of the TGV is in the way it is built. On most trains, every carriage has two sets of wheels of its own. On a TGV, the carriages share them. Between each pair of carriages sits a single bogie, a frame of wheels that both carriages rest on. The whole train becomes one long, stiff unit. It rides smoothly, and if something goes wrong, the carriages are far more likely to stay upright and in line.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 155,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 112,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "TGV_passing_through_Haute_Picardie_station.webm",
+     "start": 6,
+     "credit": "Daniel Case, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.7
+    }
+   ]
+  },
+  {
+   "say": "A classic TGV has a power car at each end, drawing electricity from the overhead wire, with the passengers riding in between. In everyday service, TGVs now run at up to three hundred and twenty kilometres an hour.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 245,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 299,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.5
+    }
+   ]
+  },
+  {
+   "say": "At three hundred kilometres an hour, a driver cannot read signals beside the track. They would flash past far too quickly. So on the high speed lines, the signals are sent through the rails instead, and shown on a panel in the cab, together with the speed the driver may run.",
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 40,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 140,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The result is one of the best safety records of any railway. In normal service at high speed, no passenger has ever been killed in a TGV accident.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 316,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 320,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 200,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "West, north and under the sea",
+   "say": "Next came the LGV Atlantique, heading west from Paris towards Brittany and Bordeaux. In 1990, on that line, TGV Atlantique unit three hundred and twenty five reached five hundred and fifteen point three kilometres an hour, another world record.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 70,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 225,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "say": "In 1993, the LGV Nord opened, three hundred and thirty three kilometres from Paris towards Lille and the Channel. It crosses the open farmland of Picardy, where its lonely station in the fields, Haute Picardie, is nicknamed the station of the beets. Many trains race straight through without stopping.",
+   "shots": [
+    {
+     "clip": "TGV_passing_through_Haute_Picardie_station.webm",
+     "start": 5,
+     "credit": "Daniel Case, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.6
+    },
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 160,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "In 1994, the line was joined to the Channel Tunnel, and Eurostar, a TGV built to run under the sea, began carrying passengers to London. The tunnel is about fifty kilometres long, and most of it runs beneath the sea bed. Today Paris to London takes about two hours and fifteen minutes. Red Thalys trains, another member of the family, linked Paris with Brussels, now about an hour and twenty minutes away.",
+   "shots": [
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 634,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 112,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 272,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 37,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.5
+    }
+   ]
+  },
+  {
+   "say": "As the trains filled up, SNCF built them taller. The TGV Duplex, first built in the mid nineteen nineties, has two decks, so it carries more people in a train of the same length.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 163,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 45,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 12,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 642,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Five hundred and seventy four",
+   "say": "In 2007 came the fastest run of all. Engineers took two power cars from TGV set four thousand four hundred and two and three double deck carriages, fitted bigger wheels, and more than doubled the power. They called it V one fifty, for its target speed of one hundred and fifty metres every second. The trials were run jointly by SNCF, the French rail network and Alstom, the company that builds the TGV.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 192,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.7
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 212,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "say": "On the third of April 2007, on the new LGV Est towards Strasbourg, it reached five hundred and seventy four point eight kilometres an hour. That is nearly ten kilometres every minute, a world record for a train on conventional rails.",
+   "shots": [
+    {
+     "clip": "Montigny_en_Ostrevant___Train_traversant_la_gare__C_.ogv",
+     "start": 8,
+     "credit": "Jérémy-Günther-Heinz Jähnick, public domain",
+     "w": 1,
+     "speed": 0.6
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 139,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 674,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "In the cab",
+   "say": "So what does three hundred kilometres an hour look like from the front? This is the view from the cab of a TGV Réseau on the LGV Nord, between Paris and Lille, crossing over a motorway and onto the Verberie viaduct.",
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 44,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    },
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 96,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "At these speeds, every curve has to be wide and gentle, so the line sweeps across the countryside in long, smooth arcs, and the farms and villages slide past in silence.",
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 175,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 12,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 240,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Look at the panel in front of the driver. Two hundred and ninety seven, two hundred and ninety eight, two hundred and ninety nine kilometres an hour. That is more than eighty metres every second.",
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 295,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 0,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 315,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 60,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Across Europe",
+   "say": "The TGV was not Europe's first high speed railway. Italy opened the first part of its line from Florence to Rome in 1977. But the TGV set the pattern that others followed. Germany launched its Intercity Express in 1991, and German ICE trains now run into Paris on the LGV Est at three hundred and twenty kilometres an hour, while TGVs run on to Germany, Switzerland and Belgium.",
+   "shots": [
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 316,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 420,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 92,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Spain opened its first high speed line, from Madrid to Seville, in 1992, with trains based on the TGV. Today Spain has the largest high speed network in Europe, and double deck Ouigo trains from France now race across Spain too. Beyond Europe, trains built on TGV ideas run in South Korea, in Morocco and in the United States.",
+   "shots": [
+    {
+     "photo": "Three_trains_at_Atocha.jpg",
+     "zoom": "pan",
+     "credit": "CuboTriangolare, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 612,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 262,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "LGV_Nord___Viaduc_de_Verberie_968383d3.webm",
+     "start": 255,
+     "credit": "NB80, CC BY-SA 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "The TGV today",
+   "say": "Today about two thousand eight hundred kilometres of high speed line fan out across France, and TGVs carry on along ordinary tracks to many more towns beyond them. In 2003 the TGV carried its one billionth passenger, and in 2025 it carried about one hundred and sixty eight million people in a single year.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 92,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 228,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 131,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The trains have new names too. Since 2017 the main service has been called inOui, and Ouigo runs cheaper, no frills trains with the same double deck sets.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 46,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.7
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 186,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 663,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "say": "And a new generation has arrived. The TGV M, built by Alstom, can carry up to seven hundred and forty passengers and is designed to use about a fifth less energy. It began carrying passengers in November 2026.",
+   "shots": [
+    {
+     "clip": "2026_10_05_passage_de_la_rame_TGV_M_1021_0e97e1b0.webm",
+     "start": 13,
+     "credit": "Florian Cuny, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "photo": "TGV_M_Nouvelle_G_n_ration_1011_et_TGV_Du_4dd2d658.jpg",
+     "zoom": "in",
+     "credit": "Trainsandstations, CC BY 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "2026_10_05_passage_de_la_rame_TGV_M_1021_0e97e1b0.webm",
+     "start": 1,
+     "credit": "Florian Cuny, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Outro",
+   "say": "From a gas turbine prototype to a train that touched five hundred and seventy four kilometres an hour, the TGV turned the long journeys of France into a morning's ride. Would you take the TGV or fly? Tell me in the comments, and if you enjoyed this journey, subscribe and follow World on Rails for the next one.",
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 60,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 185,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 327,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 222,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  }
+ ],
+ "lexicon": {
+  "tgv": "t ˌ i d ʒ ˌ i v ˈ i",
+  "sncf": "ˌ ɛ s ˌ ɛ n s ˌ i ˈ ɛ f",
+  "lgv": "ˌ ɛ l d ʒ ˌ i v ˈ i",
+  "inoui": "ɪ n w ˈ i",
+  "ouigo": "w ˈ i ɡ O",
+  "frelon": "f ɹ ə l ˈ ɔ n",
+  "verberie": "v ɛ ɹ b ə ɹ ˈ i",
+  "picardie": "p ˌ i k ɑ ɹ d ˈ i",
+  "picardy": "p ˈ ɪ k ə ɹ d i",
+  "thalys": "t ɑ l ˈ i s",
+  "réseau": "ɹ e z ˈ O",
+  "alstom": "ˈ æ l s t ə m",
+  "grande": "ɡ ɹ ˈ ɑ n d",
+  "vitesse": "v i t ˈ ɛ s",
+  "poste": "p ˈ ɔ s t",
+  "sud": "s ˈ u d",
+  "est": "ˈ ɛ s t"
+ }
+}

@@ -1,0 +1,16 @@
+clip|France TGV high speed trains.webm
+clip|TGVs, ICE 3 and V250.webm
+clip|LGV Nord – Viaduc de Verberie.webm
+clip|TGV passing through Haute-Picardie station.webm
+clip|2026-10-05 passage de la rame TGV-M 1021 acheminée à la gare de Nancy.webm
+clip|Montigny-en-Ostrevant - Train traversant la gare (C).ogv
+photo|TGV 001 (Bischheim-Strasbourg).JPG
+photo|TGV 001 Bischheim.jpg
+photo|TGV Sud-Est Postal - Bifurcation de Crisenoy.JPG
+photo|141-R et TGV Montereau mai 1987.jpg
+photo|TGV M Nouvelle Génération 1011 et TGV Duplex 226 à Marseille Saint-Charles.jpg
+photo|Three trains at Atocha.jpg
+# background music (calm, free licence), played in this order
+music|Beethoven, Sonata No. 8 in C Minor Pathetique, Op. 13 - II. Adagio cantabile.ogg
+music|Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg
+music|Mozart Piano Concerto 23 in A major, K 488, II Adagio. MYAC Symphony Orchestra, Amir Siraj.ogg
