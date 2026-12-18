@@ -236,7 +236,7 @@
    ]
   },
   {
-   "say": "The first trains, the ICE 1, had a power car at each end and ran at up to two hundred and eighty kilometres an hour. Sixty were built. In that first year, five point one million people rode the ICE. By 1995 it was twenty seven million, and by the year 2000, more than forty one million.",
+   "say": "The first trains, the ICE one, had a power car at each end and ran at up to two hundred and eighty kilometres an hour. Sixty were built. In that first year, five point one million people rode the ICE. By 1995 it was twenty seven million, and by the year two thousand, more than forty one million.",
    "shots": [
     {
      "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "say": "The ICE was designed to stand out. Every train is painted pale grey, with a red stripe along the bottom, a continuous black band of windows, and oval windows in the doors. More versions soon followed: forty six ICE 2 trains from 1996, and seventy one ICE T trains from 1999, with a top speed of two hundred and thirty kilometres an hour.",
+   "say": "The ICE was designed to stand out. Every train is painted pale grey, with a red stripe along the bottom, a continuous black band of windows, and oval windows in the doors. More versions soon followed: forty six ICE two trains from 1996, and seventy one ICE T trains from 1999, with a top speed of two hundred and thirty kilometres an hour.",
    "shots": [
     {
      "clip": "ICE_arrives_to_Duisburg_Hauptbahnhof_123322.webm",
@@ -300,7 +300,7 @@
   },
   {
    "chapter": "Eschede",
-   "say": "Then, on the third of June 1998, came the darkest day in the story of high speed rail. ICE 884, travelling from Munich to Hamburg, was running at about two hundred kilometres an hour near the village of Eschede, when a steel tyre on one of its wheels, weakened by metal fatigue, broke apart.",
+   "say": "Then, on the third of June 1998, came the darkest day in the story of high speed rail. ICE eight eight four, travelling from Munich to Hamburg, was running at about two hundred kilometres an hour near the village of Eschede, when a steel tyre on one of its wheels, weakened by metal fatigue, broke apart.",
    "shots": [
     {
      "clip": "Blick_aus_ICE_Lounge_durch_den_F_hrersta_b768347c.webm",
@@ -369,8 +369,8 @@
    ]
   },
   {
-   "chapter": "The ICE 3",
-   "say": "In 2000, a new generation arrived, the ICE 3. It has no locomotive at all. Its motors are spread out under the carriages along the whole train, so every part of it can carry passengers. It is certified for three hundred and thirty kilometres an hour, and on trial runs one reached three hundred and sixty eight. The first ICE 3 trains entered service in November 2000, between Cologne and Amsterdam. Some were built to run on four different European power systems, so they could cross into the Netherlands, Belgium and France.",
+   "chapter": "The ICE three",
+   "say": "In two thousand, a new generation arrived, the ICE three. It has no locomotive at all. Its motors are spread out under the carriages along the whole train, so every part of it can carry passengers. It is certified for three hundred and thirty kilometres an hour, and on trial runs one reached three hundred and sixty eight. The first ICE three trains entered service in November two thousand, between Cologne and Amsterdam. Some were built to run on four different European power systems, so they could cross into the Netherlands, Belgium and France.",
    "shots": [
     {
      "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
@@ -440,7 +440,7 @@
   },
   {
    "chapter": "Cologne to Frankfurt",
-   "say": "Its power was needed for a new line from Cologne to Frankfurt. Construction began in December 1995, and the first passengers rode the whole line on the first of August 2002. Its gradients reach four percent, too steep for many trains, but the ICE 3 can climb them at speed. The line is one hundred and eighty kilometres long, and it brings the two cities about an hour apart, with new stations at Montabaur and Limburg Sued along the way, and a long distance station right at Frankfurt airport, opened in 1999. Up to fifteen thousand people worked on it, and it cost about six billion euros.",
+   "say": "Its power was needed for a new line from Cologne to Frankfurt. Construction began in December 1995, and the first passengers rode the whole line on the first of August 2002. Its gradients reach four percent, too steep for many trains, but the ICE three can climb them at speed. The line is one hundred and eighty kilometres long, and it brings the two cities about an hour apart, with new stations at Montabaur and Limburg Sued along the way, and a long distance station right at Frankfurt airport, opened in 1999. Up to fifteen thousand people worked on it, and it cost about six billion euros.",
    "shots": [
     {
      "clip": "Bahnhof_Limburg_S_d___Fahrt_eines_ICE3_n_ef086471.webm",
@@ -585,7 +585,7 @@
   },
   {
    "chapter": "The newest trains",
-   "say": "In 2017, after trials with passengers that began in October 2016, came the ICE 4, built by Siemens, with a top speed of up to two hundred and sixty five kilometres an hour. One hundred and thirty seven were built, and the longest, with thirteen carriages, is three hundred and seventy four metres long and has nine hundred and eighteen seats.",
+   "say": "In 2017, after trials with passengers that began in October 2016, came the ICE four, built by Siemens, with a top speed of up to two hundred and sixty five kilometres an hour. One hundred and thirty seven were built, and the longest, with thirteen carriages, is three hundred and seventy four metres long and has nine hundred and eighteen seats.",
    "shots": [
     {
      "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_9983948f.webm",
@@ -603,7 +603,7 @@
    ]
   },
   {
-   "say": "Since 2022, the ICE 3 neo has joined the fleet, with ninety ordered, running at up to three hundred and twenty kilometres an hour. It belongs to the Velaro family built by Siemens, and Velaro trains now run in Spain, China, Russia, Turkey, and under the English Channel.",
+   "say": "Since 2022, the ICE three neo has joined the fleet, with ninety ordered, running at up to three hundred and twenty kilometres an hour. It belongs to the Velaro family built by Siemens, and Velaro trains now run in Spain, China, Russia, Turkey, and under the English Channel.",
    "shots": [
     {
      "clip": "ICE_3_neo_8039_auf_Strecke_Hannover_Hameln.webm",
@@ -797,6 +797,7 @@
   }
  ],
  "lexicon": {
+  "ice": "ˌ I s ˌ i ˈ i",
   "wuerzburg": "v ˈ ʊ ɹ t s b ʊ ɹ ɡ",
   "landruecken": "l ˈ ɑ n t ɹ ʊ k ə n",
   "eschede": "ˈ ɛ ʃ ə d ə",
