@@ -60,7 +60,7 @@
    ]
   },
   {
-   "say": "A white train comes racing out of the French countryside at close to three hundred kilometres an hour. A few seconds later it is gone, and the fields are quiet again. This is the TGV, the train à grande vitesse, which simply means high speed train.",
+   "say": "A white train comes racing out of the French countryside at close to three hundred kilometres an hour. A few seconds later it is gone, and the fields are quiet again. This is the TGV, the train a grande vitesse, which simply means high speed train.",
    "shots": [
     {
      "clip": "France_TGV_high_speed_trains.webm",
@@ -86,10 +86,11 @@
      "w": 1
     },
     {
-     "clip": "TGVs__ICE_3_and_V250.webm",
-     "start": 600,
-     "credit": "francis vlijter, CC BY 3.0",
-     "w": 1
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 316,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.8
     },
     {
      "clip": "France_TGV_high_speed_trains.webm",
@@ -199,10 +200,11 @@
      "w": 1
     },
     {
-     "clip": "TGVs__ICE_3_and_V250.webm",
-     "start": 610,
-     "credit": "francis vlijter, CC BY 3.0",
-     "w": 1
+     "clip": "France_TGV_high_speed_trains.webm",
+     "start": 162,
+     "credit": "ditjebali azzabi, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
     },
     {
      "clip": "France_TGV_high_speed_trains.webm",
@@ -650,7 +652,7 @@
     },
     {
      "clip": "TGVs__ICE_3_and_V250.webm",
-     "start": 612,
+     "start": 650,
      "credit": "francis vlijter, CC BY 3.0",
      "w": 1
     },
