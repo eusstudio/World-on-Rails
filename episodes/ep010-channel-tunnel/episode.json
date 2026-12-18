@@ -75,5 +75,9 @@
    "cx": 0.5
   }
  ],
- "lexicon": {}
+ "lexicon": {
+  "eurostar": "j ˈ ʊ ɹ O s t ɑ ɹ",
+  "folkestone": "f ˈ O k s t ə n",
+  "le": "l ə"
+ }
 }
