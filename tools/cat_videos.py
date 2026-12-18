@@ -43,6 +43,13 @@ for a in sys.argv[2:]:
     print(f"\n## {a}", flush=True)
     if a.startswith("search:"):
         j = get(dict(INFO, generator="search", gsrsearch=a[7:] + " filetype:video", gsrnamespace=6, gsrlimit=50)); show(j.get("query", {}).get("pages", []), "search")
+    elif a.startswith("meta:"):
+        j = get(dict(action="query", prop="imageinfo", iiprop="extmetadata|size", titles="File:" + a[5:], format="json", formatversion=2))
+        for p in j.get("query", {}).get("pages", []):
+            ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})
+            print("M |", p.get("title"), "|", ii.get("width"), "x", ii.get("height"), "| missing" if p.get("missing") else "")
+            for k in ("Artist", "Credit", "LicenseShortName", "UsageTerms", "ImageDescription", "DateTimeOriginal", "AttributionRequired", "Attribution"):
+                if k in m: print("M |   ", k, ":", re.sub(r"<[^>]+>", "", str(m[k].get("value", ""))).strip()[:400].replace("\n", " "))
     elif a.startswith("prefix:"):
         j = get(dict(action="query", list="allcategories", acprefix=a[7:].replace("Category:", ""), aclimit=500, format="json"))
         for c in j.get("query", {}).get("allcategories", []): print("C |", c["*"])
