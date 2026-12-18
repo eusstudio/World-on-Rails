@@ -1,0 +1,30 @@
+{
+ "flag": "AT",
+ "title": "Austria's Steam Cog Train",
+ "headline": "SINCE 1889",
+ "claims": [
+  "Europe's Oldest Steam Cog Line!",
+  "Still Steam Only!"
+ ],
+ "question": "How Does It Climb {a 16% Slope}?",
+ "source": {
+  "clip": "Achenseebahn locomotive Hannah (1).webm",
+  "t": 16
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.55,
+   0.62
+  ]
+ ]
+}

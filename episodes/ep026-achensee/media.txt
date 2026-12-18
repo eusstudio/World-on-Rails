@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Achenseebahn locomotive Hannah (1).webm|0|37
+clip|Achenseebahn locomotive Hannah (2).webm|0|38
+photo|Achenseebahn Zug.jpg|ach_lake.jpg
+photo|Zahnstange Achenseebahn.jpg|ach_rack.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Schubert's Impromptu no. 2 in A-flat major, D.935 - Chiara Bertoglio.ogg|0
