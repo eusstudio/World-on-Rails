@@ -1,0 +1,116 @@
+{
+ "tag": "MOUNTAIN RAILWAYS #7",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Into the Eiger",
+   "say": "This red train climbs from green Alpine meadows straight into the heart of the mighty Eiger.",
+   "cap": "This red train climbs from green Alpine meadows straight into the heart of the mighty Eiger.",
+   "kind": "clip",
+   "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
+   "start": 207,
+   "credit": "Jontsa73, CC BY 3.0",
+   "cx": 0.62
+  },
+  {
+   "img": "jb_eiger.jpg",
+   "credit": "LiLaLu13, CC BY-SA 4.0",
+   "head": "The Jungfrau Railway",
+   "kind": "photo",
+   "kb": [
+    [
+     0.55,
+     0.6,
+     1.0
+    ],
+    [
+     0.6,
+     0.68,
+     1.2
+    ]
+   ],
+   "say": "It is the Jungfrau Railway in Switzerland. It sets off from Kleine Scheidegg, at over two thousand metres.",
+   "cap": "It is the Jungfrau Railway in Switzerland. It sets off from Kleine Scheidegg, at over 2,000 metres."
+  },
+  {
+   "head": "Inside the mountain",
+   "say": "About eighty percent of the line runs inside the mountains, with one tunnel more than seven kilometres long.",
+   "cap": "About 80% of the line runs inside the mountains, with one tunnel more than 7 km long.",
+   "kind": "clip",
+   "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
+   "start": 76,
+   "credit": "Jontsa73, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "img": "jb_eismeer.jpg",
+   "credit": "Hansueli Krapf, CC BY-SA 3.0",
+   "head": "A window on the ice",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.35,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "say": "Deep inside the Eiger, windows at Eismeer station look out over a sea of ice.",
+   "cap": "Deep inside the Eiger, windows at Eismeer station look out over a sea of ice."
+  },
+  {
+   "head": "16 years of work",
+   "say": "Digging and building it took sixteen years, finishing in nineteen twelve.",
+   "cap": "Digging and building it took 16 years, finishing in 1912.",
+   "kind": "clip",
+   "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
+   "start": 91,
+   "credit": "Jontsa73, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "3,454 metres",
+   "say": "Its top station opened on the first of August, at three thousand four hundred and fifty four metres.",
+   "cap": "Its top station opened on 1 August 1912, at 3,454 metres.",
+   "kind": "clip",
+   "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
+   "start": 213,
+   "credit": "Jontsa73, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Top of Europe",
+   "say": "More than a century later, it is still the highest railway station in Europe.",
+   "cap": "More than a century later, it is still the highest railway station in Europe.",
+   "kind": "clip",
+   "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
+   "start": 218,
+   "credit": "Jontsa73, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride to the top of Europe? Subscribe and follow, and come explore more record breaking railways with us.",
+   "cap": "Would you ride to the top of Europe? Subscribe and follow, and come explore more record-breaking railways with us.",
+   "kind": "clip",
+   "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
+   "start": 237,
+   "credit": "Jontsa73, CC BY 3.0",
+   "cx": 0.45
+  }
+ ],
+ "lexicon": {
+  "jungfrau": "j ˈ ʊ ŋ f ɹ W",
+  "jungfraujoch": "j ˈ ʊ ŋ f ɹ W j ˌ ɔ k",
+  "eiger": "ˈ I ɡ ə ɹ",
+  "eismeer": "ˈ I s m ˌ ɛ ɹ",
+  "kleine": "k l ˈ I n ə",
+  "scheidegg": "ʃ ˈ I d ɛ ɡ"
+ }
+}

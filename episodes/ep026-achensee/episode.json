@@ -1,0 +1,92 @@
+{
+ "tag": "MOUNTAIN RAILWAYS #8",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Steam since 1889",
+   "say": "This little steam engine has been climbing an Austrian mountainside since eighteen eighty nine.",
+   "cap": "This little steam engine has been climbing an Austrian mountainside since 1889.",
+   "kind": "clip",
+   "clip": "Achenseebahn_locomotive_Hannah__1_.mp4",
+   "start": 13,
+   "credit": "The wub, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "img": "ach_lake.jpg",
+   "credit": "Frank Nowotny, CC BY-SA 4.0",
+   "head": "Up to the lake",
+   "kind": "photo",
+   "kb": [[0.6, 0.55, 1.0], [0.68, 0.62, 1.2]],
+   "say": "It is the Achensee Railway in Tyrol. It runs almost seven kilometres, from Jenbach up to the Achensee lake.",
+   "cap": "It is the Achensee Railway in Tyrol. It runs almost 7 km, from Jenbach up to the Achensee lake."
+  },
+  {
+   "img": "ach_rack.jpg",
+   "credit": "Hermann Hammer, CC0",
+   "head": "A ladder of teeth",
+   "kind": "photo",
+   "kb": [[0.5, 0.5, 1.0], [0.55, 0.5, 1.25]],
+   "say": "On the steep part, a toothed Riggenbach rack lets the engine climb slopes of up to sixteen percent.",
+   "cap": "On the steep part, a toothed Riggenbach rack lets the engine climb slopes of up to 16%."
+  },
+  {
+   "head": "Europe's oldest",
+   "say": "It is Europe's oldest steam cog railway, and to this day it runs only steam engines.",
+   "cap": "It is Europe's oldest steam cog railway, and to this day it runs only steam engines.",
+   "kind": "clip",
+   "clip": "Achenseebahn_locomotive_Hannah__1_.mp4",
+   "start": 20,
+   "credit": "The wub, CC BY-SA 4.0",
+   "cx": 0.42
+  },
+  {
+   "head": "Built in Vienna",
+   "say": "Its engines were built in Vienna in eighteen eighty eight and eighteen eighty nine.",
+   "cap": "Its engines were built in Vienna in 1888 and 1889.",
+   "kind": "clip",
+   "clip": "Achenseebahn_locomotive_Hannah__2_.mp4",
+   "start": 3,
+   "credit": "The wub, CC BY-SA 4.0",
+   "cx": 0.62
+  },
+  {
+   "head": "Meet Hannah",
+   "say": "This one, number four, is called Hannah. It was rebuilt from old parts and returned to the line in two thousand eight.",
+   "cap": "This one, number 4, is called Hannah. It was rebuilt from old parts and returned to the line in 2008.",
+   "kind": "clip",
+   "clip": "Achenseebahn_locomotive_Hannah__1_.mp4",
+   "start": 1,
+   "credit": "The wub, CC BY-SA 4.0",
+   "cx": 0.38
+  },
+  {
+   "head": "Saved in 2020",
+   "say": "When the old company went bankrupt in twenty twenty, a new one took over, and the steam trains still run.",
+   "cap": "When the old company went bankrupt in 2020, a new one took over, and the steam trains still run.",
+   "kind": "clip",
+   "clip": "Achenseebahn_locomotive_Hannah__2_.mp4",
+   "start": 14,
+   "credit": "The wub, CC BY-SA 4.0",
+   "cx": 0.62
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you hop aboard? Subscribe and follow, and come along for more charming little railways from all over the world.",
+   "cap": "Would you hop aboard? Subscribe and follow, and come along for more charming little railways from all over the world.",
+   "kind": "clip",
+   "clip": "Achenseebahn_locomotive_Hannah__1_.mp4",
+   "start": 26,
+   "credit": "The wub, CC BY-SA 4.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {
+  "achensee": "ˈ ɑ k ə n z ˌ A",
+  "jenbach": "j ˈ ɛ n b ɑ k",
+  "tyrol": "t ɪ ɹ ˈ O l",
+  "riggenbach": "ɹ ˈ ɪ ɡ ə n b ɑ k"
+ }
+}

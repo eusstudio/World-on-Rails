@@ -4,6 +4,6 @@
 clip|Hsb brocken pfingsten 2023.webm|0|37
 clip|Brockenbahn 2013-08-01.webm|0|660
 clip|Selketalbahn Abfahrt V.webm|0|40
-photo|99 236 storming the Brocken at Goetheweg. - panoramio.jpg|br_goetheweg.jpg
+photo|99 6101 Brockenbahn Schierke 17.5.2014.jpg|br_schierke.jpg
 # background music (soothing, free licence, a different track for every Short)
 music|Schubert's Impromptu no. 3 in G-flat major, D.899 - Chiara Bertoglio.ogg|0

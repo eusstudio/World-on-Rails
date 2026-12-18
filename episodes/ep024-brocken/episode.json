@@ -25,20 +25,20 @@
    "cx": 0.38
   },
   {
-   "img": "br_goetheweg.jpg",
-   "credit": "simon tunstall, CC BY 3.0",
+   "img": "br_schierke.jpg",
+   "credit": "Markus Trienke, CC BY-SA 2.0",
    "head": "Steam only",
    "kind": "photo",
    "kb": [
     [
      0.5,
-     0.5,
+     0.42,
      1.0
     ],
     [
      0.5,
-     0.52,
-     1.2
+     0.48,
+     1.15
     ]
    ],
    "say": "Every regular train on this line is pulled by steam, up to a station at eleven hundred and twenty five metres.",
