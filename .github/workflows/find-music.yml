@@ -55,13 +55,8 @@ jobs:
         env: { WORDS: "${{ inputs.words }}" }
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
-          python3 -m pip install -q numpy
+          python3 -m pip install -q numpy pillow
           name="${WORDS%%|*}"
           python3 -c "import sys; sys.path.insert(0,'tools'); import fetch_media as F; F.get(sys.argv[1], '/tmp/src.bin')" "$name"
-          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,pix_fmt,width,height,color_space,color_transfer,color_primaries,color_range:stream_side_data_list -of compact /tmp/src.bin
           ffmpeg -v error -y -ss 0 -t 12 -i /tmp/src.bin -an -vf "scale=-2:'min(2160,ih)'" -c:v libx264 -crf 16 -preset veryfast /tmp/c.mp4
-          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,pix_fmt,width,height,color_space,color_transfer -of compact /tmp/c.mp4
-          for f in /tmp/src.bin /tmp/c.mp4; do echo "YAVG $f: $(ffmpeg -v error -ss 3 -i $f -frames:v 1 -vf signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=- -f null - | tail -1)"; done
-          python3 -c "import sys; sys.path.insert(0,'pipeline'); import look as L; print('FILTER', repr(L.clip_filter('/tmp/c.mp4', 2, 6)))"
-          ffmpeg -v error -y -ss 2 -t 1 -i /tmp/c.mp4 -vf "fps=30,scale=-2:3840:flags=lanczos,crop=2160:3840:(iw-2160)*0.5:0" -q:v 3 /tmp/f%03d.jpg
-          echo "JPG YAVG: $(ffmpeg -v error -i /tmp/f001.jpg -vf signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=- -f null - | tail -1)"
+          python3 tools/s2_dbg.py /tmp/c.mp4
