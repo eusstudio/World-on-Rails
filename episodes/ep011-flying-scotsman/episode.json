@@ -1,0 +1,92 @@
+{
+ "tag": "STEAM LEGENDS #2",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "The most famous steam engine?",
+   "say": "This could be the most famous steam locomotive in the world, and after a hundred years, it still runs.",
+   "cap": "This could be the most famous steam locomotive in the world, and after 100 years, it still runs.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 17,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.6
+  },
+  {
+   "head": "Built in 1923",
+   "say": "Meet the Flying Scotsman, built in nineteen twenty three at Doncaster, to a design by Nigel Gresley.",
+   "cap": "Meet the Flying Scotsman, built in 1923 at Doncaster, to a design by Nigel Gresley.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 140,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Non-stop to Edinburgh",
+   "say": "On the first of May, nineteen twenty eight, it hauled the first train to run from London to Edinburgh without stopping, three hundred and ninety two miles.",
+   "cap": "On 1 May 1928, it hauled the first train to run from London to Edinburgh without stopping, 392 miles.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 1385,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "100 mph",
+   "say": "In nineteen thirty four, it became the first steam locomotive officially recorded at one hundred miles an hour.",
+   "cap": "In 1934, it became the first steam locomotive officially recorded at 100 mph.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 1343,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "A world record",
+   "say": "On a tour of Australia, it ran four hundred and twenty two miles without stopping, a record for steam.",
+   "cap": "On a tour of Australia, it ran 422 miles without stopping, a record for steam.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 196,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.35
+  },
+  {
+   "head": "Saved for the nation",
+   "say": "In two thousand and four, Britain's National Railway Museum bought it for two point three million pounds.",
+   "cap": "In 2004, Britain's National Railway Museum bought it for £2.3 million.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 162,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "100 years young",
+   "say": "After a long restoration it returned in twenty sixteen, and in twenty twenty three it turned one hundred.",
+   "cap": "After a long restoration it returned in 2016, and in 2023 it turned 100.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 1280,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.85
+  },
+  {
+   "head": "Would you ride behind it?",
+   "say": "Would you ride behind it? Subscribe and follow, and let us chase the next great train together.",
+   "cap": "Would you ride behind it? Subscribe and follow, and let us chase the next great train together.",
+   "kind": "clip",
+   "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
+   "start": 1398,
+   "credit": "Colin Prosser, CC BY 3.0",
+   "cx": 0.6
+  }
+ ],
+ "lexicon": {
+  "gresley": "ɡ ɹ ˈ ɛ z l i",
+  "nigel": "n ˈ I ʤ ə l"
+ }
+}
