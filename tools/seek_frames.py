@@ -13,7 +13,10 @@ pre = sys.argv[1]
 f = ImageFont.truetype("fonts/Inter-Bold.otf", 26)
 for n, item in enumerate(sys.argv[2:], 1):
     p = item.split("|"); name = p[0]
-    ii = info(name); url = ii["url"]
+    ii = info(name)
+    import time as _t; t0 = _t.time()
+    sys.path.insert(0, "tools"); import fetch_media; fetch_media.get(name, "/tmp/full.bin"); url = "/tmp/full.bin"
+    print("downloaded in", int(_t.time() - t0), "s", flush=True)
     d = float(ii.get("duration") or 0)
     st = float(p[1]) if len(p) > 1 else 0.0
     ln = float(p[2]) if len(p) > 2 else (d - st)
@@ -25,7 +28,7 @@ for n, item in enumerate(sys.argv[2:], 1):
         out = f"/tmp/sf_{i}.png"
         import time
         for tries in range(5):
-            r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA, "-ss", f"{t:.2f}", "-i", url, "-frames:v", "1",
+            r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", url, "-frames:v", "1",
                                 "-vf", "scale=480:-2", out], capture_output=True, text=True, timeout=240)
             if "429" not in r.stderr: break
             time.sleep(15 * (tries + 1))
@@ -34,11 +37,10 @@ for n, item in enumerate(sys.argv[2:], 1):
         if i < 3 or not ok:
             import numpy as np
             print("frame", i, int(t), "rc", r.returncode, "mean", float(np.asarray(im).mean()), r.stderr[-300:].replace("\n", " / "), flush=True)
-        time.sleep(1.5)
         dr = ImageDraw.Draw(im); dr.rectangle((0, 0, 110, 34), fill=(0, 0, 0)); dr.text((6, 3), f"{int(t)}s", font=f, fill=(255, 220, 0))
         tiles.append(im)
         if os.path.exists(out): os.remove(out)
     w, h = tiles[0].size; cols = 6; rows = (k + cols - 1) // cols
     sheet = Image.new("RGB", (cols * w, rows * h))
     for i, im in enumerate(tiles): sheet.paste(im.resize((w, h)), ((i % cols) * w, (i // cols) * h))
-    sheet.save(f"{pre}_{n}.jpg", quality=85)
+    sheet.save(f"{pre}_{n}.jpg", quality=85); os.remove("/tmp/full.bin")
