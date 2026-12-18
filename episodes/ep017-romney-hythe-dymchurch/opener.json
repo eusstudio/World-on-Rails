@@ -1,0 +1,30 @@
+{
+ "flag": "GB",
+ "title": "England's Tiny Railway",
+ "headline": "15 INCHES",
+ "claims": [
+  "Real Steam, Real Passengers!",
+  "One Third Full Size!"
+ ],
+ "question": "Why Build {a Mini Main Line}?",
+ "source": {
+  "clip": "\"Black Prince\" at New Romney.webm",
+  "t": 7
+ },
+ "crop": [
+  0.45,
+  0.55,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.5,
+   0.62
+  ]
+ ]
+}

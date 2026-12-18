@@ -1,0 +1,89 @@
+{
+ "tag": "CITY RAILWAYS #2",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Trains in the sky",
+   "say": "In Chicago, many trains do not run under the city. They run above it, on steel tracks high over the streets.",
+   "cap": "In Chicago, many trains do not run under the city. They run above it, on steel tracks high over the streets.",
+   "kind": "clip",
+   "clip": "Rush_hour_rapid_transit_in_Chicago.mp4",
+   "start": 0,
+   "credit": "Steven Vance, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Since 1892",
+   "say": "This is the Chicago L, short for elevated. Its first line opened in eighteen ninety two, pulled by a steam engine.",
+   "cap": "This is the Chicago 'L', short for elevated. Its first line opened in 1892, pulled by a steam engine.",
+   "kind": "clip",
+   "clip": "Chicago_Hochbahn_Green_Line_City_Metro_C_221ee44f.mp4",
+   "start": 7,
+   "credit": "ASOLTEC, CC BY 3.0",
+   "cx": 0.42
+  },
+  {
+   "head": "Older than most",
+   "say": "It is the second oldest rapid transit system in the Americas, after New York's elevated lines.",
+   "cap": "It is the second oldest rapid transit system in the Americas, after New York's elevated lines.",
+   "kind": "clip",
+   "clip": "Rush_hour_rapid_transit_in_Chicago.mp4",
+   "start": 38,
+   "credit": "Steven Vance, CC BY 3.0",
+   "cx": 0.55
+  },
+  {
+   "head": "The Union Loop",
+   "say": "In eighteen ninety seven a ring of elevated track opened around downtown, called the Union Loop.",
+   "cap": "In 1897 a ring of elevated track opened around downtown, called the Union Loop.",
+   "kind": "clip",
+   "clip": "Chicago_Hochbahn_Green_Line_City_Metro_C_221ee44f.mp4",
+   "start": 0,
+   "credit": "ASOLTEC, CC BY 3.0",
+   "cx": 0.4
+  },
+  {
+   "head": "146 stations",
+   "say": "Today eight lines serve one hundred and forty six stations, on more than one hundred and sixty kilometres of route.",
+   "cap": "Today 8 lines serve 146 stations, on more than 160 km of route.",
+   "kind": "clip",
+   "clip": "Leaving_Chicago_Downtown_Train_Cab_ride__USA__4K_HD.mp4",
+   "start": 102,
+   "credit": "RailfansOfficial, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "It never sleeps",
+   "say": "The Red and Blue Lines never stop. They run twenty four hours a day.",
+   "cap": "The Red and Blue Lines never stop. They run 24 hours a day.",
+   "kind": "clip",
+   "clip": "Leaving_Chicago_Downtown_Train_Cab_ride__USA__4K_HD.mp4",
+   "start": 51,
+   "credit": "RailfansOfficial, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Half a million rides",
+   "say": "On a typical weekday, riders take almost half a million trips on it.",
+   "cap": "On a typical weekday, riders take almost half a million trips on it.",
+   "kind": "clip",
+   "clip": "Rush_hour_rapid_transit_in_Chicago.mp4",
+   "start": 51,
+   "credit": "Steven Vance, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride above the streets? Subscribe and follow, and keep exploring the world's great railways with us.",
+   "cap": "Would you ride above the streets? Subscribe and follow, and keep exploring the world's great railways with us.",
+   "kind": "clip",
+   "clip": "Rush_hour_rapid_transit_in_Chicago.mp4",
+   "start": 64,
+   "credit": "Steven Vance, CC BY 3.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {}
+}
