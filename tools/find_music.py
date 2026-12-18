@@ -15,9 +15,14 @@ def get(q):
     return {}
 for words in sys.argv[1:]:
     print(f"\n## {words}")
-    j = get(dict(action="query", generator="search", gsrsearch=words + " filetype:" + KIND, gsrnamespace=6, gsrlimit=25,
-                 prop="imageinfo|videoinfo", viprop="size|mediatype|extmetadata|dimensions", iiprop="size|extmetadata",
-                 iiextmetadatafilter="LicenseShortName|Artist", format="json", formatversion=2))
+    info = dict(prop="imageinfo|videoinfo", viprop="size|mediatype|extmetadata|dimensions", iiprop="size|extmetadata",
+                iiextmetadatafilter="LicenseShortName|Artist", format="json", formatversion=2, action="query")
+    if words.startswith("Category:"):   # files in a Commons category, plus its subcategories by name
+        sub = get(dict(action="query", list="categorymembers", cmtitle=words, cmtype="subcat", cmlimit=50, format="json"))
+        for c in sub.get("query", {}).get("categorymembers", []): print("   subcat |", c["title"])
+        j = get(dict(info, generator="categorymembers", gcmtitle=words, gcmtype="file", gcmlimit=50))
+    else:
+        j = get(dict(info, generator="search", gsrsearch=words + " filetype:" + KIND, gsrnamespace=6, gsrlimit=25))
     for p in sorted(j.get("query", {}).get("pages", []), key=lambda p: p.get("index", 0)):
         ii = (p.get("videoinfo") or p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})
         lic = m.get("LicenseShortName", {}).get("value", "?"); dur = ii.get("duration") or 0
