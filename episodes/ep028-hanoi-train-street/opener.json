@@ -1,0 +1,30 @@
+{
+ "flag": "VN",
+ "title": "Hanoi's Train Street",
+ "headline": "SINCE 1902",
+ "claims": [
+  "Trains Inches From Homes!",
+  "Cafés Right on the Tracks!"
+ ],
+ "question": "How Close Does {the Train} Come?",
+ "source": {
+  "clip": "Train street 20220807 120538.webm",
+  "t": 7
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.62,
+   0.6
+  ]
+ ]
+}

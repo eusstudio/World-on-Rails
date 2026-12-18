@@ -1,0 +1,109 @@
+{
+ "tag": "AMAZING RAILWAYS #2",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "A train in the street",
+   "say": "In Hanoi, Vietnam, a real train squeezes down a street so narrow it almost touches the houses.",
+   "cap": "In Hanoi, Vietnam, a real train squeezes down a street so narrow it almost touches the houses.",
+   "kind": "clip",
+   "clip": "Train_street_20220807_120538.mp4",
+   "start": 0,
+   "credit": "L. Shyamal, CC0",
+   "cx": 0.5
+  },
+  {
+   "head": "Inches away",
+   "say": "This is Hanoi's Train Street. The trains pass within inches of front doors, cafés and shops.",
+   "cap": "This is Hanoi's Train Street. The trains pass within inches of front doors, cafés and shops.",
+   "kind": "clip",
+   "clip": "Train_street_20220807_120538.mp4",
+   "start": 6,
+   "credit": "L. Shyamal, CC0",
+   "cx": 0.5
+  },
+  {
+   "head": "Built in 1902",
+   "say": "The French built this railway in nineteen oh two, when the tracks still ran far outside the city.",
+   "cap": "The French built this railway in 1902, when the tracks still ran far outside the city.",
+   "kind": "clip",
+   "clip": "Train_street_20220807_100622.mp4",
+   "start": 37,
+   "credit": "L. Shyamal, CC0",
+   "cx": 0.5
+  },
+  {
+   "head": "Railway families",
+   "say": "Railway workers' families have lived in these houses since nineteen fifty six.",
+   "cap": "Railway workers' families have lived in these houses since 1956.",
+   "kind": "clip",
+   "clip": "Train_street_20220807_100622.mp4",
+   "start": 1,
+   "credit": "L. Shyamal, CC0",
+   "cx": 0.5
+  },
+  {
+   "head": "Stools to the wall",
+   "say": "When a train comes, the cafés pull their stools back against the walls, and everyone steps aside.",
+   "cap": "When a train comes, the cafés pull their stools back against the walls, and everyone steps aside.",
+   "kind": "clip",
+   "clip": "Train_street_20220807_120538.mp4",
+   "start": 19,
+   "credit": "L. Shyamal, CC0",
+   "cx": 0.5
+  },
+  {
+   "img": "hanoi_flags.jpg",
+   "credit": "NKSTTSSHNVN, CC BY-SA 4.0",
+   "head": "20,000 photos",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.15
+    ]
+   ],
+   "say": "Social media made it famous. In September twenty nineteen alone, nearly twenty thousand photos were tagged with its name.",
+   "cap": "Social media made it famous. In September 2019 alone, nearly 20,000 photos were tagged with its name."
+  },
+  {
+   "img": "hanoi_tracks.jpg",
+   "credit": "Rod Waddington, CC BY-SA 2.0",
+   "head": "Closed, then open again",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "say": "For safety, officials closed it to visitors in twenty nineteen. In twenty twenty three, it opened to tourists again.",
+   "cap": "For safety, officials closed it to visitors in 2019. In 2023, it opened to tourists again."
+  },
+  {
+   "head": "Would you sit this close?",
+   "say": "Would you sit this close? Tap subscribe and follow, so you never miss the next train that takes our breath away.",
+   "cap": "Would you sit this close? Tap subscribe and follow, so you never miss the next train that takes our breath away.",
+   "kind": "clip",
+   "clip": "Train_street_20220807_120538.mp4",
+   "start": 62,
+   "credit": "L. Shyamal, CC0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {}
+}
