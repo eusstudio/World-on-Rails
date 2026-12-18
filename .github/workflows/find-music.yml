@@ -31,10 +31,10 @@ jobs:
           for item in "${S[@]}"; do
             n=$((n+1)); name="${item%%|*}"; ss=0; len=""
             if [[ "$item" == *"|"* ]]; then rest="${item#*|}"; ss="${rest%%|*}"; len="${rest#*|}"; fi
-            python3 -c "import sys; sys.path.insert(0,'tools'); import fetch_media as F; F.get(sys.argv[1], '/tmp/clip.bin')" "$name"
+            python3 -c "import sys; sys.path.insert(0,'tools'); import fetch_media as F; F.get(sys.argv[1], '/tmp/clip.bin')" "$name" || { sleep 60; python3 -c "import sys; sys.path.insert(0,'tools'); import fetch_media as F; F.get(sys.argv[1], '/tmp/clip.bin')" "$name"; } || { echo "SKIPPED frames_${GITHUB_RUN_ID}_$n: $name"; continue; }
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/clip.bin); echo "frames_${GITHUB_RUN_ID}_$n: $name: ${d}s $(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 /tmp/clip.bin)"
             [ -z "$len" ] && len=$(python3 -c "print(max(1.0, $d - $ss))")
             ffmpeg -v error -y -ss "$ss" -t "$len" -i /tmp/clip.bin -vf "fps=24/$len,scale=480:-2,drawtext=fontfile=fonts/Inter-Bold.otf:text='%{eif\\:t+$ss\\:d}s':x=8:y=8:fontsize=28:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 3 "/tmp/rv/review/frames_${GITHUB_RUN_ID}_$n.jpg"
           done
-          cd /tmp/rv && git add review && git commit -q -m "Contact sheets ${GITHUB_RUN_ID} [skip ci]"
+          cd /tmp/rv && git add review && git commit --allow-empty -q -m "Contact sheets ${GITHUB_RUN_ID} [skip ci]"
           for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
