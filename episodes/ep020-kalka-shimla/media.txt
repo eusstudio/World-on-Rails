@@ -1,0 +1,10 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Kalka Shimla Toy Train.webm|0|28
+clip|Kalka-Shimla train.webm|0|14
+photo|Toy Train Of Shimla.jpg|ksr_toytrain.jpg
+photo|A train passing though Barog Tunnel at Barog Railway Station, Himachal Pradesh.jpg|ksr_barog.jpg
+photo|Through the Shivaliks.jpg|ksr_shivaliks.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 9 in B major, Op. 32 No. 1 (Frank Levy).flac|0
