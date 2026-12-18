@@ -4,7 +4,7 @@ a red and a yellow brush claim; a red arrow at the train; a torn-paper box with 
 (part in red) and a big red question mark.
 
 EP/opener.json:
-  {"flag": "JP",                                   # JP CH US GB-SCT DE CN IN (or omit)
+  {"flag": "JP",                                   # JP CH US GB-SCT GB DE CN IN FR TH NO HK BR (or omit)
    "title": "Japan's Bullet Train",
    "headline": "60 YEARS",
    "claims": ["0 Crash Deaths!", "Billions of Riders!"],        # red brush (white text), yellow brush (black text)
@@ -129,6 +129,30 @@ def flag(code, w=170, h=114):
     elif code == "GB-SCT":
         d.rectangle([0, 0, w, h], fill=(0, 94, 184)); t = h * 0.2
         d.line([(0, 0), (w, h)], fill=WHITE, width=int(t)); d.line([(0, h), (w, 0)], fill=WHITE, width=int(t))
+    elif code == "GB":
+        d.rectangle([0, 0, w, h], fill=(1, 33, 105)); t = h * 0.2
+        d.line([(0, 0), (w, h)], fill=WHITE, width=int(t)); d.line([(0, h), (w, 0)], fill=WHITE, width=int(t))
+        d.line([(0, 0), (w, h)], fill=(200, 16, 46), width=int(t * 0.35)); d.line([(0, h), (w, 0)], fill=(200, 16, 46), width=int(t * 0.35))
+        d.rectangle([w / 2 - h / 6, 0, w / 2 + h / 6, h], fill=WHITE); d.rectangle([0, h / 3, w, 2 * h / 3], fill=WHITE)
+        d.rectangle([w / 2 - h / 10, 0, w / 2 + h / 10, h], fill=(200, 16, 46)); d.rectangle([0, h / 2 - h / 10, w, h / 2 + h / 10], fill=(200, 16, 46))
+    elif code == "FR":
+        for i, c in enumerate([(0, 35, 149), WHITE, (237, 41, 57)]): d.rectangle([i * w / 3, 0, (i + 1) * w / 3, h], fill=c)
+    elif code == "TH":
+        for y0, y1, c in [(0, 1, (165, 25, 49)), (1, 2, WHITE), (2, 4, (45, 42, 74)), (4, 5, WHITE), (5, 6, (165, 25, 49))]:
+            d.rectangle([0, y0 * h / 6, w, y1 * h / 6], fill=c)
+    elif code == "NO":
+        u, v = w / 22, h / 16; d.rectangle([0, 0, w, h], fill=(186, 12, 47))
+        d.rectangle([6 * u, 0, 10 * u, h], fill=WHITE); d.rectangle([0, 6 * v, w, 10 * v], fill=WHITE)
+        d.rectangle([7 * u, 0, 9 * u, h], fill=(0, 32, 91)); d.rectangle([0, 7 * v, w, 9 * v], fill=(0, 32, 91))
+    elif code == "HK":
+        d.rectangle([0, 0, w, h], fill=(222, 41, 16))
+        for k in range(5):
+            a = k * 2 * math.pi / 5 - math.pi / 2; cx, cy = w / 2 + h * 0.2 * math.cos(a), h / 2 + h * 0.2 * math.sin(a)
+            d.ellipse([cx - h * 0.11, cy - h * 0.06, cx + h * 0.11, cy + h * 0.06], fill=WHITE)
+    elif code == "BR":
+        d.rectangle([0, 0, w, h], fill=(0, 156, 59))
+        d.polygon([(w * 0.08, h / 2), (w / 2, h * 0.1), (w * 0.92, h / 2), (w / 2, h * 0.9)], fill=(255, 223, 0))
+        r = h * 0.25; d.ellipse([w / 2 - r, h / 2 - r, w / 2 + r, h / 2 + r], fill=(0, 39, 118))
     else:
         return None
     f = f.convert("RGBA")
