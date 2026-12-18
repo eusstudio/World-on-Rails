@@ -1,13 +1,12 @@
 {
  "style": "poster",
  "source": {
-  "clip": "5633正在通过成昆铁路三堆子金沙江大桥.webm",
-  "t": 9.0
+  "photo": "201908 Fala Spiral of Chengdu-Kunming Railway.jpg"
  },
  "crop": [
-  0.5,
-  0.5,
-  1.1
+  0.55,
+  0.6,
+  1.15
  ],
  "inset_source": {
   "clip": "越西 SS3-8038牵引5634正在接近普雄站.webm",
