@@ -6,13 +6,14 @@
  "scenes": [
   {
    "head": "Europe's first",
-   "say": "This train rides up a Swiss mountain on the very first mountain railway in Europe.",
-   "cap": "This train rides up a Swiss mountain on the very first mountain railway in Europe.",
+   "say": "This train rides up a Swiss mountain on Europe's very first mountain railway.",
+   "cap": "This train rides up a Swiss mountain on Europe's very first mountain railway.",
    "kind": "clip",
    "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
    "start": 0,
    "credit": "Ddayzzz, CC BY-SA 4.0",
-   "cx": 0.9
+   "cx": 0.9,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
    "img": "rigi_kulm.jpg",
@@ -42,7 +43,8 @@
    "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
    "start": 26,
    "credit": "Ddayzzz, CC BY-SA 4.0",
-   "cx": 0.95
+   "cx": 0.95,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
    "head": "Up to 25%",
@@ -52,17 +54,19 @@
    "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
    "start": 32,
    "credit": "Ddayzzz, CC BY-SA 4.0",
-   "cx": 0.95
+   "cx": 0.95,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
    "head": "Rigi Kulm",
-   "say": "At the top, Rigi Kulm station sits at one thousand seven hundred and fifty two metres, high above two lakes.",
-   "cap": "At the top, Rigi Kulm station sits at 1,752 metres, high above two lakes.",
+   "say": "At the top, Rigi Kulm station sits at one thousand seven hundred and fifty two metres.",
+   "cap": "At the top, Rigi Kulm station sits at 1,752 metres.",
    "kind": "clip",
    "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
    "start": 39,
    "credit": "Ddayzzz, CC BY-SA 4.0",
-   "cx": 0.55
+   "cx": 0.55,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
    "img": "rigi_arth.jpg",
@@ -86,13 +90,14 @@
   },
   {
    "head": "Two lines, one railway",
-   "say": "The Vitznau line traded steam for electric power in nineteen thirty seven, and in nineteen ninety two both lines joined as Rigi Railways.",
-   "cap": "The Vitznau line traded steam for electric power in 1937, and in 1992 both lines joined as Rigi Railways.",
+   "say": "The Vitznau line went electric in nineteen thirty seven, and in nineteen ninety two both lines joined as Rigi Railways.",
+   "cap": "The Vitznau line went electric in 1937, and in 1992 both lines joined as Rigi Railways.",
    "kind": "clip",
    "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
    "start": 17,
    "credit": "Ddayzzz, CC BY-SA 4.0",
-   "cx": 0.75
+   "cx": 0.75,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
    "head": "Ride with us",
@@ -102,7 +107,8 @@
    "clip": "View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel__2026.mp4",
    "start": 44,
    "credit": "Ddayzzz, CC BY-SA 4.0",
-   "cx": 0.5
+   "cx": 0.5,
+   "vf": "format=yuv420p,colorlevels=rimin=0.09:gimin=0.09:bimin=0.09:rimax=0.94:gimax=0.94:bimax=0.94,eq=contrast=1.12:saturation=1.28:gamma=1.03,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   }
  ],
  "lexicon": {
