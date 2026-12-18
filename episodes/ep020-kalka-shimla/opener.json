@@ -1,0 +1,30 @@
+{
+ "flag": "IN",
+ "title": "India's Toy Train",
+ "headline": "102 TUNNELS",
+ "claims": [
+  "Over 900 Curves!",
+  "UNESCO World Heritage!"
+ ],
+ "question": "How Does This Little Train {Climb a Mountain}?",
+ "source": {
+  "clip": "Kalka Shimla Toy Train.webm",
+  "t": 6
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.5,
+   0.62
+  ]
+ ]
+}

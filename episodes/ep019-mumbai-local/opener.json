@@ -1,0 +1,30 @@
+{
+ "flag": "IN",
+ "title": "Mumbai's Local Trains",
+ "headline": "7.5 MILLION",
+ "claims": [
+  "Riders Every Day!",
+  "Doors Wide Open!"
+ ],
+ "question": "How Does Mumbai Fit {So Many People}?",
+ "source": {
+  "clip": "Chhatrapati Shivaji Maharaj Terminus 2022 Dec.webm",
+  "t": 9
+ },
+ "crop": [
+  0.3,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.35,
+   0.62
+  ]
+ ]
+}
