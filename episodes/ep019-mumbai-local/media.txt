@@ -1,0 +1,9 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Local train starting from Mumbai CSTM 001.webm|0|10
+clip|Chhatrapati Shivaji Maharaj Terminus 2022 Dec.webm|0|27
+clip|Mumbai Local Train.webm|0|102
+photo|Chatrapati Shivaji Terminus Bombay.jpg|mumbai_csmt.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin Nocturne Op 37 no 2 in G major Olga Gurevich.ogg|0

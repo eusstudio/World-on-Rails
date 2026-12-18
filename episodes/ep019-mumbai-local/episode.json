@@ -1,0 +1,103 @@
+{
+ "tag": "CITY RAILWAYS #4",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Doors wide open",
+   "say": "In Mumbai, commuters ride with the train doors wide open, packed in from wall to wall.",
+   "cap": "In Mumbai, commuters ride with the train doors wide open, packed in from wall to wall.",
+   "kind": "clip",
+   "clip": "Local_train_starting_from_Mumbai_CSTM_001.mp4",
+   "start": 0,
+   "credit": "Suyash Dwivedi, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Mumbai local",
+   "say": "This is the Mumbai Suburban Railway, one of the busiest commuter railways in the world.",
+   "cap": "This is the Mumbai Suburban Railway, one of the busiest commuter railways in the world.",
+   "kind": "clip",
+   "clip": "Chhatrapati_Shivaji_Maharaj_Terminus_2022_Dec.mp4",
+   "start": 0,
+   "credit": "Nesnad, CC BY 4.0",
+   "cx": 0.3
+  },
+  {
+   "head": "7.5 million a day",
+   "say": "Its trains carry more than seven and a half million passengers every single day.",
+   "cap": "Its trains carry more than 7.5 million passengers every single day.",
+   "kind": "clip",
+   "clip": "Mumbai_Local_Train.mp4",
+   "start": 8,
+   "credit": "Anita Paliwal, CC BY 3.0",
+   "cx": 0.6
+  },
+  {
+   "head": "Crush load",
+   "say": "At rush hour, up to sixteen people stand in one square metre. It is called a super dense crush load.",
+   "cap": "At rush hour, up to 16 people stand in 1 square metre. It is called a super-dense crush load.",
+   "kind": "clip",
+   "clip": "Mumbai_Local_Train.mp4",
+   "start": 50.5,
+   "credit": "Anita Paliwal, CC BY 3.0",
+   "cx": 0.45
+  },
+  {
+   "head": "Since 1853",
+   "say": "It all began in eighteen fifty three, when a train first ran from Bori Bunder to Thane.",
+   "cap": "It all began on 16 April 1853, when a train first ran from Bori Bunder to Thane.",
+   "kind": "photo",
+   "img": "mumbai_csmt.jpg",
+   "credit": "Amitbalani, CC0",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ]
+  },
+  {
+   "head": "150 stations",
+   "say": "Today seven lines reach about one hundred and fifty stations across the city.",
+   "cap": "Today 7 lines reach about 150 stations across the city.",
+   "kind": "clip",
+   "clip": "Chhatrapati_Shivaji_Maharaj_Terminus_2022_Dec.mp4",
+   "start": 8,
+   "credit": "Nesnad, CC BY 4.0",
+   "cx": 0.35
+  },
+  {
+   "head": "15 coaches",
+   "say": "Its longest trains have fifteen coaches, and at peak times they are still packed.",
+   "cap": "Its longest trains have 15 coaches, and at peak times they are still packed.",
+   "kind": "clip",
+   "clip": "Local_train_starting_from_Mumbai_CSTM_001.mp4",
+   "start": 3,
+   "credit": "Suyash Dwivedi, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Ready to ride?",
+   "say": "Could you handle the Mumbai rush? Subscribe and follow for more incredible railway stories from around the globe.",
+   "cap": "Could you handle the Mumbai rush? Subscribe and follow for more incredible railway stories from around the globe.",
+   "kind": "clip",
+   "clip": "Chhatrapati_Shivaji_Maharaj_Terminus_2022_Dec.mp4",
+   "start": 20,
+   "credit": "Nesnad, CC BY 4.0",
+   "cx": 0.4
+  }
+ ],
+ "lexicon": {
+  "thane": "t ˈ ɑ n A",
+  "bori": "b ˈ O ɹ i",
+  "bunder": "b ˈ ʌ n d ɚ"
+ }
+}
