@@ -13,9 +13,6 @@ All from Wikimedia Commons (https://commons.wikimedia.org/wiki/File:NAME).
 ## Borthen / University of Bergen Library, Attribution
 - Bergensbanen 1905s km302 Finse ubb-bs-fol-01096-040c (cropped).jpg
 
-## National Archives of Norway, no known restrictions
-- Finse og Hardangerjøkulen - Bergensbanen (5573181593).jpg
-
 ## Andreas Bloch / National Archives of Norway, no known restrictions
 - Bergensbanen åpning 1909 (5573769520).jpg
 

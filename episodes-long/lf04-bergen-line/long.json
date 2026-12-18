@@ -341,10 +341,12 @@
      "w": 1
     },
     {
-     "photo": "Finse_og_Hardangerj_kulen___Bergensbanen_7d8afb80.jpg",
-     "zoom": "in",
-     "credit": "National Archives of Norway, no known restrictions",
-     "w": 1
+     "clip": "Bergensbanen_NRK__part_2__705.mp4",
+     "start": 225,
+     "credit": "NRK, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 1.1,
+     "crop_zoom": 1.12
     }
    ]
   },
@@ -352,11 +354,11 @@
    "say": "Work on the mountain section began in 1901. Roads had to be built first, just to reach the sites. At the peak, up to eighteen hundred navvies worked on the line, twelve hours a day, for the best navvy wages in Norway, about two kroner and fifty five a day.",
    "shots": [
     {
-     "clip": "Bergensbanen_NRK__part_1__6366.mp4",
-     "start": 0,
+     "clip": "Bergensbanen_NRK__part_1__5895.mp4",
+     "start": 25,
      "credit": "NRK, CC BY-SA 3.0",
      "w": 1,
-     "speed": 1.0,
+     "speed": 1.1,
      "crop_zoom": 1.12
     },
     {
@@ -628,7 +630,7 @@
     },
     {
      "clip": "Bergensbanen_NRK__part_1__8895.mp4",
-     "start": 8,
+     "start": 13,
      "credit": "NRK, CC BY-SA 3.0",
      "w": 1,
      "speed": 1.0,

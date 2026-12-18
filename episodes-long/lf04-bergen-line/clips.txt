@@ -7,9 +7,8 @@ clip|Bergensbanen NRK (part 1).webm|2903|127
 clip|Bergensbanen NRK (part 1).webm|3360|35
 clip|Bergensbanen NRK (part 1).webm|4095|20
 clip|Bergensbanen NRK (part 1).webm|4555|145
-clip|Bergensbanen NRK (part 1).webm|5895|40
+clip|Bergensbanen NRK (part 1).webm|5895|55
 clip|Bergensbanen NRK (part 1).webm|6225|112
-clip|Bergensbanen NRK (part 1).webm|6366|26
 clip|Bergensbanen NRK (part 1).webm|6612|92
 clip|Bergensbanen NRK (part 1).webm|6738|88
 clip|Bergensbanen NRK (part 1).webm|7100|30
@@ -32,7 +31,6 @@ clip|Bergensbanen NRK (part 3).webm|5105|35
 clip|Bergensbanen NRK (part 3).webm|5440|48
 photo|Bergen Station with three trainsx.jpg
 photo|Bergensbanen 1905s km302 Finse ubb-bs-fol-01096-040c (cropped).jpg
-photo|Finse og Hardangerjøkulen - Bergensbanen (5573181593).jpg
 photo|Bergensbanen åpning 1909 (5573769520).jpg
 photo|Bergensbanen Höifjeldslokomotiv190class22 1909 no-nb foto NF W 09719 (cropped).jpg
 photo|25. Roterende Sneplog (16553602776).jpg
