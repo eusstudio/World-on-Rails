@@ -1,0 +1,1052 @@
+{
+ "title": "The Chengdu to Kunming railway: the line they said would become scrap iron",
+ "out": "chengdu_kunming_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.2,
+ "lead": 0.0,
+ "preview": {
+  "say": "Coming up: a railway that runs through earthquake country on four hundred tunnels and nearly a thousand bridges, a gorge called a single thread of sky, spirals that loop over themselves, and a slow green train that still stops at every village, carrying children to school and farmers to market, for as little as two yuan.",
+  "shots": [
+   [
+    2,
+    3
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    42,
+    1
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    38,
+    1
+   ]
+  ]
+ },
+ "subscribe": [
+  [
+   3,
+   0
+  ],
+  [
+   49,
+   0
+  ]
+ ],
+ "beats": [
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "____5619_________________6634cf9f.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9,
+     "title": "THROUGH THE GORGES",
+     "sub": "The Chengdu to Kunming railway"
+    }
+   ]
+  },
+  {
+   "say": "A green train is running along the bottom of a gorge. The river beside it is the colour of jade, and the cliffs on either side rise hundreds of metres into the sky. There is barely room for the water, let alone a railway.",
+   "shots": [
+    {
+     "clip": "___5619________________f78b98bc.webm",
+     "start": 9,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 60,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "This is the Chengdu to Kunming railway, in south west China. It runs for about one thousand one hundred kilometres, from the plains of Sichuan to the high plateau of Yunnan, through some of the most broken, earthquake prone country on Earth. On the original line, more than four of every ten kilometres lie in a tunnel or on a bridge. Some foreign experts predicted that nature would turn it into a pile of scrap iron within ten years. More than half a century later, it is still running. This is its story.",
+   "shots": [
+    {
+     "clip": "5619____________c4d7319e.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "201908_Fala_Spiral_of_Chengdu_Kunming_Railway.jpg",
+     "zoom": "pan",
+     "credit": "MNXANL, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "____5619________________1377c415.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "____5619________________632b8079.webm",
+     "start": 4,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "___SS3_8038__5634________00c873c6.webm",
+     "start": 6,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Scrap iron in ten years",
+   "say": "Between the plains of Sichuan and the plateau of Yunnan lie the mountains of Liangshan, cut by rivers into gorges hundreds of metres deep. More than five hundred kilometres of the route run through earthquake zones, past faults, landslides and loose rock. Geologists have called it a geological museum.",
+   "shots": [
+    {
+     "clip": "5633____________30471d0a.webm",
+     "start": 10,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5619_____________53d8551b.webm",
+     "start": 14,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Construction began in nineteen fifty eight, but it was halted in nineteen sixty. In nineteen sixty four it started again, as a key project of the Third Front, China's drive to build industry deep in the interior. A huge workforce of railway soldiers, labourers and local people went into the mountains, and Yi villagers carried timber up the slopes on their backs.",
+   "shots": [
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 20,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "_______________95e15329.jpg",
+     "zoom": "in",
+     "credit": "PLA Railway Corps, public domain",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________50eb9534.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Even choosing the route was a fight. The shortest path followed the Jinsha River, and Soviet advisers insisted on it, warning that the western route through Liangshan was far too complex and treacherous. China's planners looked at it again. In the end the western route won, because it could open up mines, reach the planned steel works at Panzhihua, and link the peoples of the mountains to the rest of the country.",
+   "shots": [
+    {
+     "clip": "___5633____________f508cf1e.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________4ccdd864.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________7f9ae1d7.webm",
+     "start": 10,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "They drove four hundred and twenty seven tunnels and built nine hundred and ninety one bridges. The work was dangerous, and many workers lost their lives. Cemeteries for the builders, honoured in China as martyrs, still stand beside the line.",
+   "shots": [
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 50,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633____________725de077.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On the first of July, nineteen seventy, the line opened from end to end. A train hung with banners came out of the Shamalada tunnel, high in the mountains, and regular services began on the first day of the following year.",
+   "shots": [
+    {
+     "photo": "Shamulada_Tunnel_of_Chengdu_Kunming_Railway_opened_in_1970.jpg",
+     "zoom": "in",
+     "credit": "Xinhua, public domain",
+     "w": 1,
+     "cy": 0.62
+    },
+    {
+     "clip": "5633_____________b6cb0066.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "China was proud of it. In nineteen seventy four, it gave the United Nations an ivory sculpture celebrating the railway, showing its bridge over the Dadu River. It was carved from eight elephant tusks and weighs more than three hundred kilograms. The United Nations still lists it, with a moon rock from Apollo and a model of Sputnik, as one of three gifts symbolising mankind's conquest of nature and entry into outer space.",
+   "shots": [
+    {
+     "photo": "______5619______________01_075faeb8.jpg",
+     "zoom": "out",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________7f9ae1d7.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633____________f508cf1e.webm",
+     "start": 14,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "5633_____________2f5bfbd3.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Into the Dadu gorge",
+   "say": "Let us ride the old line the way local people still do, on its slow trains. South of the city of Emei, train five six one nine follows the Dadu River upstream into the mountains, past small stations such as Shawan, Ebian and Jinkouhe.",
+   "shots": [
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 27,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5619____________ff878e80.webm",
+     "start": 2,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Here the Dadu has cut a canyon through the rock. The railway clings to one side of it, diving from tunnel to bridge and back into tunnel, and in places it runs through concrete galleries with open sides, built to keep falling rock off the track.",
+   "shots": [
+    {
+     "clip": "___5619____________________aa5110d6.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.8
+    },
+    {
+     "clip": "____5619________________1377c415.webm",
+     "start": 7,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 35,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Near Jinkouhe, the cliffs of the Dadu valley rise hundreds of metres straight out of the water. From the line you can look across the green river to the far bank, and the scars where whole hillsides have slid down.",
+   "shots": [
+    {
+     "clip": "______________________297bcd00.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5619_____________53d8551b.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Inside, the windows are pushed down and the warm air pours in. Every few seconds the view is snatched away by another tunnel, and then the gorge bursts back into the light, brighter than before.",
+   "shots": [
+    {
+     "clip": "___5619________________f78b98bc.webm",
+     "start": 17,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.8
+    },
+    {
+     "clip": "5619____________c4d7319e.webm",
+     "start": 12,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5619____________2c3f3f9a.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "A thread of sky",
+   "say": "Near Hanyuan, the railway crosses a side gorge so narrow that its name, Yixiantian, means a single thread of sky. The bridge is a stone arch, and when it was built it had the largest span of any stone arch railway bridge in China.",
+   "shots": [
+    {
+     "photo": "_____________688952e7.jpg",
+     "zoom": "in",
+     "credit": "Saigoujinoriko, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5619_____________a050daee.webm",
+     "start": 2.5,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.6,
+     "speed": 0.75
+    }
+   ]
+  },
+  {
+   "say": "Its partner in the south, the steel truss bridge at Sanduizi, also had the longest span of its kind in China. We will cross it later. First, the line has to climb over the mountains.",
+   "shots": [
+    {
+     "clip": "___5633_________________4ccdd864.webm",
+     "start": 8,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633________________c11f41b9.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Beyond Hanyuan, the line turns away from the Dadu into the valley of the Niuri River. The valley is so twisting that the railway crosses the Niuri thirteen times as it climbs.",
+   "shots": [
+    {
+     "clip": "___5619_____________fc1ef9ea.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5619____________2c3f3f9a.webm",
+     "start": 6,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The mountains have not always let the railway pass. Early on the ninth of July, nineteen eighty one, a mudslide destroyed the bridge over the Liziyida gully, and an express train plunged into the river. Two locomotives and three carriages went into the water, and more than two hundred and forty people were killed or never found.",
+   "shots": [
+    {
+     "clip": "5633____________a1e92c0a.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5619_____________fc1ef9ea.webm",
+     "start": 5.5,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.7
+    },
+    {
+     "clip": "___5619_________________bbf5d5a2.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "5633____________79cf456c.webm",
+     "start": 37,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Over the top",
+   "say": "To gain height in these valleys, the railway loops back on itself. In all, it winds through seven spirals, where the track turns a full circle, usually inside a tunnel, and comes out above the line it has just used.",
+   "shots": [
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 56,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "20250405_________b49a980f.jpg",
+     "zoom": "pan",
+     "credit": "Saigyouji-Noriko, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "At the top of the climb, the line crosses the watershed through the Shamalada tunnel, at two thousand two hundred and eighty metres above the sea. When it opened, it was the longest railway tunnel in China.",
+   "shots": [
+    {
+     "clip": "5633_____________b6cb0066.webm",
+     "start": 7,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___SS3_8038__5634________00c873c6.webm",
+     "start": 37,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On the southern side, the line winds down through pine woods and small villages, past hillsides of dry grass and bare red earth. Trees in pink blossom stand beside the track in spring, and the slow train rolls on, never in a hurry.",
+   "shots": [
+    {
+     "clip": "___5633_________________50eb9534.webm",
+     "start": 13,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633_____________b6cb0066.webm",
+     "start": 12,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633________________b49b46fc.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Liangshan",
+   "say": "This is Liangshan, home to more Yi people than any other prefecture in China. The Yi of these mountains call themselves Nuosu, and they have their own language and their own script. Look closely at the train's destination board: under the Chinese station names are the same names written in Yi.",
+   "shots": [
+    {
+     "clip": "5633____________3c5aaa5a.webm",
+     "start": 13,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.8
+    },
+    {
+     "photo": "5619_5620_5633_5634___057f796c.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___SS3_8038__5634________00c873c6.webm",
+     "start": 14,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "The slow train",
+   "say": "A pair of green trains, numbers five six three three and five six three four, crawl through these mountains between Puxiong and Panzhihua. They cover three hundred and fifty three kilometres, stop at twenty seven stations, and stay below forty kilometres an hour. A one way trip takes around nine or ten hours.",
+   "shots": [
+    {
+     "clip": "___SS3_8038__5634________00c873c6.webm",
+     "start": 21,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________a149d2ae.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________50eb9534.webm",
+     "start": 5,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Twenty one of those stations are in Liangshan, and many are tiny, a platform and a single building at the foot of a valley. A second pair of slow trains, five six one nine and five six two zero, runs north from Puxiong down to Emei, so together they cover the old line all the way from the edge of the Sichuan plain to Panzhihua.",
+   "shots": [
+    {
+     "clip": "5633____________41f67c9b.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633____________a1e92c0a.webm",
+     "start": 12,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633_____________22a6e5f9.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.5
+    }
+   ]
+  },
+  {
+   "say": "The cheapest ticket costs two yuan, the same as it did in the nineteen nineties. The old hard seat coaches have rows of padded benches, windows that open and fans turning in the ceiling.",
+   "shots": [
+    {
+     "photo": "___________01_5c75e362.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "cy": 0.6
+    },
+    {
+     "clip": "_____YZ25B_5633____328dd87c.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.8,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "___5633_________________4ccdd864.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "The trains have been changed to suit the people who ride them. Two rows of seats were taken out of some carriages to make room for farm produce and luggage, and a former luggage van became a carriage for livestock, so farmers can take their animals to market.",
+   "shots": [
+    {
+     "clip": "5633____________725de077.webm",
+     "start": 7,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633____________30471d0a.webm",
+     "start": 13,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633____________a1e92c0a.webm",
+     "start": 30,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "At each stop, passengers climb down with sacks and baskets, others climb up, and after a short pause the old train creaks into motion again. Nobody here is in a rush.",
+   "shots": [
+    {
+     "clip": "5633____________3c5aaa5a.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633____________41f67c9b.webm",
+     "start": 9,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633____________a1e92c0a.webm",
+     "start": 38,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "On Friday afternoons the trains fill with children going home from school, and on Sunday they ride back. One carriage has been turned into a study carriage, with desks and shelves of books, so pupils can do their homework on the way.",
+   "shots": [
+    {
+     "photo": "___________01_07490f31.jpg",
+     "zoom": "in",
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "cy": 0.55
+    },
+    {
+     "clip": "___5633________________c11f41b9.webm",
+     "start": 6,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Many of the crew are Yi themselves. For the people of these valleys, the slow train is a school bus, a market wagon and a lifeline, all in one.",
+   "shots": [
+    {
+     "clip": "___SS3_8038__5634________00c873c6.webm",
+     "start": 27,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.8
+    },
+    {
+     "clip": "5633____________725de077.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "5619____________ff878e80.webm",
+     "start": 1,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The Anning valley",
+   "say": "South of Mianning, the mountains open out into the wide, green valley of the Anning River. The railway crosses the Anning eight times as it runs south towards Xichang, the capital of Liangshan, a city with a large lake, Qiong Lake, on its edge.",
+   "shots": [
+    {
+     "clip": "___5633________________c11f41b9.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________a149d2ae.webm",
+     "start": 5,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________02_5c1702cf.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Xichang has another claim to fame. About sixty four kilometres to the north west is the Xichang Satellite Launch Center, which has been launching rockets since nineteen eighty four. China's first lunar probe lifted off from there in two thousand and seven.",
+   "shots": [
+    {
+     "clip": "___5633_________________01_525b4546.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.8
+    },
+    {
+     "clip": "___5633_________________02_5c1702cf.webm",
+     "start": 4,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________a149d2ae.webm",
+     "start": 11,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Xichang stands more than one and a half kilometres above the sea, and the land around it is farmed right up to the line. Outside the window, greenhouses, fields and wind turbines on the ridges slide past, and the slow train pauses at small stations among the fields.",
+   "shots": [
+    {
+     "clip": "___5633_________________a149d2ae.webm",
+     "start": 16,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633________________c11f41b9.webm",
+     "start": 12,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633____________f508cf1e.webm",
+     "start": 10,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Below Xichang, the line follows the Anning past Dechang and Miyi. Old stone viaducts still carry the trains over side valleys, and the river grows wider and slower as it heads south to meet the Jinsha.",
+   "shots": [
+    {
+     "clip": "___5633________________9ef6ff18.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633_________________7f9ae1d7.webm",
+     "start": 18,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633____________f508cf1e.webm",
+     "start": 5,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "___5633___________fc2e9d55.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "River of golden sand",
+   "say": "At Sanduizi, the railway meets the Jinsha, the river of golden sand, which is the upper course of the Yangtze. The line crosses it on that great steel truss bridge, with the turquoise water rushing through the girders.",
+   "shots": [
+    {
+     "clip": "SS3_8033__5633____________91366219.webm",
+     "start": 8,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633_________________527b8d5a.webm",
+     "start": 1,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Slow trains and heavy freight still rumble across. Beside the track there is a walkway, and you can walk the whole span under the steel lattice, with the river far below.",
+   "shots": [
+    {
+     "clip": "SS3B_6095_________________d5a55497.webm",
+     "start": 8,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "cx": 0.9,
+     "crop_zoom": 1.3
+    },
+    {
+     "clip": "_____________eb235c5b.webm",
+     "start": 6,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "_____________eb235c5b.webm",
+     "start": 70,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Down here, the Jinsha valley lies at about one thousand metres, far lower and warmer than the mountains of Liangshan, and its cliffs, too, rise hundreds of metres above the river.",
+   "shots": [
+    {
+     "clip": "5633_________________527b8d5a.webm",
+     "start": 8,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "_____________eb235c5b.webm",
+     "start": 120,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Just beyond is Panzhihua, the steel city the railway was routed to serve, and the end of the slow train's journey. The main line carries on south, out of Sichuan and into Yunnan.",
+   "shots": [
+    {
+     "photo": "Jinshajiang_Bridge_of_Chengkun_Railway___nightfall.jpg",
+     "zoom": "pan",
+     "credit": "Zhangzj cet, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "SS3_8033__5633____________91366219.webm",
+     "start": 13,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "Down to Kunming",
+   "say": "In Yunnan, the railway climbs once more, up the valley of the Longchuan River, which it crosses, with its side streams, forty nine times. Here, on the Fala and Liuduhe spirals, you can see two levels of the line in a single view, one on the hillside and one beside the river below.",
+   "shots": [
+    {
+     "photo": "201908_Liuduhe_Spiral_and_Longchuan_River.jpg",
+     "zoom": "pan",
+     "credit": "MNXANL, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "photo": "201908_Fala_Spiral_of_Chengdu_Kunming_Railway.jpg",
+     "zoom": "in",
+     "credit": "MNXANL, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "At last the line reaches Kunming, nineteen hundred metres up on the Yunnan plateau, a city nicknamed the City of Eternal Spring for its mild climate. On the old line, the journey from Chengdu took around nineteen hours.",
+   "shots": [
+    {
+     "clip": "___5633________________9ef6ff18.webm",
+     "start": 19,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.8
+    },
+    {
+     "clip": "_____________eb235c5b.webm",
+     "start": 140,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "5633_________________527b8d5a.webm",
+     "start": 15,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The new line",
+   "say": "The old line was built as a single track, worked by diesel locomotives. Between nineteen ninety four and two thousand it was electrified, and electric engines like this one took over. Then, in December two thousand and twenty two, a new line opened between the two cities. Built for one hundred and sixty kilometres an hour, it is about one hundred and eighty kilometres shorter, and cuts the journey to around seven and a half hours.",
+   "shots": [
+    {
+     "clip": "SS3_8033__5633____________91366219.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5619____________c4d7319e.webm",
+     "start": 4,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633____________f508cf1e.webm",
+     "start": 18,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The new line goes through the mountains rather than around them. Its Xiaoxiangling tunnel is almost twenty two kilometres long, and seven of its tunnels are longer than ten kilometres.",
+   "shots": [
+    {
+     "clip": "___5619____________________aa5110d6.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 0.9
+    },
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 30,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Yet the slow trains still run on the old line, stopping at the small stations the fast trains pass by. For the people of Liangshan they are not a relic. They are how children get to school and how farmers get to market.",
+   "shots": [
+    {
+     "clip": "5619_____________53d8551b.webm",
+     "start": 15,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___5633________________b49b46fc.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5633_____________b6cb0066.webm",
+     "start": 1,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "chapter": "The last stop",
+   "say": "From the jade green Dadu to the golden sands of the Jinsha, the Chengdu to Kunming railway still runs through country that was once thought too wild for any train. Would you ride the slow train? Tell me in the comments, and if you enjoyed this journey, subscribe and follow World on Rails for the next one.",
+   "shots": [
+    {
+     "clip": "___5619________________1511c7c4.webm",
+     "start": 64,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "___SS3_8038__5634________00c873c6.webm",
+     "start": 42,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "5619____________c4d7319e.webm",
+     "start": 16,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "____5619_________________6634cf9f.webm",
+     "start": 0,
+     "credit": "Liuxingy, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  }
+ ],
+ "lexicon": {
+  "chengdu": "ʧ ˈ ə ŋ d u",
+  "kunming": "k ˌ ʊ n m ˈ ɪ ŋ",
+  "sichuan": "s ˌ ɪ ʧ w ˈ ɑ n",
+  "yunnan": "j u n ˈ ɑ n",
+  "liangshan": "l j ˈ ɑ ŋ ʃ ˌ ɑ n",
+  "jinsha": "d ʒ ˈ ɪ n ʃ ɑ",
+  "dadu": "d ˈ ɑ d u",
+  "yi": "j ˈ i",
+  "nuosu": "n w ˈ O s u",
+  "shamalada": "ʃ ˌ ɑ m ə l ˈ ɑ d ə",
+  "emei": "ə m ˈ A",
+  "shawan": "ʃ ˈ ɑ w ɑ n",
+  "ebian": "ə b j ˈ ɛ n",
+  "jinkouhe": "d ʒ ˈ ɪ n k O h ˌ ə",
+  "hanyuan": "h ˈ ɑ n j w ˌ ɛ n",
+  "yixiantian": "j ˌ i ʃ j ɛ n t j ˈ ɛ n",
+  "sanduizi": "s ˈ ɑ n d w ˌ A z ə",
+  "niuri": "n j ˈ O ʒ ə",
+  "liziyida": "l ˌ i d z ə j ˈ i d ɑ",
+  "puxiong": "p ˈ u ʃ j ˌ ʊ ŋ",
+  "panzhihua": "p ˈ ɑ n d ʒ ə h w ˌ ɑ",
+  "mianning": "m j ˈ ɛ n n ɪ ŋ",
+  "anning": "ˈ ɑ n n ɪ ŋ",
+  "xichang": "ʃ ˈ i ʧ ˌ ɑ ŋ",
+  "qiong": "ʧ j ˈ ʊ ŋ",
+  "dechang": "d ˈ ə ʧ ˌ ɑ ŋ",
+  "miyi": "m ˈ i j i",
+  "longchuan": "l ˈ ʊ ŋ ʧ w ˌ ɑ n",
+  "fala": "f ˈ ɑ l ə",
+  "liuduhe": "l j ˈ O d u h ˌ ə",
+  "xiaoxiangling": "ʃ j ˈ W ʃ j ɑ ŋ l ˌ ɪ ŋ",
+  "yuan": "j u ˈ ɛ n"
+ }
+}
