@@ -25,7 +25,7 @@ on:
         default: ""
 permissions:
   contents: write
-concurrency: weekly-long
+concurrency: weekly-long-${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'dry-run') && github.run_id || 'post' }}
 env:
   KOKORO_DIR: ${{ github.workspace }}/models/kokoro-multi-lang-v1_0
   EPISODES_DIR: episodes-long

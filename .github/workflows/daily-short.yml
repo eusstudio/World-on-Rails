@@ -27,7 +27,7 @@ on:
         default: ""
 permissions:
   contents: write
-concurrency: daily-short
+concurrency: daily-short-${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'dry-run') && github.run_id || 'post' }}
 jobs:
   short:
     if: github.event_name == 'workflow_dispatch' || vars.POSTING_ENABLED == 'true'
