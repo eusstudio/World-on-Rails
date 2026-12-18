@@ -1,0 +1,30 @@
+{
+ "flag": "GB",
+ "title": "The Train Under the Sea",
+ "headline": "75 M DOWN",
+ "claims": [
+  "Under the English Channel!",
+  "50 km Tunnel!"
+ ],
+ "question": "How Does a Train {Cross the Sea}?",
+ "source": {
+  "clip": "Eurostar arriving to Bruxelles Midi 171748 1.webm",
+  "t": 8
+ },
+ "crop": [
+  0.5,
+  0.45,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.42
+  ],
+  [
+   0.62,
+   0.55
+  ]
+ ]
+}

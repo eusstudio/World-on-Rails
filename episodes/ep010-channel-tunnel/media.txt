@@ -1,0 +1,9 @@
+# Real footage fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+clip|Eurostar arriving to Bruxelles Midi 171748 1.webm|0|50
+clip|London to France Eurostar Time Lapse.webm|175|9
+clip|Tunnel sous la Manche - Navette Le Shuttle (A).ogv|0|48
+clip|Tunnel sous la Manche - Navette Le Shuttle (B).ogv|0|24
+clip|Eurostar at Bruxelles Midi 102249.webm|0|20
+# background music (soothing, free licence, a different track for every Short)
+music|Robert Schumann - scenes from childhood, op. 15 - vii. dreaming.ogg|0

@@ -1,0 +1,79 @@
+{
+ "tag": "RECORD BREAKERS #3",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Under the sea by train?",
+   "say": "Eurostar trains link London with Paris and Brussels, and part of the trip runs right under the sea.",
+   "cap": "Eurostar trains link London with Paris and Brussels, and part of the trip runs right under the sea.",
+   "kind": "clip",
+   "clip": "Eurostar_arriving_to_Bruxelles_Midi_171748_1.mp4",
+   "start": 0,
+   "credit": "Quahadi, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "head": "300 km/h",
+   "say": "In the open they race at three hundred kilometres an hour. In the tunnel they slow to one hundred and sixty.",
+   "cap": "In the open they race at 300 km/h. In the tunnel they slow to 160 km/h.",
+   "kind": "clip",
+   "clip": "London_to_France_Eurostar_Time_Lapse.mp4",
+   "start": 0,
+   "credit": "Thermal_Axis, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Cars ride too",
+   "say": "Cars and vans ride too. They drive straight onto Le Shuttle, a train between Folkestone and Calais.",
+   "cap": "Cars and vans ride too. They drive straight onto Le Shuttle, a train between Folkestone and Calais.",
+   "kind": "clip",
+   "clip": "Tunnel_sous_la_Manche___Navette_Le_Shuttle__A_.mp4",
+   "start": 1,
+   "credit": "J.-G.-H. Jähnick, GFDL 1.2",
+   "cx": 0.5
+  },
+  {
+   "head": "50 km long",
+   "say": "The tunnel is just over fifty kilometres long, and almost thirty eight of them are under the sea.",
+   "cap": "The tunnel is just over 50 km long, and almost 38 km of them are under the sea.",
+   "kind": "clip",
+   "clip": "Tunnel_sous_la_Manche___Navette_Le_Shuttle__A_.mp4",
+   "start": 27,
+   "credit": "J.-G.-H. Jähnick, GFDL 1.2",
+   "cx": 0.5
+  },
+  {
+   "head": "3 tunnels, 75 m deep",
+   "say": "It is really three tunnels, and at its deepest it lies seventy five metres below sea level.",
+   "cap": "It is really three tunnels, and at its deepest it lies 75 m below sea level.",
+   "kind": "clip",
+   "clip": "Tunnel_sous_la_Manche___Navette_Le_Shuttle__B_.mp4",
+   "start": 5,
+   "credit": "J.-G.-H. Jähnick, GFDL 1.2",
+   "cx": 0.5
+  },
+  {
+   "head": "13,000 workers",
+   "say": "About thirteen thousand workers built it in just under six years. Eurostar trains have run through since nineteen ninety four.",
+   "cap": "About 13,000 workers built it in just under six years. Eurostar trains have run through since 1994.",
+   "kind": "clip",
+   "clip": "Eurostar_at_Bruxelles_Midi_102249.mp4",
+   "start": 4,
+   "credit": "Quahadi, CC BY-SA 4.0",
+   "cx": 0.62
+  },
+  {
+   "head": "Would you ride it?",
+   "say": "Would you ride under the sea? Subscribe and follow, and tomorrow we will take you on another amazing railway journey.",
+   "cap": "Would you ride under the sea? Subscribe and follow, and tomorrow we will take you on another amazing railway journey.",
+   "kind": "clip",
+   "clip": "Eurostar_arriving_to_Bruxelles_Midi_171748_1.mp4",
+   "start": 33,
+   "credit": "Quahadi, CC BY-SA 4.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {}
+}
