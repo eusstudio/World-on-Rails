@@ -1,0 +1,52 @@
+{
+ "style": "poster",
+ "source": {
+  "clip": "金口河 5619行驶在成昆铁路柏村站至金口河站间.webm",
+  "t": 3.0
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.15
+ ],
+ "inset_source": {
+  "photo": "5619 5620 5633 5634水牌.jpg"
+ },
+ "inset_crop": [
+  0.5,
+  0.42,
+  1.6
+ ],
+ "inset": [
+  0.84,
+  0.31,
+  0.22
+ ],
+ "arrow_from": [
+  0.5,
+  0.2
+ ],
+ "title": [
+  "The Slow Train",
+  "THROUGH THE GORGES"
+ ],
+ "hook": [
+  [
+   "427 Tunnels,",
+   "white"
+  ],
+  [
+   "991 BRIDGES",
+   "yellow"
+  ],
+  [
+   "Earthquake Country!",
+   "white"
+  ]
+ ],
+ "question": "Why Does It Still {Cost 2 Yuan}?",
+ "cta": [
+  "Watch to the End",
+  "to Reach Kunming!"
+ ]
+}
