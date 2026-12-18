@@ -2,6 +2,7 @@
 """Search Wikimedia Commons for calm, free-licence music to use under narration. Prints title, length, licence.
   python3 tools/find_music.py "search words" ["more words" ...]"""
 import json, os, sys, time, urllib.parse, urllib.request
+sys.stdout.reconfigure(line_buffering=True)
 KIND = os.environ.get("KIND", "audio")   # audio (music) or video (footage clips)
 UA = "WorldOnRailsMusicSearch/1.0 (free-licence background music for credited videos) python-urllib/3"
 API = "https://commons.wikimedia.org/w/api.php?"
