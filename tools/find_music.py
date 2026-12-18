@@ -9,7 +9,9 @@ def get(q):
     for k in range(5):
         try:
             with urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(q), headers={"User-Agent": UA}), timeout=60) as r:
-                return json.loads(r.read())
+                j = json.loads(r.read())
+                if "error" in j: print("api error:", str(j["error"])[:300])
+                return j
         except Exception as e:
             print("retry", e); time.sleep(10 * (k + 1))
     return {}
