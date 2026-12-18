@@ -7,6 +7,7 @@ on:
       kind: {description: "audio = music, video = footage clips, frames = contact sheet of the clips named in words (saved on the research branch)", required: false, default: audio}
 permissions:
   contents: write
+  actions: read
 jobs:
   find:
     runs-on: ubuntu-latest
@@ -17,7 +18,7 @@ jobs:
         run: |
           IFS=';' read -ra S <<< "$WORDS"
           python3 tools/find_music.py "${S[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
-        if: inputs.kind != 'frames'
+        if: inputs.kind != 'frames' && inputs.kind != 'review'
       - name: Contact sheet of each clip (frames mode)
         if: inputs.kind == 'frames'
         env: { WORDS: "${{ inputs.words }}" }
@@ -31,4 +32,21 @@ jobs:
           if [ "${S[0]}" = "PHOTOS" ]; then python3 tools/photo_sheet.py "/tmp/rv/review/frames_${GITHUB_RUN_ID}_1.jpg" "${S[@]:1}"
           else python3 tools/seek_frames.py "/tmp/rv/review/frames_${GITHUB_RUN_ID}" "${S[@]}"; fi
           cd /tmp/rv && git add review && git commit -q -m "Contact sheets ${GITHUB_RUN_ID} [skip ci]"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
+      - name: Review a dry run's preview (review mode; words = run id)
+        if: inputs.kind == 'review'
+        uses: actions/download-artifact@v4
+        with: { pattern: '*-preview', path: pv, run-id: '${{ inputs.words }}', github-token: '${{ github.token }}', merge-multiple: true }
+      - name: Frame sheets and picture/sound stats (review mode)
+        if: inputs.kind == 'review'
+        env: { RID: "${{ inputs.words }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q pillow numpy
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin research && git worktree add -q /tmp/rv origin/research && mkdir -p /tmp/rv/review
+          python3 tools/review_preview.py pv/preview_720p.mp4 "/tmp/rv/review/dry_${RID}" | tee -a "$GITHUB_STEP_SUMMARY"
+          ffmpeg -nostats -i pv/sound.mp3 -af ebur128 -f null - 2>&1 | tail -12
+          cd /tmp/rv && git add review && git commit -q -m "Dry-run review ${RID} [skip ci]"
           for i in 1 2 3 4 5; do git push -q origin HEAD:research && break; sleep $((i*5)); git pull -q --rebase origin research; done
