@@ -6,13 +6,13 @@
  "scenes": [
   {
    "head": "Into the Eiger",
-   "say": "This red train climbs from green Alpine meadows straight into the heart of the mighty Eiger.",
-   "cap": "This red train climbs from green Alpine meadows straight into the heart of the mighty Eiger.",
+   "say": "This red train climbs from Alpine meadows straight into the heart of the mighty Eiger.",
+   "cap": "This red train climbs from Alpine meadows straight into the heart of the mighty Eiger.",
    "kind": "clip",
    "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
-   "start": 207,
+   "start": 50,
    "credit": "Jontsa73, CC BY 3.0",
-   "cx": 0.62
+   "cx": 0.8
   },
   {
    "img": "jb_eiger.jpg",
@@ -40,9 +40,9 @@
    "cap": "About 80% of the line runs inside the mountains, with one tunnel more than 7 km long.",
    "kind": "clip",
    "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
-   "start": 76,
+   "start": 220,
    "credit": "Jontsa73, CC BY 3.0",
-   "cx": 0.5
+   "cx": 0.62
   },
   {
    "img": "jb_eismeer.jpg",
@@ -80,9 +80,9 @@
    "cap": "Its top station opened on 1 August 1912, at 3,454 metres.",
    "kind": "clip",
    "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
-   "start": 213,
+   "start": 243,
    "credit": "Jontsa73, CC BY 3.0",
-   "cx": 0.45
+   "cx": 0.5
   },
   {
    "head": "Top of Europe",
@@ -90,9 +90,9 @@
    "cap": "More than a century later, it is still the highest railway station in Europe.",
    "kind": "clip",
    "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
-   "start": 218,
+   "start": 235,
    "credit": "Jontsa73, CC BY 3.0",
-   "cx": 0.5
+   "cx": 0.8
   },
   {
    "head": "Would you ride it?",
@@ -100,9 +100,9 @@
    "cap": "Would you ride to the top of Europe? Subscribe and follow, and come explore more record-breaking railways with us.",
    "kind": "clip",
    "clip": "My_trip_to_Jungfraujoch__Switzerland.mp4",
-   "start": 237,
+   "start": 207,
    "credit": "Jontsa73, CC BY 3.0",
-   "cx": 0.45
+   "cx": 0.5
   }
  ],
  "lexicon": {

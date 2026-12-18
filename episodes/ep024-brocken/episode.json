@@ -10,9 +10,9 @@
    "cap": "This real steam train puffs all the way up the highest mountain in northern Germany.",
    "kind": "clip",
    "clip": "Hsb_brocken_pfingsten_2023.mp4",
-   "start": 13,
+   "start": 14,
    "credit": "Gestumblindi, CC BY-SA 4.0",
-   "cx": 0.62
+   "cx": 0.5
   },
   {
    "head": "Since 1898",
@@ -75,9 +75,9 @@
    "cx": 0.5
   },
   {
-   "head": "140 km of narrow gauge",
-   "say": "Today it is part of the Harz narrow gauge network, about one hundred and forty kilometres long, the longest in Germany.",
-   "cap": "Today it is part of the Harz narrow gauge network, about 140 km long, the longest in Germany.",
+   "head": "Longest in Germany",
+   "say": "Today it belongs to the Harz narrow gauge network, the longest in Germany.",
+   "cap": "Today it belongs to the Harz narrow gauge network, the longest in Germany.",
    "kind": "clip",
    "clip": "Brockenbahn_2013_08_01.mp4",
    "start": 606,
