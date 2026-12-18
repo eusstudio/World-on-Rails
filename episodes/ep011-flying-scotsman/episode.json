@@ -26,8 +26,8 @@
   },
   {
    "head": "Non-stop to Edinburgh",
-   "say": "On the first of May, nineteen twenty eight, it hauled the first non-stop train from London to Edinburgh, three hundred and ninety two miles.",
-   "cap": "On 1 May 1928, it hauled the first non-stop train from London to Edinburgh, 392 miles.",
+   "say": "On the first of May, nineteen twenty eight, it hauled the first train to run from London to Edinburgh without stopping, three hundred and ninety two miles.",
+   "cap": "On 1 May 1928, it hauled the first train to run from London to Edinburgh without stopping, 392 miles.",
    "kind": "clip",
    "clip": "60103_Flying_Scotsman_on_The_Cathedrals_Express_at_Bristol_TM_May_23rd_2017.mp4",
    "start": 1385,
@@ -85,5 +85,8 @@
    "cx": 0.6
   }
  ],
- "lexicon": {}
+ "lexicon": {
+  "gresley": "ɡ ɹ ˈ ɛ z l i",
+  "nigel": "n ˈ I ʤ ə l"
+ }
 }
