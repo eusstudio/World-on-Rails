@@ -101,7 +101,7 @@
     },
     {
      "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
-     "start": 24,
+     "start": 64,
      "credit": "Araisyohei, CC BY 4.0",
      "w": 1
     },
@@ -160,9 +160,9 @@
      "w": 1.2
     },
     {
-     "clip": "Yamanote_Line___in_out_harajuku_station___on_tracks_near_ebisu___2023_July_30.webm",
-     "start": 21,
-     "credit": "Nesnad, CC BY-SA 4.0",
+     "clip": "Yamanotetrainline2009.ogv",
+     "start": 12,
+     "credit": "Nesnad, CC BY-SA 3.0",
      "w": 1
     }
    ]
@@ -535,20 +535,22 @@
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
      "start": 0,
      "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 1.2
+     "w": 0.95,
+     "speed": 0.72
     },
     {
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
-     "start": 8,
+     "start": 7,
      "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 1
+     "w": 0.75,
+     "speed": 0.75
     },
     {
      "clip": "Choshi_Electric_Railway___2021_05_23.webm",
      "start": 13,
      "credit": "Nesnad, CC BY-SA 4.0",
-     "w": 0.55,
-     "speed": 0.85
+     "w": 0.45,
+     "speed": 0.8
     }
    ]
   },
@@ -700,13 +702,13 @@
    "shots": [
     {
      "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
-     "start": 22,
+     "start": 97,
      "credit": "Araisyohei, CC BY 4.0",
      "w": 1
     },
     {
      "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
-     "start": 30,
+     "start": 31,
      "credit": "Araisyohei, CC BY 4.0",
      "w": 1
     }
@@ -729,7 +731,7 @@
     },
     {
      "clip": "Mode_change_for_dual_mode_vehicles_1__2022_02_as.webm",
-     "start": 96,
+     "start": 103,
      "credit": "Araisyohei, CC BY 4.0",
      "w": 0.8
     }
