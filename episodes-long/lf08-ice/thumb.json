@@ -1,6 +1,6 @@
 {
  "style": "poster",
- "source": {"clip": "Hamburg 20260815 Hauptbahnhof.webm", "t": 6},
+ "source": {"clip": "ICE arrives to Duisburg Hauptbahnhof 123322.webm", "t": 4},
  "crop": [0.5, 0.5, 1.1],
  "inset_source": {"clip": "Köln - Hohenzollernbrücke 01 (1) ies.ogv", "t": 10},
  "inset_crop": [0.5, 0.5, 1.1],
