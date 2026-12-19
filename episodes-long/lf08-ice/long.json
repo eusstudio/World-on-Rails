@@ -1,0 +1,820 @@
+{
+ "title": "Germany's ICE: the Intercity Express",
+ "out": "ice_4k.mp4",
+ "speed": 0.9,
+ "gap": 1.5,
+ "lead": 0.0,
+ "preview": {
+  "say": "Coming up: a test train that set a world record, a line with sixty one tunnels, the darkest day in high speed rail, a lounge where you look through the driver's cab, two trains that become one, and the ICE that runs all the way to Paris.",
+  "shots": [
+   [
+    8,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    25,
+    2
+   ],
+   [
+    35,
+    0
+   ]
+  ]
+ },
+ "subscribe": [
+  [
+   3,
+   0
+  ],
+  [
+   42,
+   0
+  ]
+ ],
+ "beats": [
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
+     "start": 3,
+     "credit": "NutzerAusBerlin, CC0",
+     "w": 1,
+     "speed": 0.8,
+     "title": "GERMANY'S ICE",
+     "sub": "The Intercity Express"
+    }
+   ]
+  },
+  {
+   "say": "A long, pale grey train with a red stripe glides into Hamburg's main station, the busiest railway station in Germany. On the platforms, crowds are waiting. This is the ICE, the Intercity Express, the fastest train in Germany and the flagship of its railways.",
+   "shots": [
+    {
+     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
+     "start": 9,
+     "credit": "NutzerAusBerlin, CC0",
+     "w": 1
+    },
+    {
+     "clip": "Bahnhof_Limburg_S_d___Durchfahrt_ICE4_na_904dc7e9.webm",
+     "start": 7,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Hamburg's main station opened in 1906. Today it is the second busiest station in Europe, after the Gare du Nord in Paris. Its great hall of iron and glass was modelled on a machine hall from the Paris World's Fair of 1889, and around half a million passengers pass through it every day.",
+   "shots": [
+    {
+     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
+     "start": 45,
+     "credit": "NutzerAusBerlin, CC0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Hamburg_20260815_Hauptbahnhof.webm",
+     "start": 25,
+     "credit": "NutzerAusBerlin, CC0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "say": "For thirty five years, ICE trains have linked Germany's great cities at up to three hundred kilometres an hour, and they run on to Paris, Amsterdam, Brussels, Vienna and Switzerland. This is the story of how Germany built its fast trains, the tragedy that changed them, and the trains that run today.",
+   "shots": [
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 18,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_9983948f.webm",
+     "start": 22,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "_20260502__Trains_speed_past_Bitterfeld_station.webm",
+     "start": 64,
+     "credit": "Roy Zuo, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ICE_3_neo_8039_auf_Strecke_Hannover_Hameln.webm",
+     "start": 2,
+     "credit": "Raugeier, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Through the hills",
+   "say": "In the nineteen seventies, West Germany began to build its first new lines for fast trains. The longest runs for three hundred and twenty seven kilometres from Hanover to Wuerzburg, through the wooded hills of central Germany.",
+   "shots": [
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_8e21b6dd.webm",
+     "start": 12,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "Bahnhof_Limburg_S_d___Fahrt_eines_ICE3_n_ef086471.webm",
+     "start": 4,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "It needed sixty one tunnels, with a total length of about one hundred and twenty one kilometres, and nearly three hundred bridges. Its Landruecken Tunnel, almost eleven kilometres long, is the longest tunnel in Germany. And unlike the French lines, it was built for freight as well. At night, when the fast trains rest, heavy goods trains use the same tracks, and the heaviest need two locomotives to climb its grades. The full line opened on the second of June 1991.",
+   "shots": [
+    {
+     "clip": "Bahnhof_Limburg_S_d___Fahrt_eines_ICE3_n_1def4d70.webm",
+     "start": 8,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 420,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1,
+     "speed": 0.85
+    },
+    {
+     "clip": "ICEtrain_Germany_December2015.ogv",
+     "start": 11,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "To test the new lines, engineers built a prototype, the InterCityExperimental, which began its trials in 1985. On the first of May 1988, it reached four hundred and six point nine kilometres an hour, a world speed record at the time. It was retired in 1996 and replaced by a new test train, the ICE S, seen here crossing a viaduct at three hundred kilometres an hour.",
+   "shots": [
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 316,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "ICE_S_mit_300_kmh_auf_St_bnitztalbr_cke_baccc1bb.ogv",
+     "start": 0,
+     "credit": "Andre_de, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_0.mp4",
+     "start": 0,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "1991",
+   "say": "On the twenty ninth of May 1991, the ICE network was officially opened at Kassel Wilhelmshoehe. A few days later, on the second of June, the same day the Hanover to Wuerzburg line opened in full, the first scheduled ICE left Hamburg Altona for Munich. From then on, the trains ran every hour.",
+   "shots": [
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_0.mp4",
+     "start": 26,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 0,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "The first trains, the ICE one, had a power car at each end and ran at up to two hundred and eighty kilometres an hour. Sixty were built. In that first year, five point one million people rode the ICE. By 1995 it was twenty seven million, and by the year two thousand, more than forty one million.",
+   "shots": [
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 12,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "ICE_Bahnhof_Lichterfelde_Ost.webm",
+     "start": 5,
+     "credit": "Lukas Beck, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ICE_Bahnhof_Lichterfelde_Ost.webm",
+     "start": 8,
+     "credit": "Lukas Beck, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.7
+    }
+   ]
+  },
+  {
+   "say": "The ICE was designed to stand out. Every train is painted pale grey, with a red stripe along the bottom, a continuous black band of windows, and oval windows in the doors. More versions soon followed: forty six ICE two trains from 1996, and seventy one ICE T trains from 1999, with a top speed of two hundred and thirty kilometres an hour.",
+   "shots": [
+    {
+     "clip": "ICE_arrives_to_Duisburg_Hauptbahnhof_123322.webm",
+     "start": 3,
+     "credit": "Quahadi, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "_20260502__Trains_speed_past_Bitterfeld_station.webm",
+     "start": 66,
+     "credit": "Roy Zuo, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 27,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "chapter": "Eschede",
+   "say": "Then, on the third of June 1998, came the darkest day in the story of high speed rail. ICE eight eight four, travelling from Munich to Hamburg, was running at about two hundred kilometres an hour near the village of Eschede, when a steel tyre on one of its wheels, weakened by metal fatigue, broke apart.",
+   "shots": [
+    {
+     "clip": "ICEtrain_Germany_December2015.ogv",
+     "start": 16,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_175.mp4",
+     "start": 2,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "The broken tyre caught a set of points. Carriages were thrown against the pier of a road bridge, which collapsed onto the train. One hundred and one people were killed. It is still the worst high speed rail disaster in the world.",
+   "shots": [
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_175.mp4",
+     "start": 8,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 20,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Within weeks, wheels of that design were replaced with solid, one piece wheels. Train windows were changed so that rescuers could break through them more easily, and switches near bridges and other obstacles were checked across the whole German network. Today at Eschede, one hundred and one wild cherry trees stand beside the tracks, one for each person who died. The memorial was opened in 2001.",
+   "shots": [
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_8e21b6dd.webm",
+     "start": 18,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_175.mp4",
+     "start": 12,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 8,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 34,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "chapter": "The ICE 3",
+   "say": "In two thousand, a new generation arrived, the ICE three. It has no locomotive at all. Its motors are spread out under the carriages along the whole train, so every part of it can carry passengers. It is certified for three hundred and thirty kilometres an hour, and on trial runs one reached three hundred and sixty eight. The first ICE three trains entered service in November two thousand, between Cologne and Amsterdam. Some were built to run on four different European power systems, so they could cross into the Netherlands, Belgium and France.",
+   "shots": [
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 14,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "ICE_arrives_to_Duisburg_Hauptbahnhof_123322.webm",
+     "start": 14,
+     "credit": "Quahadi, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "ICE_3_neo_8039_auf_Strecke_Hannover_Hameln.webm",
+     "start": 3,
+     "credit": "Raugeier, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Behind the driver there is a surprise. Only a glass wall separates the cab from a small lounge of passenger seats, so travellers can look straight through the cab at the track.",
+   "shots": [
+    {
+     "clip": "Blick_aus_ICE_Lounge_durch_den_F_hrersta_b768347c.webm",
+     "start": 0,
+     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.5
+    }
+   ]
+  },
+  {
+   "say": "This view was filmed from the lounge on a journey from Cologne to Berlin, looking back through the cab at the end of the train, as the line runs on through the pine forests.",
+   "shots": [
+    {
+     "clip": "Blick_aus_ICE_Lounge_durch_den_F_hrersta_b768347c.webm",
+     "start": 12,
+     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ICE_arrives_to_Duisburg_Hauptbahnhof_123322.webm",
+     "start": 20,
+     "credit": "Quahadi, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Cologne to Frankfurt",
+   "say": "Its power was needed for a new line from Cologne to Frankfurt. Construction began in December 1995, and the first passengers rode the whole line on the first of August 2002. Its gradients reach four percent, too steep for many trains, but the ICE three can climb them at speed. The line is one hundred and eighty kilometres long, and it brings the two cities about an hour apart, with new stations at Montabaur and Limburg Sued along the way, and a long distance station right at Frankfurt airport, opened in 1999. Up to fifteen thousand people worked on it, and it cost about six billion euros.",
+   "shots": [
+    {
+     "clip": "Bahnhof_Limburg_S_d___Fahrt_eines_ICE3_n_ef086471.webm",
+     "start": 4,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.65
+    },
+    {
+     "clip": "Bahnhof_Limburg_S_d___Durchfahrt_ICE4_na_904dc7e9.webm",
+     "start": 7,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.45
+    },
+    {
+     "clip": "ICE_arrives_to_Duisburg_Hauptbahnhof_123322.webm",
+     "start": 0,
+     "credit": "Quahadi, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 30,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "chapter": "Two trains become one",
+   "say": "ICE trains can also join together. In Leipzig, home to Europe's largest railway station by floor area, opened in 1915, with more than eighty three thousand square metres of floor, a second train eases up to the first. Behind a flap in its nose waits an automatic coupler. The two meet, lock together, and in a few moments two trains have become one.",
+   "shots": [
+    {
+     "clip": "Scharfenberg_coupler_in_action_ICE_Leipzig.webm",
+     "start": 19,
+     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "w": 1,
+     "crop_zoom": 1.35,
+     "cy": 1.0
+    },
+    {
+     "clip": "Scharfenberg_coupler_in_action_ICE_Leipzig.webm",
+     "start": 38,
+     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "Scharfenberg_coupler_in_action_ICE_Leipzig.webm",
+     "start": 50,
+     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Later on the journey, joined trains can split again, so one train leaving a city can end up serving two different destinations.",
+   "shots": [
+    {
+     "clip": "Scharfenberg_coupler_in_action_ICE_Leipzig.webm",
+     "start": 44,
+     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Scharfenberg_coupler_in_action_ICE_Leipzig.webm",
+     "start": 56,
+     "credit": "Raimond Spekking, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.7
+    }
+   ]
+  },
+  {
+   "chapter": "The Hohenzollern Bridge",
+   "say": "In Cologne, ICE trains cross the Rhine on the Hohenzollern Bridge, right beside the city's great cathedral. More than twelve hundred trains cross it every day, making it the busiest railway bridge in Germany. It is about four hundred metres long, and statues of Prussian kings and German emperors on horseback stand guard at its ramps.",
+   "shots": [
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 2,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_0.mp4",
+     "start": 8,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "The bridge was opened in 1911 by Kaiser Wilhelm the Second. It was blown up in March 1945, in the last weeks of the Second World War, and rebuilt afterwards. Pedestrians could cross again by 1948, and the rebuilding was finished in 1959. Since 2008, visitors have covered its railings with love locks, hundreds of thousands of them.",
+   "shots": [
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_175.mp4",
+     "start": 0,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 20,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "K_ln_Hauptbahnhof__Juli_2020_02_part_1_o_9a4eeb0d_0.mp4",
+     "start": 18,
+     "credit": "C.Suthorn, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The newest trains",
+   "say": "In 2017, after trials with passengers that began in October 2016, came the ICE four, built by Siemens, with a top speed of up to two hundred and sixty five kilometres an hour. One hundred and thirty seven were built, and the longest, with thirteen carriages, is three hundred and seventy four metres long and has nine hundred and eighteen seats.",
+   "shots": [
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_9983948f.webm",
+     "start": 22,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "_20260502__Trains_speed_past_Bitterfeld_station.webm",
+     "start": 70,
+     "credit": "Roy Zuo, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Since 2022, the ICE three neo has joined the fleet, with ninety ordered, running at up to three hundred and twenty kilometres an hour. It belongs to the Velaro family built by Siemens, and Velaro trains now run in Spain, China, Russia, Turkey, and under the English Channel.",
+   "shots": [
+    {
+     "clip": "ICE_3_neo_8039_auf_Strecke_Hannover_Hameln.webm",
+     "start": 2,
+     "credit": "Raugeier, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.6
+    },
+    {
+     "clip": "Berlin_Gesundbrunnen_stasjon_2026_03_28_ICE_1163.webm",
+     "start": 9,
+     "credit": "LarsMueller, CC0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ICE_3_neo_8039_auf_Strecke_Hannover_Hameln.webm",
+     "start": 6,
+     "credit": "Raugeier, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "_20260502__Trains_speed_past_Bitterfeld_station.webm",
+     "start": 62,
+     "credit": "Roy Zuo, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "Across borders",
+   "say": "ICE trains do not stop at the border. They run to Amsterdam and Brussels, to Vienna by way of Nuremberg, Passau and Linz, to Basel and Zurich, and deep into the Swiss Alps at Interlaken and Chur, and on French high speed lines they reach three hundred and twenty kilometres an hour. Here at Saarbruecken, an ICE is arriving on its way to Paris.",
+   "shots": [
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 13,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 24,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1
+    },
+    {
+     "clip": "Saarbr_cken_Eurobahnhof_Hauptbahnhof_Ein_6242fc0c.mpg",
+     "start": 32,
+     "credit": "Andreas heiske, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "say": "And since December 2024, a direct ICE has linked Berlin and Paris, by way of Frankfurt, Karlsruhe and Strasbourg, in about eight hours.",
+   "shots": [
+    {
+     "clip": "Berlin_Gesundbrunnen_stasjon_2026_03_28_ICE_1163.webm",
+     "start": 8,
+     "credit": "LarsMueller, CC0",
+     "w": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "TGVs__ICE_3_and_V250.webm",
+     "start": 424,
+     "credit": "francis vlijter, CC BY 3.0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_8e21b6dd.webm",
+     "start": 11,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "chapter": "The network today",
+   "say": "Today Germany has nearly one thousand seven hundred kilometres of high speed line, from Hanover to Berlin, Nuremberg to Erfurt and Erfurt to Leipzig, joined by many more upgraded older lines. By 2015, the ICE had carried about one and a quarter billion passengers, and in 2019 almost one hundred million rode it in a single year.",
+   "shots": [
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 15,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_9983948f.webm",
+     "start": 25,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "Bahnhof_Limburg_S_d___Fahrt_eines_ICE3_n_1def4d70.webm",
+     "start": 9,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 5,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_8e21b6dd.webm",
+     "start": 15,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "chapter": "Outro",
+   "say": "From a record breaking prototype to trains that cross half of Europe, the ICE has become the face of fast travel in Germany. Would you take the ICE from Berlin to Paris, or fly? Tell me in the comments, and if you enjoyed this journey, subscribe and follow World on Rails for the next one.",
+   "shots": [
+    {
+     "clip": "ICE_arrives_to_Duisburg_Hauptbahnhof_123322.webm",
+     "start": 8,
+     "credit": "Quahadi, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.9
+    },
+    {
+     "clip": "K_ln___Hohenzollernbr_cke_01__1__ies_78ad327d.ogv",
+     "start": 28,
+     "credit": "Frank Vincentz, CC BY-SA 3.0",
+     "w": 1,
+     "speed": 0.7
+    },
+    {
+     "clip": "Bahnhof_Gro__Gerau_Dornberg___Durchfahrt_9983948f.webm",
+     "start": 26,
+     "credit": "ManuelB701, CC0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 9,
+   "gap": 0.0,
+   "shots": [
+    {
+     "clip": "ICEtrain_Germany_December2015.ogv",
+     "start": 13,
+     "credit": "Nesnad, CC BY-SA 4.0",
+     "w": 1,
+     "speed": 0.8
+    }
+   ]
+  }
+ ],
+ "lexicon": {
+  "gare": "ɡ ˈ ɑ ɹ",
+  "du": "d ˈ u",
+  "ingolstadt": "ˈ ɪ n ɡ ɔ l ʃ t ɑ t",
+  "interlaken": "ˈ ɪ n t ə ɹ l ˌ ɑ k ə n",
+  "limburg": "l ˈ ɪ m b ʊ ɹ ɡ",
+  "linz": "l ˈ ɪ n t s",
+  "passau": "p ˈ ɑ s W",
+  "wilhelm": "v ˈ ɪ l h ɛ l m",
+  "neo": "n ˈ i O",
+  "ice": "ˌ I s ˌ i ˈ i",
+  "wuerzburg": "v ˈ ʊ ɹ t s b ʊ ɹ ɡ",
+  "landruecken": "l ˈ ɑ n t ɹ ʊ k ə n",
+  "eschede": "ˈ ɛ ʃ ə d ə",
+  "saarbruecken": "z ɑ ɹ b ɹ ˈ ʊ k ə n",
+  "altona": "ˈ ɑ l t O n ə",
+  "wilhelmshoehe": "v ˈ ɪ l h ɛ l m s h ˌ ə ə",
+  "velaro": "v ɛ l ˈ ɑ ɹ O",
+  "montabaur": "m ˈ ɔ n t ə b W ɹ",
+  "sued": "z ˈ u d",
+  "intercityexperimental": "ˌ ɪ n t ə ɹ s ˌ ɪ t i ɪ k s p ˌ ɛ ɹ ə m ˈ ɛ n t ə l",
+  "hohenzollern": "h ˈ O ə n t s ˌ ɔ l ə ɹ n"
+ }
+}

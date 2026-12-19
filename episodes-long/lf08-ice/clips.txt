@@ -1,0 +1,24 @@
+clip|Hamburg 20260815 Hauptbahnhof.webm
+clip|Saarbrücken Eurobahnhof Hauptbahnhof Einfahrt des ICE-9558 nach Paris am 11. September 2026.mpg
+clip|ICE Bahnhof Lichterfelde Ost.webm
+clip|ICEtrain-Germany-December2015.ogv
+clip|Köln Hauptbahnhof, Juli 2020 02 part 1 of 2.webm|0|36
+clip|Köln Hauptbahnhof, Juli 2020 02 part 1 of 2.webm|175|20
+clip|Bahnhof Groß Gerau-Dornberg - Durchfahrt ICE4 nach Frankfurt.webm
+clip|Bahnhof Groß Gerau-Dornberg - Durchfahrt ICE4 nach Mannheim.webm
+clip|(20260502) Trains speed past Bitterfeld station.webm
+clip|Köln - Hohenzollernbrücke 01 (1) ies.ogv
+clip|Berlin Gesundbrunnen stasjon 2026-03-28 ICE 1163.webm
+clip|Blick aus ICE-Lounge durch den Führerstand nach hinten.webm
+clip|Scharfenberg coupler in action ICE Leipzig.webm
+clip|ICE 3 neo 8039 auf Strecke Hannover-Hameln.webm
+clip|ICE arrives to Duisburg Hauptbahnhof 123322.webm
+clip|Bahnhof Limburg-Süd - Fahrt eines ICE3 nach Frankfurt.webm
+clip|Bahnhof Limburg-Süd - Fahrt eines ICE3 nach Köln.webm
+clip|Bahnhof Limburg-Süd - Durchfahrt ICE4 nach Frankfurt.webm
+clip|ICE-S mit 300 kmh auf Stöbnitztalbrücke.ogv
+clip|TGVs, ICE 3 and V250.webm
+# background music (calm, free licence), played in this order
+music|Brahms - Intermezzo, Op. 117, No. 1.ogg
+music|Mozart - String Quartet No. 15 in D minor, K421 - II. Andante (Musopen String Quartet).flac
+music|Brahms - Intermezzo in A Op-118 No-2 (Piano Performance by eldüendesüarez).wav

@@ -1,0 +1,13 @@
+{
+ "style": "poster",
+ "source": {"clip": "Hamburg 20260815 Hauptbahnhof.webm", "t": 6},
+ "crop": [0.5, 0.5, 1.1],
+ "inset_source": {"clip": "Köln - Hohenzollernbrücke 01 (1) ies.ogv", "t": 10},
+ "inset_crop": [0.5, 0.5, 1.1],
+ "inset": [0.84, 0.31, 0.22],
+ "arrow_from": [0.5, 0.2],
+ "title": ["Germany's", "ICE TRAIN"],
+ "hook": [["An ICE That Hit", "white"], ["406.9 KM/H", "yellow"], ["In 1988!", "white"]],
+ "question": "Germany's {Fastest} Train",
+ "cta": ["Look Through", "the Driver's Cab!"]
+}

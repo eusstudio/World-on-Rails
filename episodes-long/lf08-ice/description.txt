@@ -1,0 +1,36 @@
+The ICE, Germany's Intercity Express, has linked the country's great cities at up to 300 km/h since 1991. Hear its story: the Hanover to Würzburg line with 61 tunnels, the InterCityExperimental and its 406.9 km/h record in 1988, the first scheduled ICE from Hamburg to Munich, the Eschede disaster of 1998 and what changed after it, the ICE 3 with a lounge behind the driver's cab, the steep Cologne to Frankfurt line, two trains coupling into one at Leipzig, the Hohenzollern Bridge in Cologne, the ICE 4 and ICE 3neo, and the direct ICE from Berlin to Paris.
+
+Narration: AI voice (Kokoro). Footage: real, from Wikimedia Commons, credited below. Licences: CC BY-SA, CC BY and CC0. Footage has been cropped, graded and sharpened; some footage is upscaled. No footage of the InterCityExperimental or of Eschede is shown; footage of other ICE trains runs under those parts of the story.
+
+Chapters
+{CHAPTERS}
+
+Sources
+Intercity Express (Wikipedia): https://en.wikipedia.org/wiki/Intercity_Express
+Hanover–Würzburg high-speed railway (Wikipedia): https://en.wikipedia.org/wiki/Hanover%E2%80%93W%C3%BCrzburg_high-speed_railway
+Cologne–Frankfurt high-speed rail line (Wikipedia): https://en.wikipedia.org/wiki/Cologne%E2%80%93Frankfurt_high-speed_rail_line
+ICE 3 (Wikipedia): https://en.wikipedia.org/wiki/ICE_3
+ICE 4 (Wikipedia): https://en.wikipedia.org/wiki/ICE_4
+Eschede train disaster (Wikipedia): https://en.wikipedia.org/wiki/Eschede_train_disaster
+Hohenzollern Bridge (Wikipedia): https://en.wikipedia.org/wiki/Hohenzollern_Bridge
+Hamburg Hauptbahnhof (Wikipedia): https://en.wikipedia.org/wiki/Hamburg_Hauptbahnhof
+Leipzig Hauptbahnhof (Wikipedia): https://en.wikipedia.org/wiki/Leipzig_Hauptbahnhof
+High-speed rail in Europe (Wikipedia): https://en.wikipedia.org/wiki/High-speed_rail_in_Europe
+
+Footage credits (Wikimedia Commons; full list of file names: https://github.com/eusstudio/World-on-Rails/blob/main/episodes-long/lf08-ice/credits.md)
+- NutzerAusBerlin, CC0: footage at Hamburg Hauptbahnhof
+- Andreas heiske, CC BY-SA 4.0: footage at Saarbrücken Hauptbahnhof
+- Lukas Beck, CC BY-SA 4.0: footage at Lichterfelde Ost
+- Nesnad, CC BY-SA 4.0: footage "ICEtrain-Germany-December2015"
+- C.Suthorn, CC BY-SA 4.0: footage at Köln Hauptbahnhof
+- ManuelB701, CC0: footage at Groß Gerau-Dornberg and Limburg Süd
+- Roy Zuo, CC BY-SA 4.0: footage at Bitterfeld
+- Frank Vincentz, CC BY-SA 3.0: footage of the Hohenzollern Bridge
+- LarsMueller, CC0: footage at Berlin Gesundbrunnen
+- Raimond Spekking, CC BY-SA 4.0: footage from an ICE lounge and of coupling at Leipzig
+- Raugeier, CC BY-SA 4.0: footage of ICE 3neo 8039
+- Quahadi, CC BY-SA 4.0: footage at Duisburg Hauptbahnhof
+- Andre_de, CC BY-SA 4.0: footage of the ICE S on the Stöbnitz valley bridge
+- francis vlijter, CC BY 3.0: footage "TGVs, ICE 3 and V250"
+
+Music: Johannes Brahms, Intermezzo Op. 117 No. 1 (La Pianista, CC BY-SA 3.0) and Intermezzo Op. 118 No. 2 (eldüendesüarez, CC BY-SA 4.0); Wolfgang Amadeus Mozart, String Quartet No. 15, K. 421, II. Andante (Musopen String Quartet, public domain) (via Wikimedia Commons).
