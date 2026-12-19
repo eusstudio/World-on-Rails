@@ -1,0 +1,100 @@
+{
+ "tag": "STRANGE RAILWAYS #2",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "No engine on board",
+   "say": "Since eighteen seventy three, San Francisco's cable cars have climbed these hills with no engine on board. So how?",
+   "cap": "Since 1873, San Francisco's cable cars have climbed these hills with no engine on board. So how?",
+   "kind": "clip",
+   "clip": "Cable_Car.mp4",
+   "start": 17,
+   "credit": "Editor (YouTube), CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "A cable under the street",
+   "say": "Under the street, a steel cable runs nonstop at nine and a half miles an hour.",
+   "cap": "Under the street, a steel cable runs nonstop at 9.5 mph (15.3 km/h).",
+   "kind": "clip",
+   "clip": "Cable_Car.mp4",
+   "start": 25,
+   "credit": "Editor (YouTube), CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "img": "sf_wheels.jpg",
+   "credit": "Jaredzimmerman (WMF), CC BY-SA 4.0",
+   "head": "The powerhouse",
+   "kind": "photo",
+   "kb": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "say": "Huge wheels in a powerhouse, on the same site since eighteen eighty eight, keep every cable moving.",
+   "cap": "Huge wheels in a powerhouse, on the same site since 1888, keep every cable moving."
+  },
+  {
+   "head": "Grab and let go",
+   "say": "To go, the grip operator clamps onto the moving cable. To stop, they let go.",
+   "cap": "To go, the grip operator clamps onto the moving cable. To stop, they let go.",
+   "kind": "clip",
+   "clip": "San_Francisco_2016_le_cable_car.mp4",
+   "start": 0,
+   "credit": "Pierre André, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Market Street, 1906",
+   "say": "This film rode a cable car down Market Street in nineteen oh six, just weeks before the great earthquake.",
+   "cap": "This film rode a cable car down Market Street in 1906, just weeks before the great earthquake.",
+   "kind": "clip",
+   "clip": "A_Trip_Down_Market_Street__1906_.mp4",
+   "start": 9,
+   "credit": "Miles Brothers, public domain",
+   "cx": 0.5,
+   "vf": "format=yuv420p,colorlevels=rimin=0.06:gimin=0.06:bimin=0.06:rimax=0.92:gimax=0.92:bimax=0.92,eq=contrast=1.12:gamma=1.05,curves=m='0/0 0.12/0.09 0.5/0.53 0.86/0.91 1/1',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
+  },
+  {
+   "head": "Turned by hand",
+   "say": "At the end of the line, crews turn each car around on a turntable, by hand.",
+   "cap": "At the end of the line, crews turn each car around on a turntable, by hand.",
+   "kind": "clip",
+   "clip": "Turning_arround.mp4",
+   "start": 0,
+   "credit": "AK-Bino, CC BY-SA 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Saved by the city",
+   "say": "When the city tried to scrap them in nineteen forty seven, its people fought back and won. Today they're the world's last hand operated cable cars.",
+   "cap": "When the city tried to scrap them in 1947, its people fought back and won. Today they're the world's last manually operated cable car system.",
+   "kind": "clip",
+   "clip": "San_Francisco_2016_le_cable_car.mp4",
+   "start": 12,
+   "credit": "Pierre André, CC BY-SA 4.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Hold on tight!",
+   "say": "Would you ride on the running board? Subscribe and follow, and roll along with us to the next great railway.",
+   "cap": "Would you ride on the running board? Subscribe and follow, and roll along with us to the next great railway.",
+   "kind": "clip",
+   "clip": "Cable_Car.mp4",
+   "start": 29,
+   "credit": "Editor (YouTube), CC BY 3.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {}
+}

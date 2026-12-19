@@ -1,0 +1,30 @@
+{
+ "flag": "US",
+ "title": "San Francisco's Cable Cars",
+ "headline": "NO ENGINE",
+ "claims": [
+  "Pulled by a Hidden Cable!",
+  "Turned Around by Hand!"
+ ],
+ "question": "How Do They {Climb These Hills}?",
+ "source": {
+  "clip": "Cable Car.webm",
+  "t": 26
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.55,
+   0.6
+  ]
+ ]
+}

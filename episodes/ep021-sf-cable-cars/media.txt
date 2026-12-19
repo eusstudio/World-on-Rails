@@ -1,0 +1,10 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Cable Car.webm|0|40
+clip|San Francisco 2016 le cable car.ogv|0|32
+clip|Turning arround.webm|0|30
+clip|A Trip Down Market Street (1906).webm|50|35
+photo|Engines and winding wheels of the San Francisco cable car system.jpg|sf_wheels.jpg
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 3 in B major, Op. 9 No. 3 (Xuan He).flac|0
