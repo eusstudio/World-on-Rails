@@ -21,7 +21,7 @@
    ],
    [
     25,
-    1
+    0
    ],
    [
     35,
@@ -564,15 +564,16 @@
    "shots": [
     {
      "clip": "Toeristische_trein__Tadami_sen_Mankitsu__6daa8175.webm",
-     "start": 0,
+     "start": 5,
      "credit": "Baoshin, CC BY 3.0",
-     "w": 1
+     "w": 1.4,
+     "speed": 0.6
     },
     {
-     "clip": "Toeristische_trein__Tadami_sen_Mankitsu__6daa8175.webm",
-     "start": 7,
-     "credit": "Baoshin, CC BY 3.0",
-     "w": 1
+     "clip": "_____110_______2020_4_27__2__5d1db22e.webm",
+     "start": 128,
+     "credit": "@tamaina, CC BY 3.0",
+     "w": 0.6
     }
    ]
   },
