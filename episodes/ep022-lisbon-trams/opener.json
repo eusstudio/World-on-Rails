@@ -1,0 +1,30 @@
+{
+ "flag": "PT",
+ "title": "Lisbon's Yellow Trams",
+ "headline": "SINCE 1873",
+ "claims": [
+  "Streets Barely Wide Enough!",
+  "A Funicular Since 1892!"
+ ],
+ "question": "How Do They {Fit Through} These Streets?",
+ "source": {
+  "clip": "Trams & Trolleys of Lisbon.webm",
+  "t": 26
+ },
+ "crop": [
+  0.5,
+  0.5,
+  1.0
+ ],
+ "seconds": 1.0,
+ "arrow": [
+  [
+   0.82,
+   0.44
+  ],
+  [
+   0.55,
+   0.6
+  ]
+ ]
+}

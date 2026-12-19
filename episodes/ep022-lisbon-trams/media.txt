@@ -1,0 +1,8 @@
+# Real footage and photos fetched from Wikimedia Commons on the runner.
+# clip | Commons file name | start seconds | length seconds
+# photo | Commons file name | local name
+clip|Trams in Lisbon - Straßenbahnen Lisboa - Lisszaboni villamosok.webm|0|125
+clip|Trams & Trolleys of Lisbon.webm|0|90
+clip|Lisbon Bica Funicular - Lissabon Seilbahn - Lisszaboni felvonó - Lisboa Carris.webm|60|140
+# background music (soothing, free licence, a different track for every Short)
+music|Chopin - Nocturne No. 10 in A-flat major, Op. 32 No. 2 (Olga Gurevich).flac|0
