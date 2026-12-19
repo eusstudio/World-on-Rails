@@ -50,7 +50,7 @@
    "cap": "The most famous is Tram 28. It rattles from Martim Moniz through Graça, past the cathedral and Chiado, to Campo de Ourique.",
    "kind": "clip",
    "clip": "Trams_in_Lisbon___Stra_enbahnen_Lisboa___f5090d08.mp4",
-   "start": 68,
+   "start": 81,
    "credit": "jazzcool, CC BY 3.0",
    "cx": 0.5
   },
@@ -72,7 +72,8 @@
    "clip": "Lisbon_Bica_Funicular___Lissabon_Seilbah_c498844e.mp4",
    "start": 14,
    "credit": "jazzcool, CC BY 3.0",
-   "cx": 0.5
+   "cx": 0.5,
+   "vf": "format=yuv420p,eq=contrast=1.1:saturation=1.25:gamma=0.9,curves=m='0/0 0.12/0.09 0.5/0.47 0.86/0.84 1/0.97',unsharp=13:11:0.4:3:3:0,unsharp=5:5:0.6:5:5:0"
   },
   {
    "head": "One cable, two cars",
