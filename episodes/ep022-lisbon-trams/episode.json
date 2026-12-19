@@ -1,0 +1,99 @@
+{
+ "tag": "CITY RAILWAYS #7",
+ "speed": 1.1,
+ "style": "real",
+ "out": "video.mp4",
+ "scenes": [
+  {
+   "head": "Lisbon's yellow trams",
+   "say": "In Lisbon, little yellow trams squeeze through streets barely wider than they are.",
+   "cap": "In Lisbon, little yellow trams squeeze through streets barely wider than they are.",
+   "kind": "clip",
+   "clip": "Trams___Trolleys_of_Lisbon.mp4",
+   "start": 22,
+   "credit": "Brian Lockwood, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Horses first",
+   "say": "The first trams here were pulled by horses, back in eighteen seventy three.",
+   "cap": "The first trams here were pulled by horses, back in 1873.",
+   "kind": "clip",
+   "clip": "Trams_in_Lisbon___Stra_enbahnen_Lisboa___f5090d08.mp4",
+   "start": 4,
+   "credit": "jazzcool, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Narrow tracks",
+   "say": "Electric trams took over in nineteen oh one, on narrow tracks just nine hundred millimetres apart.",
+   "cap": "Electric trams took over in 1901, on narrow tracks just 900 mm apart.",
+   "kind": "clip",
+   "clip": "Trams_in_Lisbon___Stra_enbahnen_Lisboa___f5090d08.mp4",
+   "start": 38,
+   "credit": "jazzcool, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "27 lines, then 6",
+   "say": "At its peak, in nineteen fifty nine, the network had twenty seven lines. Today, six are left.",
+   "cap": "At its peak, in 1959, the network had 27 lines. Today, six are left.",
+   "kind": "clip",
+   "clip": "Trams___Trolleys_of_Lisbon.mp4",
+   "start": 47,
+   "credit": "Brian Lockwood, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "Tram 28",
+   "say": "The most famous is Tram twenty eight. It rattles from Martim Moniz through Graca, past the cathedral and Chiado, to Campo de Ourique.",
+   "cap": "The most famous is Tram 28. It rattles from Martim Moniz through Graça, past the cathedral and Chiado, to Campo de Ourique.",
+   "kind": "clip",
+   "clip": "Trams_in_Lisbon___Stra_enbahnen_Lisboa___f5090d08.mp4",
+   "start": 68,
+   "credit": "jazzcool, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "45 vintage trams",
+   "say": "Lisbon still keeps forty five of these historic little trams in service.",
+   "cap": "Lisbon still keeps 45 of these historic little trams in service.",
+   "kind": "clip",
+   "clip": "Trams___Trolleys_of_Lisbon.mp4",
+   "start": 72,
+   "credit": "Brian Lockwood, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "The Bica funicular",
+   "say": "Nearby, the Bica funicular first hauled riders up one steep street in eighteen ninety two.",
+   "cap": "Nearby, the Bica funicular first hauled riders up one steep street in 1892.",
+   "kind": "clip",
+   "clip": "Lisbon_Bica_Funicular___Lissabon_Seilbah_c498844e.mp4",
+   "start": 14,
+   "credit": "jazzcool, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "One cable, two cars",
+   "say": "Its two cars share one cable, so as one climbs, the other rolls down.",
+   "cap": "Its two cars share one cable, so as one climbs, the other rolls down.",
+   "kind": "clip",
+   "clip": "Lisbon_Bica_Funicular___Lissabon_Seilbah_c498844e.mp4",
+   "start": 124,
+   "credit": "jazzcool, CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "head": "All aboard!",
+   "say": "Would you ride Tram twenty eight? Subscribe and follow, and hop aboard with us for the next ride through history.",
+   "cap": "Would you ride Tram 28? Subscribe and follow, and hop aboard with us for the next ride through history.",
+   "kind": "clip",
+   "clip": "Trams_in_Lisbon___Stra_enbahnen_Lisboa___f5090d08.mp4",
+   "start": 98,
+   "credit": "jazzcool, CC BY 3.0",
+   "cx": 0.5
+  }
+ ],
+ "lexicon": {}
+}

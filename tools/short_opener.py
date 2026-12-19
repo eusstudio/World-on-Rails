@@ -4,7 +4,7 @@ a red and a yellow brush claim; a red arrow at the train; a torn-paper box with 
 (part in red) and a big red question mark.
 
 EP/opener.json:
-  {"flag": "JP",                                   # JP CH US GB-SCT GB DE AT CN IN FR TH NO HK BR VN RU (or omit)
+  {"flag": "JP",                                   # JP CH US GB-SCT GB DE AT CN IN FR TH NO HK BR VN RU PT (or omit)
    "title": "Japan's Bullet Train",
    "headline": "60 YEARS",
    "claims": ["0 Crash Deaths!", "Billions of Riders!"],        # red brush (white text), yellow brush (black text)
@@ -161,6 +161,10 @@ def flag(code, w=170, h=114):
         d.polygon(pts, fill=(255, 205, 0))
     elif code == "RU":
         for i, c in enumerate([WHITE, (0, 57, 166), (213, 43, 30)]): d.rectangle([0, i * h / 3, w, (i + 1) * h / 3], fill=c)
+    elif code == "PT":
+        d.rectangle([0, 0, w, h], fill=(218, 41, 28)); d.rectangle([0, 0, w * 0.4, h], fill=(4, 106, 56))
+        r = h * 0.22; d.ellipse([w * 0.4 - r, h / 2 - r, w * 0.4 + r, h / 2 + r], outline=(255, 225, 0), width=4)
+        s = h * 0.11; d.rectangle([w * 0.4 - s * 0.8, h / 2 - s, w * 0.4 + s * 0.8, h / 2 + s], fill=WHITE, outline=(218, 41, 28), width=2)
     else:
         return None
     f = f.convert("RGBA")

@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - env: { WORDS: "${{ inputs.words }}", KIND: "${{ inputs.kind || 'audio' }}" }
+      - env: { WORDS: "${{ inputs.words }}", KIND: "${{ inputs.kind || 'audio' }}", FULL: "1" }
         run: |
           IFS=';' read -ra S <<< "$WORDS"
           python3 tools/find_music.py "${S[@]}" | tee -a "$GITHUB_STEP_SUMMARY"

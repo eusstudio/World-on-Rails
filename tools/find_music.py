@@ -18,11 +18,13 @@ def get(q):
 for words in sys.argv[1:]:
     print(f"\n## {words}")
     info = dict(prop="imageinfo|videoinfo", viprop="size|mediatype|extmetadata|dimensions", iiprop="size|extmetadata",
-                iiextmetadatafilter="LicenseShortName|Artist", format="json", formatversion=2, action="query")
+                iiextmetadatafilter="LicenseShortName|Artist|LicenseUrl|Credit|Attribution|UsageTerms", format="json", formatversion=2, action="query")
     if words.startswith("Category:"):   # files in a Commons category, plus its subcategories by name
         sub = get(dict(action="query", list="categorymembers", cmtitle=words, cmtype="subcat", cmlimit=50, format="json"))
         for c in sub.get("query", {}).get("categorymembers", []): print("   subcat |", c["title"])
         j = get(dict(info, generator="categorymembers", gcmtitle=words, gcmtype="file", gcmlimit=50))
+    elif words.startswith("File:"):   # exact files, separated by |
+        j = get(dict(info, titles=words))
     else:
         j = get(dict(info, generator="search", gsrsearch=words + " filetype:" + KIND, gsrnamespace=6, gsrlimit=25))
     for p in sorted(j.get("query", {}).get("pages", []), key=lambda p: p.get("index", 0)):
@@ -31,4 +33,7 @@ for words in sys.argv[1:]:
         size = f"{ii.get('width', 0)}x{ii.get('height', 0)} | " if KIND == "video" else ""
         import re; who = re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "?")).strip()[:40]
         print(f"{float(dur):7.0f}s | {size}{lic[:22]:22} | {who:40} | {p['title']}")
+        if os.environ.get("FULL"):
+            for k in ("Artist", "Attribution", "Credit", "LicenseUrl", "UsageTerms"):
+                print("      ", k, "=", re.sub(r"<[^>]+>", "", m.get(k, {}).get("value", "")).strip()[:300])
     time.sleep(1)
