@@ -9,9 +9,9 @@ Reads episodes/<id>/media.txt:
   music | Commons file name | start seconds (optional)         -> music.<ext> (background music)
 Lines starting with # are skipped. Files already present are kept.
 """
-import os, re, subprocess, sys, time, urllib.parse, urllib.request
+import os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
-UA = "WorldOnRails-media-fetch/1.0 (GitHub Actions; free-licence footage for credited videos)"
+UA = "WorldOnRails-media-fetch/1.1 (https://github.com/eusstudio/World-on-Rails; free-licence footage for credited videos) python-urllib/3"
 
 
 def safe(name):
@@ -36,7 +36,10 @@ def alias(out, old, counts):
 def get(name, dest, width=None):
     url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name)
     if width: url += f"?width={width}"
-    for attempt in range(4):
+    # Commons answers "429 Too many requests" when busy: wait as long as it asks (Retry-After), growing,
+    # for up to about half an hour in all, so a busy spell never costs the day's post.
+    for attempt in range(12):
+        wait = min(30 * (attempt + 1), 240)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as f:
@@ -45,9 +48,13 @@ def get(name, dest, width=None):
                     if not b: break
                     f.write(b)
             if os.path.getsize(dest) > 1000: return
+        except urllib.error.HTTPError as e:
+            try: wait = max(wait, min(int(e.headers.get("Retry-After") or 0), 600))
+            except ValueError: pass
+            print("retry", name, e, "wait", wait, flush=True)
         except Exception as e:
-            print("retry", name, e)
-        time.sleep(5 * (attempt + 1))
+            print("retry", name, e, "wait", wait, flush=True)
+        time.sleep(wait)
     sys.exit(f"could not download {name}")
 
 
