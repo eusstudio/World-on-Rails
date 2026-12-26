@@ -5,24 +5,24 @@ request/clips.txt lines:  clip|Commons file name   (whole file)   or   photo|Com
                           or   music|Commons file name   (background music, played in list order)
 Writes EP/credits.json with author and licence for each file."""
 import json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
-UA = "WorldOnRailsFootageFetch/1.1 (free-licence footage for credited videos) python-urllib/3"
+UA = "WorldOnRailsFootageFetch/1.2 (https://github.com/eusstudio/World-on-Rails; free-licence footage for credited videos) python-urllib/3"
 API = "https://commons.wikimedia.org/w/api.php?"
 EP = sys.argv[1] if len(sys.argv) > 1 else "ep"
 os.makedirs(f"{EP}/clips", exist_ok=True); os.makedirs(f"{EP}/img", exist_ok=True)
 def get(url, binary=False):
-    for k in range(8):
+    for k in range(12):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300) as r:
                 return r.read() if binary else json.loads(r.read())
         except urllib.error.HTTPError as e:
-            wait = max(int(e.headers.get("Retry-After") or 0), 5 * (k + 1))
+            wait = max(min(int(e.headers.get("Retry-After") or 0) if (e.headers.get("Retry-After") or "0").isdigit() else 0, 600), min(30 * (k + 1), 240))
             print("retry", e, "wait", wait, flush=True); time.sleep(wait)
         except Exception as e:
-            print("retry", e, flush=True); time.sleep(10 * (k + 1))
+            print("retry", e, flush=True); time.sleep(min(30 * (k + 1), 240))
     raise RuntimeError("failed " + url)
 def fetch_to(url, dest):
     """Stream a (possibly multi-GB) file to disk."""
-    for k in range(8):
+    for k in range(12):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300) as r, open(dest, "wb") as f:
                 while True:
@@ -31,9 +31,9 @@ def fetch_to(url, dest):
                     f.write(b)
             return
         except urllib.error.HTTPError as e:
-            wait = max(int(e.headers.get("Retry-After") or 0), 5 * (k + 1)); print("retry", e, "wait", wait, flush=True); time.sleep(wait)
+            wait = max(min(int(e.headers.get("Retry-After") or 0) if (e.headers.get("Retry-After") or "0").isdigit() else 0, 600), min(30 * (k + 1), 240)); print("retry", e, "wait", wait, flush=True); time.sleep(wait)
         except Exception as e:
-            print("retry", e, flush=True); time.sleep(10 * (k + 1))
+            print("retry", e, flush=True); time.sleep(min(30 * (k + 1), 240))
     raise RuntimeError("failed " + url)
 def strip(s): return re.sub(r"<[^>]+>", "", s or "").strip()
 def local(name):
